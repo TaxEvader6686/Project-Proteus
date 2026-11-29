@@ -7696,7 +7696,6 @@
 		<SFXEvent_Assist_Move> Unit_Health_Low_TIE_Droid </SFXEvent_Assist_Move>
 		<SFXEvent_Assist_Attack> Unit_Health_Low_TIE_Droid </SFXEvent_Assist_Attack>
 	</GroundVehicle>
-
 	<GroundCompany Name="Slave_Rigged_AT_ST_Company">
 		<Variant_Of_Existing_Type>AT_ST_Company</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_SLAVE_RIGGED_AT_ST_WALKER_COMPANY</Text_ID>
@@ -7760,7 +7759,6 @@
 		<SFXEvent_Assist_Move> Unit_Health_Low_TIE_Droid </SFXEvent_Assist_Move>
 		<SFXEvent_Assist_Attack> Unit_Health_Low_TIE_Droid </SFXEvent_Assist_Attack>
 	</GroundVehicle>
-
 	<GroundCompany Name="Slave_Rigged_AT_AT_Walker_Company">
 		<Variant_Of_Existing_Type>Imperial_AT_AT_Walker_Company</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_SLAVE_RIGGED_AT_AT_WALKER</Text_ID>
