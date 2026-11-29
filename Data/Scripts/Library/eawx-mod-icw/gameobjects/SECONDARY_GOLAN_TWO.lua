@@ -53,6 +53,7 @@ return {
 			RENDILI = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 			TIERFON = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 			DASTA = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
+			BALMORRA = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 		},
 		["HEAVY_BOMBER"] = {
 			NIVERS = {Initial = 1, Reserve = 1},
@@ -61,6 +62,7 @@ return {
 			RENDILI = {Initial = 1, Reserve = 1},
 			TIERFON = {Initial = 1, Reserve = 1},
 			DASTA = {Initial = 1, Reserve = 1},
+			BALMORRA = {Initial = 1, Reserve = 1},
 		},
 		["Y_WING_SQUADRON"] = {
 			REBEL = {Initial = 1, Reserve = 1}

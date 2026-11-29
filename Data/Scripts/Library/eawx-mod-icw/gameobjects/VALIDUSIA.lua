@@ -15,10 +15,12 @@ return {
 			IMPERIAL_PROTEUS = {Initial = 1, Reserve = 5},
 			SELLASAS = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			TIERFON = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
+			BALMORRA = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 		},
 		["LIGHT_FIGHTERBOMBER_DOUBLE"] = {
 			SELLASAS = {Initial = 1, Reserve = 5},
 			TIERFON = {Initial = 1, Reserve = 5},
+			BALMORRA = {Initial = 1, Reserve = 5},
 		},
 		["SHIELDED_TIE_INTERCEPTOR_SQUADRON_DOUBLE"] = {
 			ERIADU_AUTHORITY = {Initial = 1, Reserve = 5, ResearchType = "EATIEShields"}
@@ -57,7 +59,8 @@ return {
 			PENTASTAR = {Initial = 1, Reserve = 5},
 			INDEPENDENT_FORCES = {Initial = 1, Reserve = 5},
 			-- IMPERIAL_PROTEUS = {Initial = 1, Reserve = 5},
-			WARLORDS = {Initial = 1, Reserve = 5}
+			WARLORDS = {Initial = 1, Reserve = 5},
+			BALMORRA = {Initial = 1, Reserve = 5},
 		},
 		["BOMBER_DOUBLE"] = {
 			IMPERIAL_PROTEUS = {Initial = 1, Reserve = 5},
@@ -66,6 +69,7 @@ return {
 			RENDILI = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			TIERFON = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 		--	DASTA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+			BALMORRA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 		},
 		["HEAVY_BOMBER_DOUBLE"] = {
 			NIVERS = {Initial = 1, Reserve = 5},
