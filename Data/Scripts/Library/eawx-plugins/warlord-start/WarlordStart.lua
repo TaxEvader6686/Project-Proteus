@@ -283,6 +283,10 @@ function WarlordStart:Populate_Chosen_Faction(choice, cosmetic)
 		GlobalValue.Set("PROTEUS_FIELD_BASE_PAD",entry.CustomFieldBasePad)
 	end
 
+	if entry.RandomRosterTable then
+		crossplot:publish("RANDOMROSTERTABLE")
+	end
+
 	crossplot:publish("INITIALIZE_PROTEUS_LEGITIMACY", entry.LeaderTable)
 	crossplot:publish("INITIALIZE_AI", "empty")
 	self.warlordlist = nil

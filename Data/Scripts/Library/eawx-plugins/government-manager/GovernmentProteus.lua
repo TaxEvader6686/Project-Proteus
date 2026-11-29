@@ -16,8 +16,8 @@ function GovernmentProteus:new(gc, GovEmpire, ShipMarket)
     self.SHIPMARKET = ShipMarket
     self.PlayerImperial_Proteus = Find_Player("Imperial_Proteus")
 	--Roster Randomizer Variables
-		self.RandomRosterTable = require("RosterRandomizerOptions")--replace with line below and crossplot fired by WarlordStart from ProteusWarlordLibrary entry after testing
---	self.RandomRosterTable = nil
+		-- self.RandomRosterTable = require("RosterRandomizerOptions")--replace with line below and crossplot fired by WarlordStart from ProteusWarlordLibrary entry after testing
+	self.RandomRosterTable = nil
 	self.RandomCycleInterval = 4 --temp value for testing
 	self.RandomCycleTimer = nil
 
@@ -74,7 +74,7 @@ function GovernmentProteus:new(gc, GovEmpire, ShipMarket)
     crossplot:subscribe("KUAT_BC_CHOICE_OPTION", self.kuat_battlecruisers, self)
     crossplot:subscribe("NIVERS_SSD_CHOICE_OPTION", self.Nivers_SSD_Choice, self)
     crossplot:subscribe("ISECTOR_SWAP_CHOICE_OPTION", self.ISector_Swap_Choice, self)--Note for Supernova
-    crossplot:subscribe("INITIATE_RANDOMIZER", self.Initiate_Randomizer, self)
+    crossplot:subscribe("RANDOMROSTERTABLE", self.Initiate_Randomizer, self)
 end
 
 function GovernmentProteus:update()
@@ -627,6 +627,7 @@ function GovernmentProteus:UpdateProteusShipmarketDisplay()
 end
 
 function GovernmentProteus:Initiate_Randomizer()
+	--Logger:trace("entering GovernmentProteus:Initiate_Randomizer")
 	if self.RandomRosterTable == nil then
 		self.RandomRosterTable = require("RosterRandomizerOptions")
 	end

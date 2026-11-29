@@ -1378,28 +1378,29 @@ return {
 			IntroHolo = "_Loop",
 			CustomFieldBasePad = "Field_Base_Pad_COMPNOR",
 		},
-        --[[["IMPERIAL_CORELLIA"] = {
-		    FriendlyName = "Imperial Corellia",
-			Planets = {"CORELLIA"},
-			LeaderTable = {"PITTA_TORPEDO_SPHERE"},
-			LeaderEndingNames = {"Emperor Furgan"},
-			HeroList = {"Pitta_Torpedo_Sphere"},
-			UnlockList = {
-				-- Space 
+        -- ["IMPERIAL_CORELLIA"] = {
+		--     FriendlyName = "Imperial Corellia",
+		-- 	Planets = {"CORELLIA"},
+		-- 	LeaderTable = {"PITTA_TORPEDO_SPHERE"},
+		-- 	LeaderEndingNames = {"Emperor Pitta"},
+		-- 	HeroList = {"Pitta_Torpedo_Sphere"},
+		-- 	UnlockList = {
+		-- 		-- Space 
 				
-				-- Ground
+		-- 		-- Ground
 				
-				-- Research
+		-- 		-- Research
 				
-			},
-			FactionOverride = "Corellia",
-			--FactionOverride2 = "Empire",
-		--	StartYear = 4,
-		--	LastYear = 6,
-		--	IntroText = "TEXT_CONQUEST_PROTEUS_CORELLIA",
-		--	IntroHolo = "_Loop",
-		--	CustomFieldBasePad = "Field_Base_Pad_Corellia",--TODO
-	},]]
+		-- 	},
+		-- 	FactionOverride = "Corellia",
+		-- 	FactionOverride2 = "Empire",
+		-- 	StartYear = 4,
+		-- 	LastYear = 6,
+		-- 	IntroText = "TEXT_CONQUEST_PROTEUS_CORELLIA",
+		-- 	IntroHolo = "_Loop",
+		-- 	CustomFieldBasePad = "Field_Base_Pad_Corellia",--TODO
+		-- 	RandomRosterTable = true,
+		-- },
 		["DROMMEL"] = {
 			FriendlyName = "Oplovis Sector",
 			Planets = {"KETARIS", "OPLOVIS", "SOULLEX"},
