@@ -138,7 +138,7 @@
 
 			<Reduce_Production_Price_Ability Name="Agent_Tier_Agent_02_Spec_Reduce_Production_Price">
     			<Applicable_Unit_Types>
-        			IPV1_Zeta, Carrack_Cruiser_Zeta, Zeta_Strike, Refit_Venator_Star_Destroyer, Refit_Venator_Star_Destroyer_Proteus,
+        			IPV1_Zeta, Carrack_Cruiser_Zeta, Zeta_Strike, Refit_Venator_Star_Destroyer, Venator_Ion_Refit, Venator_Zeta,
         			Aggressor_Star_Destroyer, Imperial_II_Star_Destroyer_Ion, Tracked_Shield_Disabler_Company, AT_AT_Walker_IC_Company,
         			Quasar, Hornet_Assault_Carrier, Dauntless_Transport, Dauntless, Bulwark_III, Gian_Company, Imperial_Flashblind_Company
     			</Applicable_Unit_Types>

@@ -1,8 +1,7 @@
 <?xml version='1.0' encoding='us-ascii'?>
 <HardPoints>
 
-	<!-- Mansk Light Frigate/Corvette -->
-
+<!-- Mansk Light Frigate/Corvette -->
 	<HardPoint Name="HP_Mansk_Laser_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -199,8 +198,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!-- CR20 Corvette -->
-	
+<!-- CR20 Corvette -->
 	<HardPoint Name="HP_CR20_01_Space">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -288,8 +286,7 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!-- Lupus Missile Frigate -->
-
+<!-- Lupus Missile Frigate -->
 	<HardPoint Name="HP_Lupus_Laser_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -512,8 +509,7 @@
 
     </HardPoint>
 	
-	<!-- Diamond Cruiser/Corvette -->
-
+<!-- Diamond Cruiser/Corvette -->
 	<HardPoint Name="HP_Diamond_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -654,8 +650,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!-- Bayonet Cruiser -->
-	
+<!-- Bayonet Cruiser -->
 	<HardPoint Name="HP_Bayonet_Weapon_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -800,8 +795,7 @@
 		
 	</HardPoint>
 	
-	<!-- Munifex -->
-
+<!-- Munifex -->
 	<HardPoint Name="HP_Munifex_Hangar">
 		<Type> HARD_POINT_FIGHTER_BAY </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -930,8 +924,7 @@
 
     </HardPoint>
 	
-	<!-- Corona Tender -->
-
+<!-- Corona Tender -->
 	<HardPoint Name="HP_Corona_Tender_Ion">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1075,8 +1068,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 9.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!-- Class-C Frigate -->
-
+<!-- Class-C Frigate -->
 	<HardPoint Name="HP_Class_C_Hangar">
 		<Type> HARD_POINT_FIGHTER_BAY </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1202,8 +1194,7 @@
 
 	</HardPoint>
 	
-	<!--Zeta Strike-->
-	
+<!--Zeta Strike-->
 	<HardPoint Name="HP_Strike_Zeta_01">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1300,8 +1291,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 4.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!--Carrack Zeta-->
-	
+<!--Carrack Zeta-->
 	<HardPoint Name="HP_Carrack_Zeta_00">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1330,8 +1320,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!-- Customs Corvette Gunboat, can't use the hero hardpoints due to incorrect accuracy values -->
-
+<!-- Customs Corvette Gunboat, can't use the hero hardpoints due to incorrect accuracy values -->
 	<HardPoint Name="HP_Customs_Corvette_Gunboat_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1359,7 +1348,7 @@
 		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
    
 	<HardPoint Name="HP_Customs_Corvette_Gunboat_02">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -1388,9 +1377,9 @@
 		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
 
-	<!-- CR90B Hardpoints -->
+<!-- CR90B Hardpoints -->
 	<HardPoint Name="HP_CR90B_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1629,7 +1618,7 @@
 
 	</HardPoint>
 
-	<!-- Customs Refit Vigil Corvette -->
+<!-- Customs Refit Vigil Corvette -->
 	<HardPoint Name="HP_Ion_Vigil_MDI_01">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 
@@ -1892,8 +1881,7 @@
 
 	</HardPoint>
 
-	<!-- Nebulon B2 -->
-
+<!-- Nebulon B2 -->
 	<HardPoint Name="HP_B2_Hangar">
 		<Type> HARD_POINT_FIGHTER_BAY </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2046,7 +2034,7 @@
 		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
 
    	<HardPoint Name="HP_B2_Turbo_06">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -2075,7 +2063,7 @@
 		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
 
    	<HardPoint Name="HP_B2_Missile_01">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
@@ -2119,8 +2107,7 @@
 
     </HardPoint>
 
-		<!-- Mini Carrack (Long Range Assault Shuttle) -->
-
+<!-- Mini Carrack (Long Range Assault Shuttle) -->
 	<HardPoint Name="HP_Mini_Carrack_Weapon_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2149,7 +2136,7 @@
 		<Fire_Inaccuracy_Distance> Capital, 8.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
 
    	<HardPoint Name="HP_Mini_Carrack_Weapon_02">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -2179,7 +2166,7 @@
 		<Fire_Inaccuracy_Distance> Capital, 8.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
 
    	<HardPoint Name="HP_Mini_Carrack_Weapon_03">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -2209,10 +2196,9 @@
 		<Fire_Inaccuracy_Distance> Capital, 5.6 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 8.0 </Fire_Inaccuracy_Distance>
 
-   </HardPoint>
+   	</HardPoint>
 
-	<!-- Gamma/Beta -->
-
+<!-- Gamma/Beta -->
 	<HardPoint Name="HP_GammaBeta_Laser_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2533,8 +2519,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 3.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 
-	<!-- Gozanti - Raider version -->
-
+<!-- Gozanti - Raider version -->
 	<HardPoint Name="HP_Gozanti_Raider_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2693,8 +2678,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 18.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 
-	<!-- Trimark VII -->
-
+<!-- Trimark VII -->
 	<HardPoint Name="HP_TriMark_AssConc">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2774,4 +2758,499 @@
 
 	</HardPoint>
 
+<!-- Derriphan -->
+	<HardPoint Name="HP_Derriphan_Assault_01">
+		<Type> HARD_POINT_WEAPON_MISSILE </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_A_CONCUSSIONMISSILE</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Large_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Missile_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_Assault_Conc_01</Attachment_Bone>
+		<Collision_Mesh>Weap_Assault_Conc_01</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_Assault_Conc_01</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_Assault_Conc_01</Fire_Bone_A>
+		<Fire_Bone_B>Weap_Assault_Conc_01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>160.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Assault_Concussion_Missile</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>3.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3550.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
+				
+	<Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
+    </HardPoint>
+    
+    <HardPoint Name="HP_Derriphan_Laser_01">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_LASERCANNON_DUAL</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Large_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_Laser_MS_01</Attachment_Bone>
+		<Collision_Mesh>Weap_Laser_MS_01</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_Laser_MS_01</Damage_Particles>
+
+		<Fire_Bone_A>Weap_Laser_MS_01</Fire_Bone_A>
+		<Fire_Bone_B>Weap_Laser_MS_01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>180.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Laser_Cannon_Red_Dual_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>		
+		
+		<Fire_Pulse_Count>2.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>2050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Rebel_Ship_Laser_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 1.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 1.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 4.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 4.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 4.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 4.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 4.5 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 7.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance> 
+    </HardPoint>
+
+    <HardPoint Name="HP_Derriphan_Rapid_01">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_LASERCANNON_LIGHT_RAPID</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Large_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_01</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_01</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_01</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_01_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_01_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>200.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Rapid_Laser_Cannon_Red_Light</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2.5</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>6.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>1550.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Rebel_Ship_Laser_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 6.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
+    </HardPoint>
+
+    <HardPoint Name="HP_Derriphan_Rapid_02">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_LASERCANNON_LIGHT_RAPID</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Large_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_02</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_02</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_02</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_02_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_02_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>200.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Rapid_Laser_Cannon_Red_Light</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2.5</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>6.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>1550.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Rebel_Ship_Laser_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 6.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
+    </HardPoint>
+
+    <HardPoint Name="HP_Derriphan_Rapid_03">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_LASERCANNON_LIGHT_RAPID</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Large_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_03</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_03</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_03</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_03_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_03_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>200.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Rapid_Laser_Cannon_Red_Light</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2.5</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.5</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>6.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>1550.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Rebel_Ship_Laser_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 1.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 3.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 6.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
+    </HardPoint>
+
+    <HardPoint Name="HP_Derriphan_Engines_00">
+		<Type> HARD_POINT_ENGINE </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Large_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Engines01</Attachment_Bone>
+		<Collision_Mesh>Engines01</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Engines01</Damage_Particles>
+    </HardPoint>
+
+<!-- Sith Heavy Carrier -->
+	<HardPoint Name="HP_SHC_SF_Turbo_01">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_LS_01_200</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_LS_01_200</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_LS_01_200</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_LS_01_200_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_LS_01_200_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> Yes </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>190.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Red_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>5.0</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>1.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>       
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_SF_Turbo_02">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_LS_02_200</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_LS_02_200</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_LS_02_200</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_LS_02_200_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_LS_02_200_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> Yes </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>190.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Red_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>5.0</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>1.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_SF_Turbo_03">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_LS_03_200</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_LS_03_200</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_LS_03_200</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_LS_03_200_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_LS_03_200_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> Yes </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>190.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Red_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>5.0</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>1.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance> 
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_SF_Turbo_04">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_LS_04_200</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_LS_04_200</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_LS_04_200</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_LS_04_200_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_LS_04_200_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> Yes </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>190.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Red_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>5.0</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>1.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance> 
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_SF_Turbo_05">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_LS_05_200</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_LS_05_200</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_LS_05_200</Damage_Particles>
+
+		<Fire_Bone_A>Weap_LaserRapid_LS_05_200_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_LS_05_200_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> Yes </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>190.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Red_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>5.0</Fire_Max_Recharge_Seconds>
+
+		<Fire_Pulse_Count>1.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_SF_Turbo_06">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+		<Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+		
+		<Attachment_Bone>Weap_LaserRapid_LS_06_200</Attachment_Bone>
+		<Collision_Mesh>Weap_LaserRapid_LS_06_200</Collision_Mesh>
+		<Damage_Decal></Damage_Decal>
+		
+		<Damage_Particles>Weap_LaserRapid_LS_06_200</Damage_Particles>
+		
+		<Fire_Bone_A>Weap_LaserRapid_LS_06_200_FP00</Fire_Bone_A>
+		<Fire_Bone_B>Weap_LaserRapid_LS_06_200_FP01</Fire_Bone_B>
+		<Randomize_Between_Fire_Bones> Yes </Randomize_Between_Fire_Bones>
+		<Fire_Cone_Width>190.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Red_Medium</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>5.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>5.0</Fire_Max_Recharge_Seconds>
+		
+		<Fire_Pulse_Count>1.0</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>3050.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+		
+		<Fire_Inaccuracy_Distance> Fighter, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 60.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_Engines_00">
+		<Type> HARD_POINT_ENGINE </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+        <Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+            
+        <Attachment_Bone>Engines</Attachment_Bone>
+        <Collision_Mesh>Engines</Collision_Mesh>
+        <Damage_Decal></Damage_Decal>
+            
+        <Damage_Particles>Engines</Damage_Particles>
+    </HardPoint>
+
+    <HardPoint Name="HP_SHC_Hangar_00">
+		<Type> HARD_POINT_FIGHTER_BAY </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+        <Health>160.0</Health>
+
+		<Death_Explosion_Particles>Medium_Explosion_Space</Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+            
+        <Attachment_Bone>Hangar</Attachment_Bone>
+        <Collision_Mesh>Hangar</Collision_Mesh>
+        <Damage_Decal></Damage_Decal>
+            
+        <Damage_Particles>Hangar</Damage_Particles>
+    </HardPoint>
 </HardPoints>

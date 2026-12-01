@@ -58,7 +58,7 @@ return {
 		["SKIRMISH_REFIT_VENATOR_STAR_DESTROYER"] = {
 			HUTT_CARTELS = {Initial = 2, Reserve = 0},
 		},
-		["REFIT_VENATOR_STAR_DESTROYER"] = {
+		["VENATOR_ION_REFIT"] = {
 			ISECTOR = {Initial = 2, Reserve = 0},
 		},
 	},

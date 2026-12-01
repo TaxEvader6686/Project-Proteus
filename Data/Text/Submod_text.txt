@@ -9,6 +9,7 @@ D_TEXT_UNIT_DRAGON_TROOPER_LIEUTENANT,Dragon Trooper Heavy Gunner
 D_TEXT_UNIT_DRAGON_TROOPER_PLATOON,Dragon Trooper Brood
 D_TEXT_UNIT_DRAGON_TROOPER_REPEATER,Dragon Trooper Light Gunner
 D_TEXT_UNIT_DRAGON_TROOPER_SQUAD,Dragon Trooper Pack
+EXT_TOOLTIP_SHC_SHIELD,Shields: Unshielded
 STAT_TRADESTATION_COUNT_DASTA,Trade Ports: %s / 30
 TEXT_ABILITY_DEPLOY_SHADOWTROOP,Deploy Shadow Stormtroopers
 TEXT_ABILITY_DEPLOY_SHADOWTROOP_DESCRIPTION,Deploy a squad of Shadow Stormtroopers from the transport.
@@ -213,6 +214,7 @@ TEXT_GOVERNMENT_PROTEUS_PIRATE_KASHYYYK2,Interceptor IV Frigate: 3 / 3
 TEXT_GOVERNMENT_PROTEUS_PIRATE_KASHYYYK3,Kaloth Battlecruiser: 4 / 0
 TEXT_GOVERNMENT_PROTEUS_PIRATE_KASHYYYK4,Space ARC Star Cruiser: 2 / 0
 TEXT_GOVERNMENT_PROTEUS_PIRATE_KASHYYYK5,Modified Super Transport XI: 2 / 0
+TEXT_GOVERNMENT_PROTEUS_SHIPYARD_DISPLAY_RENDILI1,Customs Corvette Gunboat: 4 / 0
 TEXT_GROUND_BISCUIT_BARON,Biscuit Baron
 TEXT_GROUND_SLAVE_BARRACKS,Slave Soldier Firebase
 TEXT_GROUND_SLAVE_MARKET,Slave Market
@@ -532,6 +534,20 @@ TEXT_STATBLOCK_SHIELDED_TIE_BOMBER_MOVE,Speed: 4.0 | Maneuverability: 3.0
 TEXT_STATBLOCK_SHIELDED_TIE_BOMBER_SQUADRON,12x Shielded TIE  Bomber
 TEXT_STATBLOCK_SHIELDED_TIE_BOMBER_SQUADRON_DOUBLE,24x Shielded TIE Bomber
 TEXT_STATBLOCK_SHIELDED_TIE_BOMBER_SQUADRON_HALF,6x Shielded TIE Bomber
+TEXT_STATBLOCK_SITH_BOMBER_BASE,Health: 10 | Unshielded
+TEXT_STATBLOCK_SITH_BOMBER_MOVE,Speed: 7.52 | Maneuverability: 4
+TEXT_STATBLOCK_SITH_BOMBER_SQUADRON,Squadron: 12x Sith Bomber
+TEXT_STATBLOCK_SITH_BOMBER_SQUADRON_DOUBLE,Squadron: 24x Sith Bomber
+TEXT_STATBLOCK_SITH_BOMBER_SQUADRON_HALF,Squadron: 6x Sith Bomber
+TEXT_STATBLOCK_SITH_BOMBER_WEAP1,1x Fighter Laser Cannon: 2 / 2.0s / 0.5km
+TEXT_STATBLOCK_SITH_BOMBER_WEAP2,1x Early Light Proton Rocket (AC): 1 / 33.0s / 1.5km
+TEXT_STATBLOCK_SITH_BOMBER_WEAP3,1x Early Concussion Bomb (AC): 1 / 33.0s / 0.4km
+TEXT_STATBLOCK_SITH_INTERCEPTOR_BASE,Health: 6 | Unshielded
+TEXT_STATBLOCK_SITH_INTERCEPTOR_MOVE,Speed: 8.13 | Maneuverability: 4.5
+TEXT_STATBLOCK_SITH_INTERCEPTOR_SQUADRON,Squadron: 12x Sith Interceptor
+TEXT_STATBLOCK_SITH_INTERCEPTOR_SQUADRON_DOUBLE,Squadron: 24x Sith Interceptor
+TEXT_STATBLOCK_SITH_INTERCEPTOR_SQUADRON_HALF,Squadron: 6x Sith Interceptor
+TEXT_STATBLOCK_SITH_INTERCEPTOR_WEAP1,1x Fighter Laser Cannon: 2 / 2.0s / 0.5km
 TEXT_STATBLOCK_SKIPRAYK_MOVE,Speed: 7 | Maneuverability: 2.46
 TEXT_STATBLOCK_SKIPRAYK_WEAP3,1x Proton Rocket (AC): 1 / 10.0s / 3.0km
 TEXT_STATBLOCK_SKIPRAYK_WEAP4,1x Concussion Bomb (AC): 1 / 25.0s / 0.8km
@@ -884,6 +900,35 @@ TEXT_TOOLTIP_BUILDLIMIT_ROYAL_GUARD,Build Limit: 5 | Total: ∞
 TEXT_TOOLTIP_BUILDLIMIT_SHADOW_EVO,Build Limit: 5 | Total: ∞
 TEXT_TOOLTIP_BUILDLIMIT_SITH_KNIGHT,Build Limit: 5 | Total: ∞
 TEXT_TOOLTIP_BUILDLIMIT_UBIQTORATE,Build Limit: 1 | Lifetime: ∞
+TEXT_TOOLTIP_BX_COMMANDO,Highly advanced battle droids with enhanced armor, reflexes, and sophisticated combat and infiltration protocols. They are substantially faster and stronger than a B1 unit in performance but too expensive for line infantry. They are suitable for raiding, anti-infantry duties, and guarding VIP's.
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY,Company: 24x BX Commando Droid
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP1,6x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP2,8x Blaster Sniper Rifle: 1 / 3.0s / 320m
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP3,6x Light AV Missile Launcher: 1 / 9.0s / 280m
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP4,2x Blaster Cannon: 1 / 1.0s / 240m
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP5,2x Concussion Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP6,8x Thermal Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP7,2x Wrist Light Proton Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_HEALTH,Health: 24 (Droid)
+TEXT_TOOLTIP_BX_COMMANDO_MOVE,Speed: 1.4 
+TEXT_TOOLTIP_BX_COMMANDO_OFFICER,Officer-marked BX intended to lead teams of the commando units in operations. It is slightly more protected than other members of the squad.
+TEXT_TOOLTIP_BX_COMMANDO_OFFICER_HEALTH,Health: 28 (Droid)
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD,Squad: 4x BX Commando Droid
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD1_WEAP1,4x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD1_WEAP2,1x Concussion Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD1_WEAP3,1x Thermal Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD2_WEAP1,4x Blaster Sniper Rifle: 1 / 3.0s / 320m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP1,1x Blaster Cannon: 1 / 1.0s / 240m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP2,3x Light AV Missile Launcher: 1 / 9.0s / 280m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP3,3x Thermal Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP4,1x Wrist Light Proton Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP1,1x Modified E-5 Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP2,1x Sniper Rifle: 1 / 3.0s / 320m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP3,1x RPS-6 Rocket Launcher: 1 / 9.0s / 280m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP4,1x BX Blaster Cannon: 1 / 1.0s / 240m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP5,1x Concussion Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP6,1x Thermal Grenade: 1 / 15.0s / 200m
+TEXT_TOOLTIP_BX_COMMANDO_WEAP7,1x Wrist Light Proton Grenade: 1 / 15.0s / 200m
 TEXT_TOOLTIP_C_HUTT_RESEARCH,By using our economic ties to the Hutt kajidics, we will acquire some of their blueprints to expand and supplement our forces which were significantly weakened by the collapse of central imperial command (Unlocks the Barabbula Frigate and the Tempest Cruiser)
 TEXT_TOOLTIP_C_MDHC_RESEARCH,Replaces the old DHC with a modernised version with a better armament
 TEXT_TOOLTIP_CAPABILITY_ORBITAL_SUPPORT_ELEIAN,Adds Eleian to the reinforcement pool when in orbit. If destroyed, he can be healed and redeployed.
@@ -1045,6 +1090,24 @@ TEXT_TOOLTIP_DARK_JEDI_REBORN_MOVE,Speed: 1.3
 TEXT_TOOLTIP_DASTA_PROCURE_FIGHTERS,Reach out to either the New Republic or the Imperial Remnant with an offer of increased cooperation in return for stronger snubfighters.
 TEXT_TOOLTIP_DASTATRADESTATION,Orbital trading post and security platform for the widespread trade network of the D'Astan Family. 
 TEXT_TOOLTIP_DASTATRADESTATION_GARRISON,Marauder Picket Cruiser: 1/0
+TEXT_TOOLTIP_DEFOLIATOR,An unusual artillery piece designed by Lok Durd to fit onto an AAT chasis. Specialty munitions use a chain-reaction incendiary energy type to cause effective wide-area damage against less-protected organic infantry and operators, but little against shielded or armoured targets. This model being built atop an AAT-1 provides the artillery with the defensive capabilities of the base design.
+TEXT_TOOLTIP_DEFOLIATOR_COMPANY,Company: 1x Defoliator Deployment Tank
+TEXT_TOOLTIP_DEFOLIATOR_HEALTH,Health: 300 (Medium Vehicle)
+TEXT_TOOLTIP_DEFOLIATOR_MOVE,Speed: 1.0 | Turn: 2.0 
+TEXT_TOOLTIP_DEFOLIATOR_WEAP1,1x Defoliator Artillery Cannon: 1 / 8.333s / 1440m
+TEXT_TOOLTIP_DEFOLIATOR_WEAP2,2x AI Blaster Cannons: 2 / 1.0s / 240m
+TEXT_TOOLTIP_DEFOLIATOR_WEAP3,1x Light AI Blaster Cannon: 2 / 0.5s / 200m
+TEXT_TOOLTIP_DEFOLIATOR_WEAP4,1x Light Proton Missile: 2 / 15.0s / 320m
+TEXT_TOOLTIP_DEFOLIATOR_WEAP5,1x Concussion Missile: 2 / 15.0s / 320m
+TEXT_TOOLTIP_DERRIPHAN,Ancient Sith vessels that millennia ago terrorized the Republic. While mostly forgotten today, some of these hulls were either recreated from schematics or survived in secret Sith arsenals or in the hands of roaming bands of darksiders or Sith cultists. While by no means equal to modern warships, when modified they can still serve as fleet support vessels or raiders, especially after millennia of bespoke modifications.
+TEXT_TOOLTIP_DERRIPHAN_HULL,Hull: 1120 (Frigate)
+TEXT_TOOLTIP_DERRIPHAN_MOVE,Speed: 3.85 | Accel: 0.1 | Turn: 0.5
+TEXT_TOOLTIP_DERRIPHAN_PD,Point-Defense: 1 / 1.3s / 0.625km
+TEXT_TOOLTIP_DERRIPHAN_SHIELD,Shields: 850 (6.375/R) (Corvette)
+TEXT_TOOLTIP_DERRIPHAN_SQUADRON,Fighters: 0.5 / 0.5
+TEXT_TOOLTIP_DERRIPHAN_WEAP1,1x Medium Laser Cannon: 2 / 2.5s
+TEXT_TOOLTIP_DERRIPHAN_WEAP2,3x Light Rapid Laser Cannons: 6 / 2.5s / 1.55km
+TEXT_TOOLTIP_DERRIPHAN_WEAP3,1x Assault Concussion Missile: 3 / 15.0s / 3.55km
 TEXT_TOOLTIP_DIAMOND,A Commerce Guild transport and cruiser fitted with a respectable number of laser batteries. It is often used as a fast and secure courier vessel by ranking corporate individuals. Serves as an anti-fighter screen in fleet engagements.
 TEXT_TOOLTIP_DIAMOND_HULL,Hull: 900 (Frigate)
 TEXT_TOOLTIP_DIAMOND_MOVE,Speed: 5.6 | Accel: 0.175 | Turn: 0.4
@@ -1338,6 +1401,20 @@ TEXT_TOOLTIP_HEAVY_PDF_WEAP3,1x Portable Ion Cannon: 4 / 10.0s / 320m
 TEXT_TOOLTIP_HEAVY_PDF_WEAP4,1x Heavy AV Missile: 1 / 9.0s / 320m
 TEXT_TOOLTIP_HEAVY_PDF_WEAP5,1x Heavy Flak Missile (AA): 1 / 9.0s / 320m
 TEXT_TOOLTIP_HEAVY_PDF_WEAP6,1x Light Repeating Blaster: 5 / 1.0s / 240m
+TEXT_TOOLTIP_HEAVY_STRIKE_CARRIER_SQUADRON,Fighters: 2 / 4 | Bombers: 1.5 / 4
+TEXT_TOOLTIP_HEAVY_STRIKE_CARRIER_WEAP1,2x Light Quad Turbolasers: 2 / 4.0s / 5.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CARRIER_WEAP2,2x Light Dual Turbolasers: 2 / 3.33s / 5.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CARRIER_WEAP3,2x Light Ion Cannons: 2 / 3.33s / 5.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CARRIER_WEAP4,1x Concussion Missile: 1 / 4.0s / 4.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER,--TODO for coyote--
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_HULL,Hull: 2200 (Frigate)
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_MOVE,Speed: 4.5 | Accel: 0.15 | Turn: 0.45 
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_SHIELD,Shields: 2500 [25/R] (Heavy Frigate)
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_SQUADRON,Fighters: 1 / 2
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP1,2x Heavy Turbolasers: 2 / 2.0s / 7.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP2,2x Light Quad Turbolasers: 2 / 2.25s / 5.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP3,2x Medium Dual Ion Cannons: 2 / 2.0s / 6.1km
+TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP4,1x Light Proton Torpedo: 5 / 25.0s / 5.1km
 TEXT_TOOLTIP_HETHRIR,A force sensitive Firrerreo who served the Empire as Darth Vader's apprentice and Procurator of Justice, even going so far so to commit genocide against his own species to please his masters. Power-hungry and fanatical, Lord Hethrir founded the Empire Youth insurgency after the Battle of Endor, building up a secret power base with the aid of Imperial nobles. After the final death of Palpatine in 10 ABY, Hethrir renamed his organization to Empire Reborn and joined forces with the Dark Jedi Desann and Admiral Galak Fyyar to create an army of force-empowered soldiers to unleash upon the galaxy
 TEXT_TOOLTIP_HETHRIR_HEALTH,Health: 210 [2%/5s] (Hero)
 TEXT_TOOLTIP_HETHRIR_MOVE,Speed: 1.3
@@ -1398,6 +1475,17 @@ TEXT_TOOLTIP_ISB_HQ_GARRISON_2,ISB Sniper Squad: 2 / 6
 TEXT_TOOLTIP_IXIYEN_FIGHTER,The latest entry in TransGalMeg's infamous fighter catalog, the Ixiyen is a modular multirole fighter utilized primarily by illegal interests and local defense forces. This configuration of the Ixiyen has an armament comparable to Sienar's TIE Defender but is otherwise inferior in most respects. Able to engage any target type effectively.
 TEXT_TOOLTIP_JAEFFIS,Admiral Jaeffis was an officer in the Imperial Navy and the commander in charge of defending the Corellian shipyards from New Republic attack, before being superseded by Admiral Roek.
 TEXT_TOOLTIP_JOLLIE,A short-statured human ambassador who was attached to Grand Moff Hauser's staff in the Dustig Oversector. Hedonistic, well-connected and corrupt, Jollie was involved in at least one off-the-books venture; an illegal mining operation on M'Haeli with the planet's equally corrupt governor Grigor. When the Grand Moff began to investigate Grigor's corruption, Jollie tipped off the governor and managed to evade punishment himself while Grigor was arrested and killed. 
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID,A war droid derived from similar concepts as the Holowan IG-series, though amusingly more reminiscent of their future products than ones of a similar age. Favored by petty local warlords and mercenary forces for antivehicle support and defensive operations, they function best against heavier targets but are intended to be screened by normal infantry.
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_COMPANY,Company: 25x JU-9 Juggernaut War Droid
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_COMPANY_WEAP1,25x Heavy Blaster Pistol: 1 / 1.5s / 220m
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_COMPANY_WEAP2,25x Heavy AV Missile Launcher: 1 / 9.0s / 320m
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_HEALTH,Health: 23 (Droid)
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_MOVE,Speed: 0.9 
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD,Squad: 5x JU-9 Juggernaut War Droid
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD_WEAP1,5x Heavy Blaster Pistol: 1 / 1.5s / 220m
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD_WEAP2,5x Heavy AV Missile Launcher: 1 / 9.0s / 320m
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_WEAP1,1x DL-44 Blaster Pistol: 1 / 1.5s / 220m
+TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_WEAP2,1x Heavy AV Missile Launcher: 1 / 9.0s / 320m
 TEXT_TOOLTIP_JUGGERNAUT_A4_COMPANY,Company: 1x A4 Juggernaut
 TEXT_TOOLTIP_KALE,An Imperial officer stationed on Kuat, Anton Kale firmly believed the Empire was the galaxy's best hope for lasting order. Fascinated by starship engineering and naval design, he personally lobbied for assignment to Kuat so he could oversee the construction and testing of the Empire's most advanced warships. Following Endor, Kale remained committed to defending Imperial rule from the Kuat Sector.
 TEXT_TOOLTIP_KANTOS,General Kantos was a senior Imperial Army officer and close subordinate of High Admiral Tharkus. Though initially reluctant to defy the Imperial Senate, Kantos became an enthusiastic supporter of Tharkus's pursuit of the Heart of the Jedi, encouraging the High Admiral to seize its power for himself and ultimately helping foster his ambitions to become the new Emperor.
@@ -1420,7 +1508,7 @@ TEXT_TOOLTIP_KPREYBIRD_PRODUCTION,Begin putting the Preybird schematics illegall
 TEXT_TOOLTIP_KSM_RESEARCH,
 TEXT_TOOLTIP_KSOROSUUB_RESEARCH,Completing this research unlocks the Dauntless Heavy Cruiser, Liberator Cruiser and Bulwark-III Battlecruiser. Retires the Gladiator-I Star Destroyer and Dauntless Transport Cruiser.
 TEXT_TOOLTIP_KUAT_CHOOSE_BC,Lobby Kuat Drive Yards to gain one battlecruiser as a permanent buildable. (Locks other BC's from Market)
-TEXT_TOOLTIP_KZETA_RESEARCH,Completing this research unlocks the Zeta Strike Cruiser, Corona Frigate, Imperial-II Star Destroyer II Ion Refit, Aggressor Star Destroyer, Tracked Shield Disabler Company and AT-AT Walker Ion Refit. Retires the Strike Cruiser.
+TEXT_TOOLTIP_KZETA_RESEARCH,Completing this research unlocks the Zeta Strike Cruiser, Corona Frigate, Imperial-II Star Destroyer II Ion Refit, Venator Zeta Refit,  Aggressor Star Destroyer, Tracked Shield Disabler Company and AT-AT Walker Ion Refit. Retires the Strike Cruiser.
 TEXT_TOOLTIP_LAAT_IMPERIAL,A modified variant of the common LAAT/i specifically designed for special operations and ISB enforcement actions, using the obscure LAAT/s from the Clone Wars as a proof-of-concept. Features a black paintjob for intimidation and trades the shield generator for an enhanced EW suite, but retains the same offensive capabilities as the stock version. It also inherits the maintenance requirements of the base model, leading to it being largely confined to special forces use, with the IDT and MAAT being far more common in frontline military service.
 TEXT_TOOLTIP_LAAT_IMPERIAL_COMPANY,Company: 1x Imperial Spec Ops Gunship
 TEXT_TOOLTIP_LAC,A semi-standard version of a modified CEC Consular-class cruiser that has long been popular with Republic Judicial Forces, serving in the Stark Hyperspace War and the Yinchorri Uprising. This specific configuration is excellent for anti-starfighter escort duty while other corvette models are more suited to missile loadouts or attacking larger ships.
@@ -1493,6 +1581,14 @@ TEXT_TOOLTIP_MODERNIZED_PROCURATOR_WEAP1,4x Heavy Quad Turbolasers: 2 / 2.0s / 7
 TEXT_TOOLTIP_MODERNIZED_PROCURATOR_WEAP2,4x Heavy Quad Ion Cannons: 2 / 2.0s / 7.5km
 TEXT_TOOLTIP_MODERNIZED_PROCURATOR_WEAP3,14x Medium Turbolasers: 2 / 1.0s / 6.5km
 TEXT_TOOLTIP_MPTAXL_WEAP1,1x Missile Trout: 9 / 16.66s / 1440m
+TEXT_TOOLTIP_MTT,The Multi-Troop Transport is a ponderous and heavily armored transport vehicle. Though only lightly armed, the MTT can carry 112 battle droids through a battlefield and rapidly deploy them via a hydraulic rack.
+TEXT_TOOLTIP_MTT_CARGO,A version of the Multi-Troop Transport used for supply lines. Its inner droid racks have been gutted, instead using the space to transport massive loads of cargo within its bulky frame.
+TEXT_TOOLTIP_MTT_CARGO_COMPANY,Company: 1x Cargo Multi-Troop Transport
+TEXT_TOOLTIP_MTT_COMPANY,Company: 1x Multi-Troop Transport
+TEXT_TOOLTIP_MTT_DEPLOY,Deploys: 1x B1 Battle Droid Assault Squad
+TEXT_TOOLTIP_MTT_HEALTH,Health: 900 (Heavy Vehicle)
+TEXT_TOOLTIP_MTT_MOVE,Speed: 0.75 | Turn: 1.0 
+TEXT_TOOLTIP_MTT_WEAP1,2x Heavy AI Blaster Cannons: 4 / 1.0s / 320m
 TEXT_TOOLTIP_MUNIFEX,Also known as the "Class 1000" for setting the modern KDY production batch size. A fragile but over-gunned frigate produced for the Trade Defence Force two centuries before the Clone Wars. Intended to eliminate similar-sized vessels while also being plentiful enough to mass-attack larger cruisers.
 TEXT_TOOLTIP_MUNIFEX_HULL,Hull: 900 (Frigate)
 TEXT_TOOLTIP_MUNIFEX_MOVE,Speed: 3.5 | Accel: 0.175 | Turn: 0.3
@@ -1508,7 +1604,7 @@ TEXT_TOOLTIP_NAVYCOMMANDO_SQUAD_MEDIC_WEAP1,9x Blaster Carbine: 3 / 1.25s / 220m
 TEXT_TOOLTIP_NEBULONB2,A short lived successor to the venerable Nebulon-B. While not as popular as preceding and succeeding Kuati frigates, the B2 still packed a respectable armament that allowed it to threaten larger and smaller vessels alike.
 TEXT_TOOLTIP_NEBULONB2_HULL,Hull: 950 (Frigate)
 TEXT_TOOLTIP_NEBULONB2_MOVE,Speed: 4.2 | Accel: 0.175 | Turn: 0.4
-TEXT_TOOLTIP_NEBULONB2_SHIELD,Shield: 900 (15.75r/R) (Frigate)
+TEXT_TOOLTIP_NEBULONB2_SHIELD,Shields: 900 (15.75r/R) (Frigate)
 TEXT_TOOLTIP_NEBULONB2_SQUADRON,Fighters: 0.5 / 0.5
 TEXT_TOOLTIP_NEBULONB2_WEAP1,2x Medium Dual Turbolasers: 2 / 3.33s / 3.1km
 TEXT_TOOLTIP_NEBULONB2_WEAP2,4x Light Turbolasers: 2 / 1.90s / 2.6km
@@ -1543,6 +1639,11 @@ TEXT_TOOLTIP_OG9HOMINGSPIDERDROID_HEALTH,Health: 150 (Light Vehicle)
 TEXT_TOOLTIP_OG9HOMINGSPIDERDROID_MOVE,Speed: 1.25 | Turn: 4.0
 TEXT_TOOLTIP_OG9HOMINGSPIDERDROID_WEAP1,1x AV Beam Cannon: 12 / 1.5s / 320m
 TEXT_TOOLTIP_OG9HOMINGSPIDERDROID_WEAP2,1x Heavy AI Blaster Cannon (AOE): 1 / 0.5s / 240m
+TEXT_TOOLTIP_PAC,No-frills ground transport adapted from the design of a commercial repulsorlift sled. Less protected than the larger MTT but faster and more suited to bulk transport.
+TEXT_TOOLTIP_PAC_COMPANY,Company: 4x Platoon Attack Craft
+TEXT_TOOLTIP_PAC_HEALTH,Health: 150 (Light Vehicle)
+TEXT_TOOLTIP_PAC_MOVE,Speed: 2.0 | Turn: 1.0 
+TEXT_TOOLTIP_PAC_WEAP1,2x Light AI Blaster Cannons: 4 / 1.5s / 240m
 TEXT_TOOLTIP_PIRA_LEEMAD,The chief administrator of the Lant Mining Corporation's operations in the Brak Sector. Despite having their own corporate security force, Lant Mining operations came under increasing pressure from rebel and pirate activity, spurring on closer cooperation with the Imperial authorities in the Brak Sector. 
 TEXT_TOOLTIP_POLLUX,Pollux was one half of the Dioskouroi, a pair of elite shapeshifting operatives in the service of High Admiral Tharkus. Able to assume the appearance of others, Pollux used his unusual abilities to infiltrate enemy ranks, gather intelligence, and carry out covert assignments alongside his partner, Kastor.
 TEXT_TOOLTIP_POLLUX_HAX,Pollux Hax was among the Emperor Palpatine's closest advisers and the longtime head of the Imperial Propaganda Dissemination Division of COMPNOR. As an ardent advocate of the New Order, Hax spent his entire career spreading propaganda in favor of the Emperor and his ideology. His expertise in information control and political indoctrination aided the suppression of dissent across the galaxy.
@@ -1675,6 +1776,12 @@ TEXT_TOOLTIP_SHADOWTROOPER_M_SQUAD_WEAP1,9x E11 Blaster Carbine: 3 / 1.25s / 220
 TEXT_TOOLTIP_SHADOWTROOPER_M_SQUAD_WEAP2,1x T-21 Repeating Blaster: 5 / 1.0s / 240m
 TEXT_TOOLTIP_SHADOWTROOPER_M_SQUAD_WEAP3,1x Ion Grenade: 1 / 15.0s / 200m
 TEXT_TOOLTIP_SHARAOR,A female Draethos with a long career in law enforcement dating back to before the Clone Wars. After fleeing from Separatist occupation, she took a job as a private security officer for TaggeCo, a position she would keep throughout the Galactic Civil War and beyond.
+TEXT_TOOLTIP_SHC,Ancient Sith vessels that millennia ago terrorized the Republic. While mostly forgotten today, some of these hulls were either recreated from schematics or survived in secret Sith arsenals or in the hands of roaming bands of darksiders or Sith cultists. While by no means equal to modern warships, when modified they can still serve as fleet support vessels or raiders, especially after millennia of bespoke modifications.
+TEXT_TOOLTIP_SHC_HULL,Hull: 1280 (Frigate)
+TEXT_TOOLTIP_SHC_MOVE,Speed: 3.5 | Accel: 0.075 | Turn: 0.4
+TEXT_TOOLTIP_SHC_SHIELD,Shields: 950 (7.125/R) (Corvette)
+TEXT_TOOLTIP_SHC_SQUADRON,Fighters: 1 / 0.5 | Bombers: 0.5 / 0.5
+TEXT_TOOLTIP_SHC_WEAP1,6x Medium Turbolaser Cannons: 1 / 5.0s / 3.55km
 TEXT_TOOLTIP_SHIELDED_AT_AP_COMPANY,Company: 1x Shielded AT-AP Walker
 TEXT_TOOLTIP_SHIELDED_ATAP,Outfitted with a compact shield generator, the Shielded AT-AP sacrifices some structural durability in exchange for renewable shielding, improving its survivability while retaining its anti-armor role.
 TEXT_TOOLTIP_SHIELDED_ATAP_HEALTH,Health 225 (Medium Vehicle)
@@ -1695,6 +1802,8 @@ TEXT_TOOLTIP_SITH_ASSASSIN,Masters of subterfuge, Sith Assassins work unseen on 
 TEXT_TOOLTIP_SITH_ASSASSIN_HEALTH,Health: 80 [2%/5s] (Hero)
 TEXT_TOOLTIP_SITH_ASSASSIN_MOVE,Speed: 1.5
 TEXT_TOOLTIP_SITH_ASSASSIN_WEAP1,1x Lightsaber: 1 / 0.4s / 1m
+TEXT_TOOLTIP_SITH_BOMBER,A further development of Sith fighter designs that carries a dangerous load of ordnance in a fast attack package. Moderately more durable than the standard Sith Interceptor but still requires some escort against hostile starfighters.
+TEXT_TOOLTIP_SITH_INTERCEPTOR,A synthesis of ancient Sith hull forms, Rakatan engines, and many other sources, these light fighters combine high speed and excellent maneuverability into a fragile but inexpensive package deployed in mass quantities.
 TEXT_TOOLTIP_SITH_KNIGHT_COMPANY,A trio of Sith Knights that combine the schools of Assassin, Marauder, and Sorcerer, each able to weave terror on the battlefield in service to the Sith.
 TEXT_TOOLTIP_SITH_MARAUDER,The most ferocious Sith warriors, Marauders seek strength in war and their rage. Their unmatched aggression makes them fierce fighters that can cut through squads of enemy infantry with ease, and they are eager to clash their blades with any Jedi they encounter.
 TEXT_TOOLTIP_SITH_MARAUDER_HEALTH,Health: 90 [2%/5s] (Hero)
@@ -1911,6 +2020,13 @@ TEXT_TOOLTIP_VENATOR_PATROL_WEAP2,2x Light Turbolasers: 2 / 3.33s / 5.2km
 TEXT_TOOLTIP_VENATOR_PATROL_WEAP3,2x Medium Dual Ion Cannons: 1 / 5.0s / 6.2km
 TEXT_TOOLTIP_VENATOR_PATROL_WEAP4,2x Light Dual Laser Cannons: 2 / 1.0s / 3.7km
 TEXT_TOOLTIP_VENATOR_PATROL_WEAP5,2x Light Concussion Missiles: 4 / 10.0s / 4.2km
+TEXT_TOOLTIP_VENATOR_SQUADRON_ZETA,Fighters: 3 / 3 | Bombers: 1 / 2
+TEXT_TOOLTIP_VENATOR_WEAP1_ZETA,4x Ultraheavy Ion Cannons: 2 / 2.5s / 8.2km
+TEXT_TOOLTIP_VENATOR_WEAP2_ZETA,2x Heavy Dual Turbolasers: 1 / 5.0s / 7.2km
+TEXT_TOOLTIP_VENATOR_WEAP3_ZETA,2x Heavy Turbolasers: 2 / 3.3s / 7.2km
+TEXT_TOOLTIP_VENATOR_WEAP4_ZETA,2x Heavy Dual Ion Cannons: 1 / 5.0s / 7.2km
+TEXT_TOOLTIP_VENATOR_WEAP5_ZETA,2x Proton Torpedoes: 2 / 20.0s / 5.2km
+TEXT_TOOLTIP_VENATOR_ZETA,--TODO coyote--
 TEXT_TOOLTIP_VICTORY_PATROL,One of the many post-Clone Wars configurations of the common Victory-Class Star Destroyer. This variant stripped the missiles in favor of a light armament specialized to deal with smaller, lighter enemy craft while being less expensive to maintain and deploy as the fully loaded models. Very popular with garrisons in remote Sectors with limited resources as a result, they provided a way to project power without committing heavy assets. While not as dangerous as most other variants, they were still capable of dealing with most common pirate and rebel threats in backwater regions.
 TEXT_TOOLTIP_VICTORY2_CARRIER,A refitted star destroyer for system patrol and anti-piracy duties in remote sectors using the common Victory II-Class hull as a base. With much of the onboard cargo capacity converted to housing fighter craft and support systems, the operational range is lower than usual for patrol ships, so they mostly guard Imperial outposts and transit hubs. While the firepower is scaled back to accommodate the increased power usage of the command and control systems, this variant can still defend itself well from attackers in a lower weight class while supporting allied forces with its complement.
 TEXT_TOOLTIP_VICTORY2_SHIELD_CARRIER,Shields: 3000 / [37.5/R] (Heavy Frigate)
@@ -1932,6 +2048,17 @@ TEXT_TOOLTIP_VINDICATOR_CARRIER_WEAP4,1x Medium Laser Cannon: 2 / 0.5s / 3.6km
 TEXT_TOOLTIP_VOSS,Lieutenant Voss was a young Imperial officer and trusted aide to High Admiral Tharkus. Frequently entrusted with carrying out the High Admiral's orders, Voss commanded Imperial troops during Tharkus's operations and assisted in his efforts to track Luke Skywalker and uncover the location of the Heart of the Jedi.
 TEXT_TOOLTIP_VSHIELDED_RESEARCH,Refit Imperial walkers with shield generators inspired by the AT-XT, exchanging some hull integrity for renewable defensive protection against sustained enemy fire. (Replaces AT-ST/A, AT-AP, and AT-AT/AT-AT Turbolaser Refit)
 TEXT_TOOLTIP_VULTURE_DROID,A small droid fighter that relies on numbers and maneuverability to win dogfights. While modular enough to carry munitions, they are often replaced with extra fuel slugs to increase flight time from being minutes long. They are best used to swarm enemy fighters and bombers.
+TEXT_TOOLTIP_VX_AA_DROID,A configuration of the VX series artillery droids, armed with flak missiles to protect against aerial assaults. With its lighter frame enabling it to move faster compared to long-range artillery models and a token anti-infantry laser, this droid is aptly suited for all its users anti-air needs.
+TEXT_TOOLTIP_VX_AA_DROID_COMPANY,Company: 4x VX-6 Anti-Air Droid
+TEXT_TOOLTIP_VX_AA_DROID_HEALTH,Health: 65 (Light Vehicle)
+TEXT_TOOLTIP_VX_AA_DROID_MOVE,Speed: 1.75 | Turn: 1.0
+TEXT_TOOLTIP_VX_AA_DROID_WEAP1,1x Flak Missile: 2 / 2.0s / 400m
+TEXT_TOOLTIP_VX_AA_DROID_WEAP2,1x Light AI Blaster Cannon: 4 / 1.0s / 200m
+TEXT_TOOLTIP_VX_ARTILLERY_DROID,A simple and reliable military droid model employed and maintained for millenia which was sold to nearly everyone who would pay by Czerka Corporation. Consists of little more than a tracked base, targeting sensors, and support for racks of missiles. Useful for bombarding enemy positions at range.
+TEXT_TOOLTIP_VX_ARTILLERY_DROID_COMPANY,Company: 2x VX-series Artillery Droid
+TEXT_TOOLTIP_VX_ARTILLERY_DROID_HEALTH,Health: 75 (Light Vehicle)
+TEXT_TOOLTIP_VX_ARTILLERY_DROID_MOVE,Speed: 1.5 | Turn: 1.0
+TEXT_TOOLTIP_VX_ARTILLERY_DROID_WEAP1,1x Proton Missile: 4 / 14.8s / 1440m
 TEXT_TOOLTIP_X1_HEALTH,Health: 190 [2%/5s] (Hero)
 TEXT_TOOLTIP_X1_MOVE,Speed: 1.1
 TEXT_TOOLTIP_X1_WEAP1,1x Lightsaber: 1 / 0.1s / 1m
@@ -1980,6 +2107,9 @@ TEXT_UNIT_BATCH_FIGHTERS_RESEARCH,Starfighter Improvement Program
 TEXT_UNIT_BATCH_INFANTRY_RESEARCH,Infantry Reform Program
 TEXT_UNIT_BATCH_SHIPS_RESEARCH,Shipyard Overhaul Program
 TEXT_UNIT_BATCH_VEHICLE_RESEARCH,Ground Vehicle Reform Program
+TEXT_UNIT_BATTLE_DROID_MTT_SQUAD,B1 Battle Droid Assault Squad
+TEXT_UNIT_BATTLEDROID_AT_LIGHT,B1 Battle Droid Light AT
+TEXT_UNIT_BATTLEDROID_GRENADE,B1 Battle Droid Grenadier
 TEXT_UNIT_BAYONET,Bayonet Light Cruiser
 TEXT_UNIT_BELBULLAB22,Belbullab-22
 TEXT_UNIT_BELBULLAB23,Belbullab-23
@@ -1988,6 +2118,12 @@ TEXT_UNIT_BRAK_FIGHTERS_RESEARCH,Fighter Modernization Program
 TEXT_UNIT_BRAK_FLEET_RESEARCH,Brak Sector Fleet Modernization Program
 TEXT_UNIT_BRANDEI_ISD_RESEARCH,Stealth ISD Research
 TEXT_UNIT_BTLA2_Y_WING,BTL-A2 Y-wing
+TEXT_UNIT_BX_COMMANDO,BX Commando Droid
+TEXT_UNIT_BX_COMMANDO_AT_LIGHT,BX Commando Droid Light AT
+TEXT_UNIT_BX_COMMANDO_GRENADIER,BX Commando Droid Grenadier
+TEXT_UNIT_BX_COMMANDO_GUNNER,BX Commando Droid Gunner
+TEXT_UNIT_BX_COMMANDO_OFFICER,BX Commando Droid Officer
+TEXT_UNIT_BX_COMMANDO_SNIPER,BX Commando Droid Sniper
 TEXT_UNIT_C_HUTT_RESEARCH,Utilize Hutt Connections
 TEXT_UNIT_C_MDHC_RESEARCH,DHC Modernisation
 TEXT_UNIT_CARRACK_LASERS,Carrack Cruiser (Lasers)
@@ -2014,6 +2150,8 @@ TEXT_UNIT_CR25,CR25 Transport
 TEXT_UNIT_CR90B,CR90B Gunboat
 TEXT_UNIT_CUSTOMS_CORVETTE_GUNBOAT,Customs Corvette Gunboat
 TEXT_UNIT_DASTA_PROCURE_FIGHTERS,Fighter Procurement Deal
+TEXT_UNIT_DEFOLIATOR,Defoliator Deployment Tank
+TEXT_UNIT_DERRIPHAN,Derriphan Battleship
 TEXT_UNIT_DIAMOND,Diamond Cruiser
 TEXT_UNIT_DREADNAUGHT_I,Dreadnaught Heavy Cruiser Interdictor
 TEXT_UNIT_DREADNAUGHT_MISSILE_PROTEUS,Dreadnaught Missile Cruiser
@@ -2047,12 +2185,16 @@ TEXT_UNIT_HEAVY_PDF_PLATOON,Heavy PDF Platoon
 TEXT_UNIT_HEAVY_PDF_ROCKET,Heavy PDF Rocket Trooper
 TEXT_UNIT_HEAVY_PDF_SQUAD,Heavy PDF Squad
 TEXT_UNIT_HEAVY_PDF_TROOPER,Heavy PDF Trooper
+TEXT_UNIT_HEAVY_STRIKE_CRUISER,Heavy Strike Cruiser
 TEXT_UNIT_HORNET,Hornet Carrier
 TEXT_UNIT_IMPERIAL_LEVIATHAN,Imperial Leviathan
 TEXT_UNIT_INVINCIBLE_TENDER,Invincible Dreadnaught Fleet Tender
 TEXT_UNIT_INVINCIBLE_UPGUNNED,Modernized Invincible Dreadnaught
 TEXT_UNIT_ION_VIGIL,Customs Refit Vigil Corvette
 TEXT_UNIT_IXIYEN_FIGHTER,Ixiyen Fighter
+TEXT_UNIT_JU9_JUGGERNAUT_DROID,JU-9 Juggernaut War Droid
+TEXT_UNIT_JU9_JUGGERNAUT_DROID_COMPANY,JU-9 Juggernaut War Droid Platoon
+TEXT_UNIT_JU9_JUGGERNAUT_DROID_SQUAD,JU-9 Juggernaut War Droid Squad
 TEXT_UNIT_KDY_DEMO_SHIP,KDY Demonstration Dreadnought
 TEXT_UNIT_KIHRAXZ,Kihraxz Fighter
 TEXT_UNIT_KLUCREHULK_RESEARCH,Remilitarize Lucrehulks
@@ -2074,6 +2216,7 @@ TEXT_UNIT_MILITARY_SOLDIER_MEDIC,Local Military Medic
 TEXT_UNIT_MILITARY_SOLDIER_MEDIC_SQUAD,Local Military Medic Squad
 TEXT_UNIT_MINI_CARRACK,Long Range Assault Shuttle
 TEXT_UNIT_MODERNIZED_PROCURATOR,Modernized Procurator Battlecruiser
+TEXT_UNIT_MTT,Multi-Troop Transport
 TEXT_UNIT_MUNIFEX,Munifex Light Cruiser
 TEXT_UNIT_NAVYCOMMANDO_MEDIC,Navy Commando Medic
 TEXT_UNIT_NAVYCOMMANDO_MEDIC_SQUAD,Navy Commando Medic Squad
@@ -2095,6 +2238,8 @@ TEXT_UNIT_NIVERS_MISSILE_FIGHTER_RESEARCH,Research: Missile TIE Fighter & V-Wing
 TEXT_UNIT_NTB_630,NTB-630 Naval Bomber
 TEXT_UNIT_OG9_COMPANY,OG-9 Homing Spider Droid Company
 TEXT_UNIT_OG9HOMINGSPIDERDROID,OG-9 Homing Spider Droid
+TEXT_UNIT_PAC,Platoon Attack Craft
+TEXT_UNIT_PAC_COMPANY,Platoon Attack Craft Company
 TEXT_UNIT_PHASE_TWO_AT_HEAVY,Republic Surplus Trooper Heavy AT 
 TEXT_UNIT_PHASE_TWO_AT_LIGHT,Republic Surplus Trooper Light AT 
 TEXT_UNIT_PHASE_TWO_CARBINER,Republic Surplus Trooper Carbineer 
@@ -2149,6 +2294,7 @@ TEXT_UNIT_SHADOW_ULAV,Shadow Ultra-Light Assault Vehicle
 TEXT_UNIT_SHADOW_ULAV_COMPANY,Shadow ULAV Company
 TEXT_UNIT_SHADOW_VENGEANCE_DREADNOUGHT,Shadow Vengeance Star Dreadnought
 TEXT_UNIT_SHADOW_VIGIL,Shadow Vigil Corvette
+TEXT_UNIT_SHC,Sith Heavy Carrier
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_ELITE,Elite Heavy TIE Interceptor
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_ION,Ion Refit Heavy TIE Interceptor
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_MISSILE,Missile Heavy TIE Interceptor
@@ -2161,6 +2307,14 @@ TEXT_UNIT_SHIELDED_AT_ST_A_WALKER_COMPANY,Shielded AT-ST/A Company
 TEXT_UNIT_SHIELDED_MISSILE_TIE_FIGHTER,Shielded Missile TIE Fighter
 TEXT_UNIT_SHIELDED_TIE_BOMBER,Shielded TIE Bomber
 TEXT_UNIT_SITH_ASSASSIN,Sith Assassin
+TEXT_UNIT_SITH_BOMBER,Sith Bomber
+TEXT_UNIT_SITH_BOMBER_SQUADRON,Sith Bomber Squadron
+TEXT_UNIT_SITH_BOMBER_SQUADRON_HALF,Sith Bomber Squadron 1/2
+TEXT_UNIT_SITH_BOMBER_SQUADRON2,Sith Bomber Squadron x2
+TEXT_UNIT_SITH_INTERCEPTOR,Sith Interceptor
+TEXT_UNIT_SITH_INTERCEPTOR_SQUADRON,Sith Interceptor Squadron
+TEXT_UNIT_SITH_INTERCEPTOR_SQUADRON_HALF,Sith Interceptor Squadron 1/2
+TEXT_UNIT_SITH_INTERCEPTOR_SQUADRON2,Sith Interceptor Squadron x2
 TEXT_UNIT_SITH_KNIGHT_COMPANY,Sith Knight Company
 TEXT_UNIT_SITH_MARAUDER,Sith Marauder
 TEXT_UNIT_SITH_SLAYER,Sith Slayer
@@ -2234,11 +2388,16 @@ TEXT_UNIT_VCX820,VCX-820 Escort Freighter
 TEXT_UNIT_VECTOR,Vector Star Destroyer
 TEXT_UNIT_VENATOR_8X,Venator Star Destroyer Refit
 TEXT_UNIT_VENATOR_PATROL,Venator Patrol Destroyer
+TEXT_UNIT_VENATOR_ZETA,Venator Star Destroyer Zeta Refit
 TEXT_UNIT_VICTORY_DESTROYER_MK2_CARRIER,Victory-II Star Destroyer Carrier Refit
 TEXT_UNIT_VICTORY_PATROL,Patrol Victory-I Star Destroyer
 TEXT_UNIT_VINDICATOR_CARRIER,Vindicator Heavy Carrier
 TEXT_UNIT_VSHIELDED_RESEARCH,Shielded Walker Research
 TEXT_UNIT_VULTURE_DROID,Vulture Droid Mark 1
+TEXT_UNIT_VX_AA_DROID,VX-6 Anti-Air Droid
+TEXT_UNIT_VX_AA_DROID_COMPANY,VX-6 Anti-Air Droid Company
+TEXT_UNIT_VX_ARTILLERY_DROID,VX-series Artillery Droid
+TEXT_UNIT_VX_ARTILLERY_DROID_COMPANY,VX-series Artillery Droid Company
 TEXT_UNIT_YV929,YV-929 Armed Freighter
 TEXT_UNIT_Z95_HEADHUNTER_MODERNIZED,Modernized Z-95 Headhunter
 TEXT_V_WING_ELITE_GUARD_SQUADRON,Elite Guard V-wing Squadron
@@ -2275,97 +2434,3 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
-TEXT_GOVERNMENT_PROTEUS_SHIPYARD_DISPLAY_RENDILI1,Customs Corvette Gunboat: 4 / 0
-TEXT_UNIT_JU9_JUGGERNAUT_DROID,JU-9 Juggernaut War Droid
-TEXT_UNIT_JU9_JUGGERNAUT_DROID_COMPANY,JU-9 Juggernaut War Droid Platoon
-TEXT_UNIT_JU9_JUGGERNAUT_DROID_SQUAD,JU-9 Juggernaut War Droid Squad
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID,A war droid derived from similar concepts as the Holowan IG-series, though amusingly more reminiscent of their future products than ones of a similar age. Favored by petty local warlords and mercenary forces for antivehicle support and defensive operations, they function best against heavier targets but are intended to be screened by normal infantry.
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_COMPANY,Company: 25x JU-9 Juggernaut War Droid
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_COMPANY_WEAP1,25x Heavy Blaster Pistol: 1 / 1.5s / 220m
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_COMPANY_WEAP2,25x Heavy AV Missile Launcher: 1 / 9.0s / 320m
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_HEALTH,Health: 23 (Droid)
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_MOVE,Speed: 0.9 
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD,Squad: 5x JU-9 Juggernaut War Droid
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD_WEAP1,5x Heavy Blaster Pistol: 1 / 1.5s / 220m
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD_WEAP2,5x Heavy AV Missile Launcher: 1 / 9.0s / 320m
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_WEAP1,1x DL-44 Blaster Pistol: 1 / 1.5s / 220m
-TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_WEAP2,1x Heavy AV Missile Launcher: 1 / 9.0s / 320m
-TEXT_UNIT_BX_COMMANDO,BX Commando Droid
-TEXT_UNIT_BX_COMMANDO_AT_LIGHT,BX Commando Droid Light AT
-TEXT_UNIT_BX_COMMANDO_GRENADIER,BX Commando Droid Grenadier
-TEXT_UNIT_BX_COMMANDO_GUNNER,BX Commando Droid Gunner
-TEXT_UNIT_BX_COMMANDO_OFFICER,BX Commando Droid Officer
-TEXT_UNIT_BX_COMMANDO_SNIPER,BX Commando Droid Sniper
-TEXT_TOOLTIP_BX_COMMANDO,Highly advanced battle droids with enhanced armor, reflexes, and sophisticated combat and infiltration protocols. They are substantially faster and stronger than a B1 unit in performance but too expensive for line infantry. They are suitable for raiding, anti-infantry duties, and guarding VIP's.
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY,Company: 24x BX Commando Droid
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP1,6x Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP2,8x Blaster Sniper Rifle: 1 / 3.0s / 320m
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP3,6x Light AV Missile Launcher: 1 / 9.0s / 280m
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP4,2x Blaster Cannon: 1 / 1.0s / 240m
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP5,2x Concussion Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP6,8x Thermal Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP7,2x Wrist Light Proton Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_HEALTH,Health: 24 (Droid)
-TEXT_TOOLTIP_BX_COMMANDO_MOVE,Speed: 1.4 
-TEXT_TOOLTIP_BX_COMMANDO_OFFICER,Officer-marked BX intended to lead teams of the commando units in operations. It is slightly more protected than other members of the squad.
-TEXT_TOOLTIP_BX_COMMANDO_OFFICER_HEALTH,Health: 28 (Droid)
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD,Squad: 4x BX Commando Droid
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD1_WEAP1,4x Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD1_WEAP2,1x Concussion Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD1_WEAP3,1x Thermal Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD2_WEAP1,4x Blaster Sniper Rifle: 1 / 3.0s / 320m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP1,1x Blaster Cannon: 1 / 1.0s / 240m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP2,3x Light AV Missile Launcher: 1 / 9.0s / 280m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP3,3x Thermal Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_SQUAD3_WEAP4,1x Wrist Light Proton Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP1,1x Modified E-5 Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP2,1x Sniper Rifle: 1 / 3.0s / 320m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP3,1x RPS-6 Rocket Launcher: 1 / 9.0s / 280m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP4,1x BX Blaster Cannon: 1 / 1.0s / 240m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP5,1x Concussion Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP6,1x Thermal Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_BX_COMMANDO_WEAP7,1x Wrist Light Proton Grenade: 1 / 15.0s / 200m
-TEXT_UNIT_VX_AA_DROID,VX-6 Anti-Air Droid
-TEXT_UNIT_VX_AA_DROID_COMPANY,VX-6 Anti-Air Droid Company
-TEXT_UNIT_VX_ARTILLERY_DROID,VX-series Artillery Droid
-TEXT_UNIT_VX_ARTILLERY_DROID_COMPANY,VX-series Artillery Droid Company
-TEXT_TOOLTIP_VX_AA_DROID,A configuration of the VX series artillery droids, armed with flak missiles to protect against aerial assaults. With its lighter frame enabling it to move faster compared to long-range artillery models and a token anti-infantry laser, this droid is aptly suited for all its users anti-air needs.
-TEXT_TOOLTIP_VX_AA_DROID_COMPANY,Company: 4x VX-6 Anti-Air Droid
-TEXT_TOOLTIP_VX_AA_DROID_HEALTH,Health: 65 (Light Vehicle)
-TEXT_TOOLTIP_VX_AA_DROID_MOVE,Speed: 1.75 | Turn: 1.0
-TEXT_TOOLTIP_VX_AA_DROID_WEAP1,1x Flak Missile: 2 / 2.0s / 400m
-TEXT_TOOLTIP_VX_AA_DROID_WEAP2,1x Light AI Blaster Cannon: 4 / 1.0s / 200m
-TEXT_TOOLTIP_VX_ARTILLERY_DROID,A simple and reliable military droid model employed and maintained for millenia which was sold to nearly everyone who would pay by Czerka Corporation. Consists of little more than a tracked base, targeting sensors, and support for racks of missiles. Useful for bombarding enemy positions at range.
-TEXT_TOOLTIP_VX_ARTILLERY_DROID_COMPANY,Company: 2x VX-series Artillery Droid
-TEXT_TOOLTIP_VX_ARTILLERY_DROID_HEALTH,Health: 75 (Light Vehicle)
-TEXT_TOOLTIP_VX_ARTILLERY_DROID_MOVE,Speed: 1.5 | Turn: 1.0
-TEXT_TOOLTIP_VX_ARTILLERY_DROID_WEAP1,1x Proton Missile: 4 / 14.8s / 1440m
-TEXT_UNIT_PAC,Platoon Attack Craft
-TEXT_UNIT_PAC_COMPANY,Platoon Attack Craft Company
-TEXT_TOOLTIP_PAC,No-frills ground transport adapted from the design of a commercial repulsorlift sled. Less protected than the larger MTT but faster and more suited to bulk transport.
-TEXT_TOOLTIP_PAC_COMPANY,Company: 4x Platoon Attack Craft
-TEXT_TOOLTIP_PAC_HEALTH,Health: 150 (Light Vehicle)
-TEXT_TOOLTIP_PAC_MOVE,Speed: 2.0 | Turn: 1.0 
-TEXT_TOOLTIP_PAC_WEAP1,2x Light AI Blaster Cannons: 4 / 1.5s / 240m
-TEXT_UNIT_DEFOLIATOR,Defoliator Deployment Tank
-TEXT_TOOLTIP_DEFOLIATOR,An unusual artillery piece designed by Lok Durd to fit onto an AAT chasis. Specialty munitions use a chain-reaction incendiary energy type to cause effective wide-area damage against less-protected organic infantry and operators, but little against shielded or armoured targets. This model being built atop an AAT-1 provides the artillery with the defensive capabilities of the base design.
-TEXT_TOOLTIP_DEFOLIATOR_COMPANY,Company: 1x Defoliator Deployment Tank
-TEXT_TOOLTIP_DEFOLIATOR_HEALTH,Health: 300 (Medium Vehicle)
-TEXT_TOOLTIP_DEFOLIATOR_MOVE,Speed: 1.0 | Turn: 2.0 
-TEXT_TOOLTIP_DEFOLIATOR_WEAP1,1x Defoliator Artillery Cannon: 1 / 8.333s / 1440m
-TEXT_TOOLTIP_DEFOLIATOR_WEAP2,2x AI Blaster Cannons: 2 / 1.0s / 240m
-TEXT_TOOLTIP_DEFOLIATOR_WEAP3,1x Light AI Blaster Cannon: 2 / 0.5s / 200m
-TEXT_TOOLTIP_DEFOLIATOR_WEAP4,1x Light Proton Missile: 2 / 15.0s / 320m
-TEXT_TOOLTIP_DEFOLIATOR_WEAP5,1x Concussion Missile: 2 / 15.0s / 320m
-TEXT_UNIT_MTT,Multi-Troop Transport
-TEXT_TOOLTIP_MTT,The Multi-Troop Transport is a ponderous and heavily armored transport vehicle. Though only lightly armed, the MTT can carry 112 battle droids through a battlefield and rapidly deploy them via a hydraulic rack.
-TEXT_TOOLTIP_MTT_CARGO,A version of the Multi-Troop Transport used for supply lines. Its inner droid racks have been gutted, instead using the space to transport massive loads of cargo within its bulky frame.
-TEXT_TOOLTIP_MTT_CARGO_COMPANY,Company: 1x Cargo Multi-Troop Transport
-TEXT_TOOLTIP_MTT_COMPANY,Company: 1x Multi-Troop Transport
-TEXT_TOOLTIP_MTT_DEPLOY,Deploys: 1x B1 Battle Droid Assault Squad
-TEXT_TOOLTIP_MTT_HEALTH,Health: 900 (Heavy Vehicle)
-TEXT_TOOLTIP_MTT_MOVE,Speed: 0.75 | Turn: 1.0 
-TEXT_TOOLTIP_MTT_WEAP1,2x Heavy AI Blaster Cannons: 4 / 1.0s / 320m
-TEXT_UNIT_BATTLEDROID_GRENADE,B1 Battle Droid Grenadier
-TEXT_UNIT_BATTLEDROID_AT_LIGHT,B1 Battle Droid Light AT
-TEXT_UNIT_BATTLE_DROID_MTT_SQUAD,B1 Battle Droid Assault Squad
