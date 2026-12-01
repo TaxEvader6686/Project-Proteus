@@ -39,7 +39,7 @@ return {
 			UnlockList = {
 				-- Space
 				"IPV1", "Tartan_Patrol_Cruiser", "Raider_II_Corvette", "Carrack_Cruiser", "Strike_Cruiser_Light", "Strike_Cruiser", "Strike_Interdictor", "Victory_II_Frigate",
-				"Proteus_Cargo_Ship", "Acclamator_II", "Gladiator_II", "Victory_II_Star_Destroyer", "Imperial_II_Frigate", 
+				"Proteus_Cargo_Ship", "Acclamator_II", "Gladiator_II", "Victory_II_Star_Destroyer", "Heavy_Strike_Cruiser", 
 				"Imperial_II_Star_Destroyer_Ion", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer", 
 				"Allegiance_Battlecruiser", "Torpedo_Sphere", "Bellator_Star_Dreadnought",
 				-- Ground
@@ -422,7 +422,7 @@ return {
 			HeroList = {"Krieg_Immobilizer", "Syn_Silooth", "Darcc_Team", "Pekt_Team", "Merili_Team", "Gurnst_Team"},
 			UnlockList = {
 				-- Space
-				"YZ_775_Freighter_Group", "Imperial_CR90", "Ipv1_Gunboat_Proteus", "Proteus_Kaloth", "Interceptor_I_Frigate", "Interceptor_IV_Frigate", "Tartan_Patrol_Cruiser", "Starbolt", "Victory_I_Frigate", "CC7700",
+				"YZ_775_Freighter_Group", "Imperial_CR90", "Ipv1_Gunboat_Proteus", "Proteus_Kaloth", "Interceptor_IV_Frigate", "Tartan_Patrol_Cruiser", "Starbolt", "Victory_I_Frigate", "CC7700",
 				"Acclamator_Patrol_Refit", "Acclamator_II", "Pursuit_Light_Cruiser", "Super_Transport_XI_Modified_Pirate", "Lictor", "Neutron_Star", "Space_Arc_Cruiser", "Victory_I_Star_Destroyer", "Venator_Star_Destroyer",
 				"Imperial_I_Star_Destroyer_Carrier", "Imperial_II_Star_Destroyer", "Tector_Star_Destroyer", "Secutor_Star_Destroyer", 
 				"Communications_Battlecruiser", "Executor_Star_Dreadnought",

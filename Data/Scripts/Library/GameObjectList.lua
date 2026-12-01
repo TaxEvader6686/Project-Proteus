@@ -367,6 +367,8 @@ return {
 ["HARRSK_WHIRLWIND"] = true,
 ["HARSH_CAULDRON"] = true,
 ["HEAVY_MINSTREL_YACHT"] = true,
+["HEAVY_STRIKE_CRUISER"] = true,
+["HEAVY_STRIKE_CARRIER"] = true,
 ["HEGGEL_TABAL"] = true,
 ["HERA_STARHAWK"] = true,
 ["HILMA_BLOODTHIRSTY"] = true,
