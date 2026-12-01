@@ -1,8 +1,7 @@
 <?xml version='1.0' encoding='us-ascii'?>
 <HardPoints>
 
-	<!-- Nu-Class Attack Shuttle -->
-		
+<!-- Nu-Class Attack Shuttle -->
 	<HardPoint Name="HP_Nu_Shuttle_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -146,9 +145,8 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!--Manta Assault Fighter-->
-	
-		<HardPoint Name="HP_Manta_00">
+<!--Manta Assault Fighter-->
+	<HardPoint Name="HP_Manta_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>
@@ -233,8 +231,7 @@
 
     </HardPoint>
 
-	<!-- Kihraxz -->
-
+<!-- Kihraxz -->
 	<HardPoint Name="HP_Kihraxz_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -285,8 +282,7 @@
 
 	</HardPoint>
 	
-	<!-- Ixiyen -->
-
+<!-- Ixiyen -->
 	<HardPoint Name="HP_Ixiyen_Laser_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -367,9 +363,8 @@
         <Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
 	</HardPoint>
 	
-	<!--Default ETA 6 Fighter-->
-	
-		<HardPoint Name="HP_Eta_Laser">
+<!--Default ETA 6 Fighter-->
+	<HardPoint Name="HP_Eta_Laser">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>
@@ -429,9 +424,8 @@
 
     </HardPoint>
 	
-	<!-- ETA Variants -->
-	
-	    <HardPoint Name="HP_Eta_Missile">
+<!-- ETA Variants -->
+	<HardPoint Name="HP_Eta_Missile">
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>No</Is_Targetable>
         <Is_Destroyable>No</Is_Destroyable>
@@ -471,8 +465,7 @@
 
     </HardPoint>
 	
-	<!-- NTB-630 -->
-
+<!-- NTB-630 -->
     <HardPoint Name="HP_NTB_630_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -563,9 +556,8 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
     </HardPoint>
 	
-	<!--Ion Interceptor Hardpoint-->
-	
-		<HardPoint Name="HP_Ion_Interceptor_00">
+<!-- Ion Interceptor -->
+	<HardPoint Name="HP_Ion_Interceptor_00">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>
@@ -594,8 +586,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 3.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!--TIE Variants-->
-	
+<!-- TIE Variants -->
 	<HardPoint Name="HP_TIE_AFCM_01">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -801,8 +792,7 @@
 		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!--Skipray Variants-->
-	
+<!-- Skipray Variants -->
 	<HardPoint Name="HP_SkiprayM_Torp">
 		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -933,8 +923,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 	
-	<!-- VCX-820 -->
-
+<!-- VCX-820 -->
 	<HardPoint Name="HP_VCX820_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1102,8 +1091,7 @@
 		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!-- YV-929 -->
-
+<!-- YV-929 -->
 	<HardPoint Name="HP_YV929_00">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1218,8 +1206,7 @@
 
     </HardPoint>
 	
-	<!-- Republic Z-95 -->
-
+<!-- Republic Z-95 -->
 	<HardPoint Name="HP_Republic_Z95_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1270,8 +1257,7 @@
 		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!-- Belbullab 22 -->
-
+<!-- Belbullab 22 -->
 	<HardPoint Name="HP_Belbullab22_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1328,8 +1314,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 3.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!-- Belbullab 23 -->
-
+<!-- Belbullab 23 -->
 	<HardPoint Name="HP_Belbullab23_00">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1350,8 +1335,7 @@
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
     </HardPoint>
 
-	<!-- Belbullab 24 -->
-
+<!-- Belbullab 24 -->
 	<HardPoint Name="HP_Belbullab24_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1442,8 +1426,7 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
     </HardPoint>
 	
-	<!-- Coyote Droid Bomber -->
-	
+<!-- Coyote Droid Bomber -->
 	<HardPoint Name="HP_Coyote_Bomber_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1593,8 +1576,7 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
     </HardPoint>
 	
-	<!-- TIE Light Bomber -->
-
+<!-- TIE Light Bomber -->
 	<HardPoint Name="HP_TIE_Light_Bomber_02">
 		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1653,8 +1635,7 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
     </HardPoint>
 	
-	<!-- BF2 Style TIE'S -->
-
+<!-- BF2 Style TIE'S -->
 	<HardPoint Name="HP_TIE_BF2_00">
 		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
 	    <Is_Targetable>No</Is_Targetable>
@@ -1701,8 +1682,7 @@
 		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!--Theta Assault Shuttle-->
-
+<!-- Theta Assault Shuttle -->
 	<HardPoint Name="HP_THETA_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1839,8 +1819,7 @@
 
     </HardPoint>
 	
-	<!--Hero Z95-->
-	
+<!-- Hero Z95 -->
 	<HardPoint Name="HP_Z95_Hero_Laser">
         <Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1896,8 +1875,7 @@
         <Fire_Inaccuracy_Distance> SuperCapital, 3.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
-	<!--Vulture Droid-->
-	
+<!-- Vulture Droid -->
 	<HardPoint Name="HP_Vulture_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1928,8 +1906,7 @@
 
 	</HardPoint>
 	
-	<!-- TIE Avenger Variants-->
-
+<!-- TIE Avenger Variants-->
     <HardPoint Name="HP_Avenger_01">
         <Type> HARD_POINT_WEAPON_TORPEDO </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2036,8 +2013,7 @@
         <Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
     </HardPoint>
 	
-	<!-- TIE/gt Variants -->
-
+<!-- TIE/gt Variants -->
     <HardPoint Name="HP_GT_Torp">
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2125,8 +2101,7 @@
         <Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
     </HardPoint>
 	
-	<!-- XG-1 Star Wing Variants-->
-
+<!-- XG-1 Star Wing Variants-->
     <HardPoint Name="HP_Starwing_04">
         <Type> HARD_POINT_WEAPON_TORPEDO </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2193,8 +2168,7 @@
 
     </HardPoint>
 	
-	<!-- TIE/LN -->
-
+<!-- TIE/LN -->
     <HardPoint Name="HP_TIE_Missile">
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2215,8 +2189,7 @@
 
     </HardPoint>
 	
-	<!-- V-Wing Ion -->
-
+<!-- V-Wing Ion -->
     <HardPoint Name="HP_Vwing_02">
         <Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2248,8 +2221,7 @@
 
     </HardPoint>
 
-	<!-- Modernized Z-95 -->
-
+<!-- Modernized Z-95 -->
 	<HardPoint Name="HP_Z95_Modernized_Flechette">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2293,8 +2265,7 @@
 		<Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
 	</HardPoint>
 
-	<!-- Torrent -->
-
+<!-- Torrent -->
 	<HardPoint Name="HP_Torrent_00">
 			<Type> HARD_POINT_WEAPON_LASER </Type>
             <Is_Targetable>No</Is_Targetable>
@@ -2340,8 +2311,7 @@
 			<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
     </HardPoint>
 
-	<!-- Trifighter -->
-    
+<!-- Trifighter -->
 	<HardPoint Name="HP_TriFighter_00">
 			<Type> HARD_POINT_WEAPON_LASER </Type>
 			<Is_Targetable>No</Is_Targetable>
@@ -2412,8 +2382,7 @@
 			<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
 	</HardPoint>
 
-	<!-- Aurek Hardpoints -->
-
+<!-- Aurek Hardpoints -->
 	<HardPoint Name="HP_Aurek_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2461,7 +2430,7 @@
 		<Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
 	</HardPoint>
 
-	<!-- TIE Oppressor Fighter-Bombers -->
+<!-- TIE Oppressor Fighter-Bombers -->
 	<HardPoint Name="HP_Oppressor_Missile">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2512,7 +2481,7 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
 	</HardPoint>
 
-	<!-- TIE Defender Bomber -->
+<!-- TIE Defender Bomber -->
 	<HardPoint Name="HP_TIE_DEFENDER_BOMBER_01">
 		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2576,4 +2545,121 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
 	</HardPoint>
 
+<!-- Sith Bomber -->
+	<!-- Slightly upgraded from RevRev as to not be completely useless -->
+	<HardPoint Name="HP_Sith_Bomber_00">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+
+		<Fire_Bone_A>MUZZLEB_00</Fire_Bone_A>
+		<Fire_Bone_B>MUZZLEB_01</Fire_Bone_B>
+		<Fire_Cone_Width>30.0</Fire_Cone_Width>
+		<Fire_Cone_Height>30.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Fighter_Laser_Cannon_Red</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
+		<Fire_Pulse_Count>2</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.1</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>500.0</Fire_Range_Distance>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_SFXEvent>Unit_Sith_Fighter_Fire</Fire_SFXEvent>
+
+		<Fire_Inaccuracy_Distance> Fighter, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<HardPoint Name="HP_Sith_Bomber_01">
+		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
+        <Is_Targetable>No</Is_Targetable>
+        <Is_Destroyable>No</Is_Destroyable>
+
+        <Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+		<Fire_Bone_B>MuzzleA_01</Fire_Bone_B>
+        <Fire_Cone_Width>120.0</Fire_Cone_Width>
+        <Fire_Cone_Height>120.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_Ship_Proton_Rocket_Light</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>33.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>33.0</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>1</Fire_Pulse_Count>
+        <Fire_Range_Distance>1500.0</Fire_Range_Distance>
+	    <Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_SFXEvent>Unit_Torpedo_Fire</Fire_SFXEvent>
+
+		<Fire_Inaccuracy_Distance> Gunship, 50.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 50.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 50.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceStructure, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
+
+		<Fire_Category_Restrictions> Fighter, Bomber </Fire_Category_Restrictions>
+		<Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
+    </HardPoint>
+
+	<HardPoint Name="HP_Sith_Bomber_02">
+		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
+        <Is_Targetable>No</Is_Targetable>
+        <Is_Destroyable>No</Is_Destroyable>
+
+		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+		<Fire_Bone_B>MuzzleA_01</Fire_Bone_B>
+		<Fire_Cone_Width>120.0</Fire_Cone_Width>
+		<Fire_Cone_Height>120.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Proton_Bomb_Light</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>33.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>33.0</Fire_Max_Recharge_Seconds>
+		<Fire_Pulse_Count>1</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.1</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>400.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Torpedo_Fire</Fire_SFXEvent>
+
+		<Fire_Inaccuracy_Distance> Corvette, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceHero, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SpaceStructure, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 6.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
+
+		<Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
+		<Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
+		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
+    </HardPoint>
+
+<!-- Sith Interceptor -->
+	<HardPoint Name="HP_Sith_Interceptor_00">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+
+		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+		<Fire_Bone_B>MuzzleA_01</Fire_Bone_B>
+		<Fire_Cone_Width>30.0</Fire_Cone_Width>
+		<Fire_Cone_Height>30.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Fighter_Laser_Cannon_Red</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
+		<Fire_Pulse_Count>2</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.1</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>500.0</Fire_Range_Distance>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+		<Fire_SFXEvent>Unit_Sith_Fighter_Fire</Fire_SFXEvent>
+
+		<Fire_Inaccuracy_Distance> Fighter, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
 </HardPoints>

@@ -12576,7 +12576,7 @@
 		<Lua_Script>Add_InstantActionUnit_Imperial_Proteus3</Lua_Script>
 	</UpgradeObject>
 
-	<UpgradeObject Name="IA_Imperial_I_Star_Destroyer_Hero_Refit_Proteus">
+	<UpgradeObject Name="IA_Imperial_I_Star_Destroyer_Upgunned">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Empire, Rebel, Underworld, Independent_Forces, Hutt_Cartels, Eriadu_Authority, Greater_Maldrood, Pentastar, Zsinj_Empire, Corellia, Corporate_Sector, Hapes_Consortium, Yevetha, EmpireoftheHand, SsiRuuvi_Imperium, Imperial_Proteus</Affiliation>
 		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>

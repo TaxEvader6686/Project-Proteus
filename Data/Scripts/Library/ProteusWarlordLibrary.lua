@@ -39,7 +39,7 @@ return {
 			UnlockList = {
 				-- Space
 				"IPV1", "Tartan_Patrol_Cruiser", "Raider_II_Corvette", "Carrack_Cruiser", "Strike_Cruiser_Light", "Strike_Cruiser", "Strike_Interdictor", "Victory_II_Frigate",
-				"Proteus_Cargo_Ship", "Acclamator_II", "Gladiator_II", "Victory_II_Star_Destroyer", "Imperial_II_Frigate", 
+				"Proteus_Cargo_Ship", "Acclamator_II", "Gladiator_II", "Victory_II_Star_Destroyer", "Heavy_Strike_Cruiser", 
 				"Imperial_II_Star_Destroyer_Ion", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer", 
 				"Allegiance_Battlecruiser", "Torpedo_Sphere", "Bellator_Star_Dreadnought",
 				-- Ground
@@ -234,7 +234,7 @@ return {
 				-- Space
 				"Pursuer_Enforcement_Ship_Group", "IPV1", "Lancer_Frigate_PDF", "Bayonet_Cruiser", "Strike_Cruiser_Light", "Star_Galleon", "Ton_Falk_Escort_Carrier",
 				"Immobilizer_418_Refit", "Vindicator_Cruiser", "Acclamator_I_Carrier", "Victory_II_Star_Destroyer", "Venator_8X", 
-				"Imperial_II_Star_Destroyer_Ion", "Imperial_I_Star_Destroyer_Hero_Refit_Proteus", "Imperial_I_Star_Destroyer_Carrier",
+				"Imperial_II_Star_Destroyer_Ion", "Imperial_I_Star_Destroyer_Upgunned", "Imperial_I_Star_Destroyer_Carrier",
 				"Altor_Replenishment_Ship", "Allegiance_Battlecruiser", "Legator_Star_Dreadnought", "Assertor_Star_Dreadnought",
 				-- Ground
 				"ISB_Infiltrator_Company", "Darksider_Company", "Imperial_Galactic_Marine_Company", "Imperial_Army_74Z_Bike_Company",
@@ -385,7 +385,7 @@ return {
 			UnlockList = {
 				-- Space 
 				"Imperial_Boarding_Shuttle", "Delta_JV7_Group", "IPV1_Zeta", "Quasar_Tender", "Carrack_Cruiser_Zeta", "Strike_Cruiser", "Quasar", "Crusader_Gunship_Pirate", "Proteus_Kaloth",
-				"Gladiator_II", "Super_Transport_XI_Missile_Pirate", "Immobilizer_418_Refit", "Hornet_Assault_Carrier", "Neutron_Star_Mercenary", "Victory_I_Star_Destroyer", "Refit_Venator_Star_Destroyer_Proteus","Dauntless_Transport", "Providence_Carrier_Destroyer_Pirate",
+				"Gladiator_II", "Super_Transport_XI_Missile_Pirate", "Immobilizer_418_Refit", "Hornet_Assault_Carrier", "Neutron_Star_Mercenary", "Victory_I_Star_Destroyer", "Dauntless_Transport", "Providence_Carrier_Destroyer_Pirate",
 				"Maelstrom_Battlecruiser", "Imperial_I_Star_Destroyer",
 				"Praetor_Carrier_Battlecruiser", "Bellator_Star_Dreadnought",
 				-- Land
@@ -437,7 +437,7 @@ return {
 			HeroList = {"Krieg_Immobilizer", "Syn_Silooth", "Darcc_Team", "Pekt_Team", "Merili_Team", "Gurnst_Team"},
 			UnlockList = {
 				-- Space
-				"YZ_775_Freighter_Group", "Imperial_CR90", "Ipv1_Gunboat_Proteus", "Proteus_Kaloth", "Interceptor_I_Frigate", "Interceptor_IV_Frigate", "Tartan_Patrol_Cruiser", "Starbolt", "Victory_I_Frigate", "CC7700",
+				"YZ_775_Freighter_Group", "Imperial_CR90", "Ipv1_Gunboat_Proteus", "Proteus_Kaloth", "Interceptor_IV_Frigate", "Tartan_Patrol_Cruiser", "Starbolt", "Victory_I_Frigate", "CC7700",
 				"Acclamator_Patrol_Refit", "Acclamator_II", "Pursuit_Light_Cruiser", "Super_Transport_XI_Modified_Pirate", "Lictor", "Neutron_Star", "Space_Arc_Cruiser", "Victory_I_Star_Destroyer", "Venator_Star_Destroyer",
 				"Imperial_I_Star_Destroyer_Carrier", "Imperial_II_Star_Destroyer", "Tector_Star_Destroyer", "Secutor_Star_Destroyer", 
 				"Communications_Battlecruiser", "Executor_Star_Dreadnought",
@@ -909,7 +909,7 @@ return {
 				-- Space
 				"Guardian_Cruiser_Lasers_Group", "Customs_Corvette", "Lupus_Missile_Frigate", "Class_C_Frigate", "Victory_II_Frigate",
 				"Immobilizer_418", "DHC_Carrier", "Proteus_Cargo_Ship", "Auxilia", "Acclamator_I_Assault", "Super_Transport_XI_Missile", "Dauntless_Transport", "Victory_II_Star_Destroyer",
-				"Imperial_I_Star_Destroyer_Patrol", "Invincible_Cruiser", "Imperial_I_Star_Destroyer_Hero_Refit_Proteus",
+				"Imperial_I_Star_Destroyer_Patrol", "Invincible_Cruiser", "Imperial_I_Star_Destroyer_Upgunned",
 				"Praetor_I_Battlecruiser", "Bellator_Star_Dreadnought", "Executor_Star_Dreadnought",
 				-- Ground
 				"Imperial_Army_Guard_Company", "New_Republic_Overracer_Speeder_Bike_Company", "ISB_Infiltrator_Company",
@@ -1257,7 +1257,7 @@ return {
 			UnlockList = {
 				-- Space 
 				"Citadel_Cruiser_Group", "Imperial_CR90", "Lancer_Frigate", "Class_C_Frigate", "Quasar", "Strike_Cruiser", "Carrack_Cruiser", "Imperial_Boarding_Shuttle",
-				"Acclamator_I_Carrier", "Acclamator_I_Support", "Immobilizer_Twin_Well", "Vindicator_Cruiser", "Victory_I_Fleet_Star_Destroyer", "Refit_Venator_Star_Destroyer_Proteus",
+				"Acclamator_I_Carrier", "Acclamator_I_Support", "Immobilizer_Twin_Well", "Vindicator_Cruiser", "Victory_I_Fleet_Star_Destroyer", "Venator_Ion_Refit",
 				"Imperial_I_Star_Destroyer", "Tector_Star_Destroyer", "Acclamator_Battleship",
 				"Allegiance_Battlecruiser", "Impellor_Carrier", "Praetor_II_Battlecruiser",
 				-- Ground
@@ -1484,7 +1484,7 @@ return {
 				-- Space
 				"Pursuer_Enforcement_Ship_Group", "Crusader_Gunship", "Lancer_Frigate_PDF", "Arquitens_Refit", "Carrack_Cruiser", "Strike_Cruiser", "Ton_Falk_Escort_Carrier",
 				"Immobilizer_Twin_Well", "Gladiator_II", "Vindicator_Carrier", "Lictor", "Victory_II_Star_Destroyer", "Venator_8X",
-				"Interdictor_Star_Destroyer", "Imperial_I_Star_Destroyer_Hero_Refit_Proteus", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer",
+				"Interdictor_Star_Destroyer", "Imperial_I_Star_Destroyer_Upgunned", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer",
 				"Praetor_Carrier_Battlecruiser", "Sorannan_Star_Destroyer", "Bellator_Star_Dreadnought", "Executor_Star_Dreadnought",
 				-- Ground
 				"Imperial_Army_Trooper_Company", "Mandalorian_Commando_Company", "Imperial_Galactic_Marine_Company", "Imperial_Army_74Z_Bike_Company",
@@ -1592,7 +1592,7 @@ return {
 				-- Space 
 				"Guardian_Cruiser_Group", "Customs_Corvette", "Strike_Cruiser_Gorath", "Ton_Falk_Escort_Carrier", "Trenchant",
 				"Modernized_DHC", "Immobilizer_Twin_Well", "Gladiator_II", "Proteus_Cargo_Ship", "Vindicator_Carrier", "MTC_Sensor", "Victory_II_Carrier", "Vector_Star_Destroyer", 
-				"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer",
+				"Imperial_I_Star_Destroyer_Upgunned", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer",
 				"Sorannan_Star_Destroyer", "Praetor_Carrier_Battlecruiser", "Mandator_III_Dreadnought",
 				-- Ground
 				"Imperial_Galactic_Marine_Company", "Imperial_Scout_Trooper_Company", "Stormtrooper_Commando_Company", "64_Y_Swift_Repulsorlift_Sled_Company", 
@@ -1728,7 +1728,7 @@ return {
 				-- Space 
 				"YE_4_Group", "Customs_Corvette", "CR90B_Gunboat", "Marauder_Picket_Cruiser", "Ubrikkian_Frigate", "Victory_I_Frigate", "Ton_Falk_Escort_Carrier", "CC7700",
 				"Neutron_Star_Tender", "Liberator_Cruiser", "Ubrikkian_Cruiser_GCW", "Victory_I_Star_Destroyer", "Victory_I_Star_Destroyer_Patrol", "Victory_II_Carrier",
-				"Imperial_I_Star_Destroyer_Patrol", "Imperial_I_Star_Destroyer_Carrier", "Imperial_I_Star_Destroyer_Hero_Refit_Proteus",
+				"Imperial_I_Star_Destroyer_Patrol", "Imperial_I_Star_Destroyer_Carrier", "Imperial_I_Star_Destroyer_Upgunned",
 				"Torpedo_Sphere", "Praetor_I_Battlecruiser", "Executor_Star_Dreadnought",
 				-- Ground
 				"Imperial_Army_Guard_Company", "Faux_Stormtrooper_Company", "Incinerator_Stormtrooper_Company", 
