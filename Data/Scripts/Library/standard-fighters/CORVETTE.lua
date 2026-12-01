@@ -43,7 +43,7 @@ return {
 			GAROS = {"CUSTOMS_CORVETTE", 1},
 			HAMMERS = {"SKIRMISH_IPV1", 1},
 			IMPERIAL_LIANNA = {"SKIRMISH_IPV1", 1},
-			ISECTOR = {"ACTION_VI_REFIT", 1},
+			ISECTOR = {"CUSTOMS_CORVETTE", 1},
 			JARDEEN = {"SKIRMISH_RAIDER_I_CORVETTE", 1},
 			KAARENTH_DISSENSION = {"IPV1_ZETA", 1},
 			KAMINO = {"SKIRMISH_RAIDER_I_CORVETTE", 1},
@@ -92,7 +92,7 @@ return {
 			LANOX = {"IMPERIAL_CR90", 1},
 			MINOS = {"CUSTOMS_CORVETTE", 1},
 			NIVERS = {"SKIRMISH_RAIDER_I_CORVETTE", 1},
-			PRAJI = {"CUSTOMS_CORVETTE", 1},
+			PRAJI = {"SKIRMISH_IPV4", 1},
 			RENDILI = {"CUSTOMS_CORVETTE", 1},
 			SCREED = {"LAC", 1},
 			SECOND_IMPERIUM = {"SKIRMISH_IPV1", 1},
@@ -147,6 +147,9 @@ return {
 						end
 					end    
 				end
+			end
+			if fighter == "SKIRMISH_IPV1" and (GlobalValue.Get("GALACTIC_YEAR") >= 12 or (GlobalValue.Get("GALACTIC_YEAR") >= 11 and GlobalValue.Get("GALACTIC_MONTH") >= 5)) then
+				fighter = "SKIRMISH_IPV4"
 			end
 		end
 		

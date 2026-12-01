@@ -15,6 +15,11 @@ function GovernmentProteus:new(gc, GovEmpire, ShipMarket)
     self.GovEmpire = GovEmpire
     self.SHIPMARKET = ShipMarket
     self.PlayerImperial_Proteus = Find_Player("Imperial_Proteus")
+	--Roster Randomizer Variables
+		-- self.RandomRosterTable = require("RosterRandomizerOptions")--replace with line below and crossplot fired by WarlordStart from ProteusWarlordLibrary entry after testing
+	self.RandomRosterTable = nil
+	self.RandomCycleInterval = 4 --temp value for testing
+	self.RandomCycleTimer = nil
 
     self.production_finished_event = gc.Events.GalacticProductionFinished
     self.production_finished_event:attach_listener(self.on_production_finished, self)
@@ -69,6 +74,7 @@ function GovernmentProteus:new(gc, GovEmpire, ShipMarket)
     crossplot:subscribe("KUAT_BC_CHOICE_OPTION", self.kuat_battlecruisers, self)
     crossplot:subscribe("NIVERS_SSD_CHOICE_OPTION", self.Nivers_SSD_Choice, self)
     crossplot:subscribe("ISECTOR_SWAP_CHOICE_OPTION", self.ISector_Swap_Choice, self)--Note for Supernova
+    crossplot:subscribe("RANDOMROSTERTABLE", self.Initiate_Randomizer, self)
 end
 
 function GovernmentProteus:update()
@@ -86,6 +92,38 @@ function GovernmentProteus:update()
             end
         end
     end
+	if self.RandomRosterTable ~= nil and self.RandomRosterTable[proteus] then
+		if self.RandomCycleTimer == nil then
+			self.RandomCycleTimer = 0 --Start it on first cycle change after proteus selection
+		elseif self.RandomCycleTimer > 0 then
+			self.RandomCycleTimer = self.RandomCycleTimer -1
+		end
+		if self.RandomCycleTimer == 0 then
+			for _,category in pairs(self.RandomRosterTable[proteus]) do
+				local activenumber = category[2]
+				local randomlist = category[3]
+				local rng = nil
+				local unlock
+				local unlockcount = 0
+				local loop_escaper = 0
+				for __,unit in pairs(randomlist) do
+					self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type(unit[1]))--Simplest to just lock them all
+				end
+				repeat
+					rng = GameRandom.Free_Random(1, table.getn(randomlist))
+					if GameRandom.Free_Random(1, 100) <= randomlist[rng][2] then
+						unlock = randomlist[rng][1]
+						if Find_Object_Type(unlock).Is_Obsolete(self.PlayerImperial_Proteus) then
+							self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type(unlock))
+							unlockcount = unlockcount + 1
+						end
+					end
+					loop_escaper = loop_escaper + 1
+				until unlockcount == activenumber or loop_escaper == 50
+			end
+			self.RandomCycleTimer = self.RandomCycleInterval
+		end
+	end
 end
 
 ---@param planet Planet
@@ -318,6 +356,34 @@ function GovernmentProteus:UpdateProteusMiscellaneousDisplay()
 		end
 		government_display_event.Add_Dialog_Text("TEXT_NONE")--Spacer
 	end
+	if self.RandomRosterTable ~= nil and self.RandomRosterTable[current_proteus] then
+		government_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
+		government_display_event.Add_Dialog_Text(tostring(GlobalValue.Get("PROTEUS_CURRENT_DISPLAY_NAME")) .. " Roster Randomization:")--All test WIP
+		government_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
+		government_display_event.Add_Dialog_Text("Every %s cycles a different selection of units will be made available for construciton in each category.", tostring(self.RandomCycleInterval))
+		government_display_event.Add_Dialog_Text("The number of currently available ships for each category is always the same.")
+		if self.RandomCycleTimer ~= nil then
+			government_display_event.Add_Dialog_Text("Cycles until randomization: %s", tostring(self.RandomCycleTimer))
+		end
+		government_display_event.Add_Dialog_Text("Each unit has an equal likelyhood of being selected, the listed percentages are the chance that the unit is unlocked if it is selected.")
+		government_display_event.Add_Dialog_Text("TEXT_NONE")--Spacer
+		for _, category in pairs(self.RandomRosterTable[current_proteus]) do
+			government_display_event.Add_Dialog_Text(category[1] .. ":")
+			government_display_event.Add_Dialog_Text("Currently Available (%s):", tostring(category[2]))
+			for __, unit in pairs(category[3]) do
+				if not Find_Object_Type(unit[1]).Is_Obsolete(self.PlayerImperial_Proteus) then
+					government_display_event.Add_Dialog_Text("    %s: %s%%", Find_Object_Type(unit[1]), tostring(unit[2]))
+				end
+			end
+			government_display_event.Add_Dialog_Text("Unavailable:")
+			for __, unit in pairs(category[3]) do
+				if Find_Object_Type(unit[1]).Is_Obsolete(self.PlayerImperial_Proteus) then
+					government_display_event.Add_Dialog_Text("    %s: %s%%", Find_Object_Type(unit[1]), tostring(unit[2]))
+				end
+			end
+			government_display_event.Add_Dialog_Text("TEXT_NONE")--Spacer
+		end
+	end
 ----Garrison Info----
 	government_display_event.Add_Dialog_Text("TEXT_DOCUMENTATION_BODY_SEPARATOR")
 	government_display_event.Add_Dialog_Text(tostring(GlobalValue.Get("PROTEUS_CURRENT_DISPLAY_NAME")) .. " Shipyard Garrisons:")
@@ -336,7 +402,21 @@ function GovernmentProteus:UpdateProteusMiscellaneousDisplay()
 	if ProteusDisplayLibrary[current_proteus] and ProteusDisplayLibrary[current_proteus].ShipyardOneText then
 		local ShipyardOneText = ProteusDisplayLibrary[current_proteus].ShipyardOneText
 		for _, text in pairs(ShipyardOneText) do
-			government_display_event.Add_Dialog_Text(text)
+			if type(text) ~= "table" then
+				government_display_event.Add_Dialog_Text(text)
+			else
+				StandardList = require("standard-fighters/"..text[1])
+				local displayunit = StandardList.Evaluate_Fighters(nil,nil,ownerName,"IMPERIAL",TechLevel,regime,flags,is_main_empire)
+				if type(displayunit) ~= "table" then
+					government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit), text[2])
+				else
+					if table.getn(text) == 3 then--multipliers only apply to non-fighters, and those always have 0 reserves, so do it this way to get around %s limit
+						government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(displayunit[1]), tostring(displayunit[2] * text[2]))
+					else--Corvettes have reserves and multipliers, but fixed spawns
+						government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit[1]), text[2])
+					end
+				end
+			end
 		end
 	else
 		government_display_event.Add_Dialog_Text("%s: 2 / ∞", Find_Object_Type(lightfighter))
@@ -357,7 +437,21 @@ function GovernmentProteus:UpdateProteusMiscellaneousDisplay()
 	if ProteusDisplayLibrary[current_proteus] and ProteusDisplayLibrary[current_proteus].ShipyardTwoText then
 		local ShipyardTwoText = ProteusDisplayLibrary[current_proteus].ShipyardTwoText
 		for _, text in pairs(ShipyardTwoText) do
-			government_display_event.Add_Dialog_Text(text)
+			if type(text) ~= "table" then
+				government_display_event.Add_Dialog_Text(text)
+			else
+				StandardList = require("standard-fighters/"..text[1])
+				local displayunit = StandardList.Evaluate_Fighters(nil,nil,ownerName,"IMPERIAL",TechLevel,regime,flags,is_main_empire)
+				if type(displayunit) ~= "table" then
+					government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit), text[2])
+				else
+					if table.getn(text) == 3 then--multipliers only apply to non-fighters, and those always have 0 reserves, so do it this way to get around %s limit
+						government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(displayunit[1]), tostring(displayunit[2] * text[2]))
+					else--Corvettes have reserves and multipliers, but fixed spawns
+						government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit[1]), text[2])
+					end
+				end
+			end
 		end
 	else
 		government_display_event.Add_Dialog_Text("%s: 2 / ∞", Find_Object_Type(lightfighter))
@@ -384,7 +478,21 @@ function GovernmentProteus:UpdateProteusMiscellaneousDisplay()
 	if ProteusDisplayLibrary[current_proteus] and ProteusDisplayLibrary[current_proteus].ShipyardThreeText then
 		local ShipyardThreeText = ProteusDisplayLibrary[current_proteus].ShipyardThreeText
 		for _, text in pairs(ShipyardThreeText) do
-			government_display_event.Add_Dialog_Text(text)
+			if type(text) ~= "table" then
+				government_display_event.Add_Dialog_Text(text)
+			else
+				StandardList = require("standard-fighters/"..text[1])
+				local displayunit = StandardList.Evaluate_Fighters(nil,nil,ownerName,"IMPERIAL",TechLevel,regime,flags,is_main_empire)
+				if type(displayunit) ~= "table" then
+					government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit), text[2])
+				else
+					if table.getn(text) == 3 then--multipliers only apply to non-fighters, and those always have 0 reserves, so do it this way to get around %s limit
+						government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(displayunit[1]), tostring(displayunit[2] * text[2]))
+					else--Corvettes have reserves and multipliers, but fixed spawns
+						government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit[1]), text[2])
+					end
+				end
+			end
 		end
 	else
 		government_display_event.Add_Dialog_Text("%s: 3 / ∞", Find_Object_Type(interceptor))
@@ -392,7 +500,7 @@ function GovernmentProteus:UpdateProteusMiscellaneousDisplay()
 		government_display_event.Add_Dialog_Text("%s: 3 / 6", Find_Object_Type(bomber))
 		government_display_event.Add_Dialog_Text("%s: 2 / 4", Find_Object_Type(corvette))
 		if heavycorvette1[1] == heavycorvette2[1] then
-			government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(heavycorvette1[1]), tostring(heavycorvette1[2]+heavycorvette2[2]*2))
+			government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(heavycorvette1[1]), tostring((heavycorvette1[2]+heavycorvette2[2])*2))
 		else
 			government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(heavycorvette1[1]), tostring(heavycorvette1[2]*2))
 			government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(heavycorvette2[1]), tostring(heavycorvette2[2]*2))
@@ -418,7 +526,21 @@ function GovernmentProteus:UpdateProteusMiscellaneousDisplay()
 	if ProteusDisplayLibrary[current_proteus] and ProteusDisplayLibrary[current_proteus].ShipyardFourText then
 		local ShipyardFourText = ProteusDisplayLibrary[current_proteus].ShipyardFourText
 		for _, text in pairs(ShipyardFourText) do
-			government_display_event.Add_Dialog_Text(text)
+			if type(text) ~= "table" then
+				government_display_event.Add_Dialog_Text(text)
+			else
+				StandardList = require("standard-fighters/"..text[1])
+				local displayunit = StandardList.Evaluate_Fighters(nil,nil,ownerName,"IMPERIAL",TechLevel,regime,flags,is_main_empire)
+				if type(displayunit) ~= "table" then
+					government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit), text[2])
+				else
+					if table.getn(text) == 3 then--multipliers only apply to non-fighters, and those always have 0 reserves, so do it this way to get around %s limit
+						government_display_event.Add_Dialog_Text("%s: %s / 0", Find_Object_Type(displayunit[1]), tostring(displayunit[2] * text[2]))
+					else--Corvettes have reserves and multipliers, but fixed spawns
+						government_display_event.Add_Dialog_Text("%s: %s", Find_Object_Type(displayunit[1]), text[2])
+					end
+				end
+			end
 		end
 	else
 		government_display_event.Add_Dialog_Text("%s: 3 / ∞", Find_Object_Type(interceptor))
@@ -502,4 +624,11 @@ function GovernmentProteus:UpdateProteusShipmarketDisplay()
             government_display_event.Add_Dialog_Text(ship_data.readable_name ..": ".. ship_data.text_requirement)
         end
     end
+end
+
+function GovernmentProteus:Initiate_Randomizer()
+	--Logger:trace("entering GovernmentProteus:Initiate_Randomizer")
+	if self.RandomRosterTable == nil then
+		self.RandomRosterTable = require("RosterRandomizerOptions")
+	end
 end

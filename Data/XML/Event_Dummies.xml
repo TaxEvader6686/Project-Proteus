@@ -1096,7 +1096,7 @@
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 	</DummyStructure>
 
-	<DummyStructure Name="Warlord_Choice_Corellia">
+	<DummyStructure Name="Warlord_Choice_Imperial_Corellia">
 		<Variant_Of_Existing_Type>Event_Dummy_Template</Variant_Of_Existing_Type>
 
 		<Text_ID>TEXT_EVENT_WARLORD_CHOICE_CORELLIA</Text_ID>

@@ -14,9 +14,13 @@ return {
 		["INTERCEPTOR_DOUBLE"] = {
 			IMPERIAL_PROTEUS = {Initial = 1, Reserve = 5},
 			SELLASAS = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+			TIERFON = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
+			BALMORRA = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 		},
 		["LIGHT_FIGHTERBOMBER_DOUBLE"] = {
 			SELLASAS = {Initial = 1, Reserve = 5},
+			TIERFON = {Initial = 1, Reserve = 5},
+			BALMORRA = {Initial = 1, Reserve = 5},
 		},
 		["SHIELDED_TIE_INTERCEPTOR_SQUADRON_DOUBLE"] = {
 			ERIADU_AUTHORITY = {Initial = 1, Reserve = 5, ResearchType = "EATIEShields"}
@@ -55,21 +59,26 @@ return {
 			PENTASTAR = {Initial = 1, Reserve = 5},
 			INDEPENDENT_FORCES = {Initial = 1, Reserve = 5},
 			-- IMPERIAL_PROTEUS = {Initial = 1, Reserve = 5},
-			WARLORDS = {Initial = 1, Reserve = 5}
+			WARLORDS = {Initial = 1, Reserve = 5},
+			BALMORRA = {Initial = 1, Reserve = 5},
 		},
 		["BOMBER_DOUBLE"] = {
 			IMPERIAL_PROTEUS = {Initial = 1, Reserve = 5},
 			NIVERS = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			SELLASAS = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+			RENDILI = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+			TIERFON = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+		--	DASTA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+			BALMORRA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 		},
-		["BOMBER"] = {
+		["HEAVY_BOMBER_DOUBLE"] = {
 			NIVERS = {Initial = 1, Reserve = 5},
-		},
-		["HEAVY_BOMBER"] = {
-			NIVERS = {Initial = 1, Reserve = 5},
+			RENDILI = {Initial = 1, Reserve = 5},
+		--	DASTA = {Initial = 1, Reserve = 5},--Need to give random bomber pool in this slot
 		},
 		["BOMBER2_DOUBLE"] = {
 			SELLASAS = {Initial = 1, Reserve = 5},
+			TIERFON = {Initial = 1, Reserve = 5},
 		},
 		["SCIMITAR_SQUADRON_DOUBLE"] = {
 			EMPIRE = {Initial = 1, Reserve = 5, TechLevel = EqualTo(3)}

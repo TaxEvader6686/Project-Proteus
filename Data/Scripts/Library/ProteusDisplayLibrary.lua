@@ -47,6 +47,37 @@ return {
 			"TEXT_GOVERNMENT_PROTEUS_PIRATE_KASHYYYK5",
 			},
 		},
+		["TIERFON"] = {
+			ShipyardFourText = {
+			{"HEAVY_FIGHTER", "3 / 6"},
+			{"ELITE_INTERCEPTOR", "3 / ∞"},
+			{"BOMBER", "2 / 4"},
+			{"CORVETTE", "3 / 6"},
+			{"FRIGATE", 1, true},
+			{"HEAVY_FRIGATE", 1, true},
+			{"CAPITAL", 1, true},
+			},
+		},
+		["RENDILI"] = {
+			ShipyardOneText = {
+			{"LIGHT_FIGHTER", "2 / ∞"},
+			{"ELITE_INTERCEPTOR", "1 / 2"},
+			{"BOMBER", "2 / 4"},
+			{"CORVETTE", "2 / 2"},
+			"TEXT_GOVERNMENT_PROTEUS_SHIPYARD_DISPLAY_RENDILI1", 
+			{"HEAVY_CORVETTE2", 1, true},
+			},
+			ShipyardTwoText = {
+			{"LIGHT_FIGHTER", "2 / ∞"},
+			{"ELITE_INTERCEPTOR", "2 / ∞"},
+			{"BOMBER", "2 / 4"},
+			{"CORVETTE", "2 / 4"},
+			{"HEAVY_CORVETTE", 1, true},
+			{"HEAVY_CORVETTE2", 1, true},
+			{"FRIGATE", 1, true},
+			{"FRIGATE2", 1, true},
+			},
+		},
 		["NIVERS"] = {
 			GovText = {
 			"TEXT_GOVERNMENT_PROTEUS_DISPLAY_NIVERS1", 
