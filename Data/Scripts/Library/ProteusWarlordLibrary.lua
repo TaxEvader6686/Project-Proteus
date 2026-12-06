@@ -838,7 +838,7 @@ return {
 				-- Structure
 				"Yutrane_Trackata_HQ", "CEC_HQ",
 				-- Research
-				"Sellasas_Loadout_Swap1", "Dummy_Research_Sellasas_Enhanced_Fighters",
+				"Sellasas_Loadout_Swap1",
 			},
 			LockList = {"SD_6_Droid_Company"},
 			FactionOverride = "Eriadu_Authority",
@@ -1196,7 +1196,7 @@ return {
 			Planets = {"BALMORRA"},
 			LeaderTable = {["BELTANE_TEAM"] = {"BELTANE_AT_ST_A"}},
 			LeaderEndingNames = {"Galactic Governor Beltane"},
-			HeroList = {"BELTANE_TEAM", "HOIPA_VONILL_TEAM"}, 
+			HeroList = {"BELTANE_TEAM"}, 
 			UnlockList = {
 				-- Space 
 				"Beta_ETR_3_Group", "IPV1", "Lancer_Frigate", "Marauder_Missile_Cruiser", "Class_C_Frigate", "CC7700_E", 

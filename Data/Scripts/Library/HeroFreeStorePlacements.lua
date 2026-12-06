@@ -585,7 +585,6 @@ return {
     ,CARNOR_JAX_PROTEUS_TEAM = {nil, false}
     ,DOMINA_TAGGE_TEAM = {"Is_Production_Planet", false}
     ,DIMONE_IRRV_TEAM = {"Is_Production_Planet", false}
-	,HOIPA_VONILL_TEAM = {"Is_Production_Planet", false}
     ,YEORG_CAPTISON_TEAM = {"Is_Production_Planet", false}
     ,REE_SHALA_TEAM = {"Is_Production_Planet", false}
     ,RBANN_TEAM = {nil, false}
