@@ -2481,7 +2481,7 @@
 		Hornet_Assault_Carrier,							Data\ShipNames\Beta_Cruiser.txt,
 		Tapani_Assault_Frigate,							Data\ShipNames\Tapani_Assault_Frigate.txt,
 		Vindicator_Carrier,								Data\ShipNames\Vindicator.txt,
-		Victory_II_Carrier,								Data\ShipNames\Victory_II_Carrier.txt,
+		Victory_II_Carrier,								Data\ShipNames\victory_destroyer_II.txt,
 		Super_Transport_XI_Modified_Pirate,				Data\ShipNames\Super_Transport_XI.txt,
 		Lucrehulk_Battleship,							Data\ShipNames\Lucrehulk.txt,
 		Lucrehulk_Auxiliary_Proteus,					Data\ShipNames\Lucrehulk.txt,
@@ -2492,12 +2492,12 @@
 		Providence_Carrier_Destroyer_Pirate,			Data\ShipNames\Providence.txt,
 		Venator_Ion_Refit,								Data\ShipNames\Venator.txt,
 		Venator_Zeta,									Data\ShipNames\Venator.txt,
-		Vector_Star_Destroyer,							Data\ShipNames\Vector_Star_Destroyer.txt,
+		Vector_Star_Destroyer,							Data\ShipNames\victory_destroyer_II.txt,
 		Victory_I_Star_Destroyer_Patrol,				Data\ShipNames\Victory_Destroyer.txt,
-		Imperial_II_Star_Destroyer_Sentry,				Data\ShipNames\Imperial_II_Star_Destroyer_Sentry.txt,
+		Imperial_II_Star_Destroyer_Sentry,				Data\ShipNames\Star_Destroyer.txt,
 		Gladiator_Demolisher,							Data\ShipNames\Gladiator.txt,
 		Gladiator_II_Carrier,							Data\ShipNames\Gladiator_II.txt,
-		Modernized_DHC,									Data\ShipNames\Modernized_DHC.txt,
+		Modernized_DHC,									Data\ShipNames\Dreadnaught_Imperial.txt,
 		Picket_DHC,										Data\ShipNames\Dreadnaught_Imperial.txt,
 		Comms_DHC,										Data\ShipNames\Dreadnaught_Imperial.txt,
 		Proteus_Missile_DHC,							Data\ShipNames\Dreadnaught_Imperial.txt,
@@ -2514,7 +2514,7 @@
 		Invincible_Cruiser_Tender, 						Data\ShipNames\Invincible.txt,
 		Invincible_Cruiser_Modernized, 					Data\ShipNames\Invincible.txt,
 		Nebulon_B2, 									Data\ShipNames\Nebulon_B_Frigate.txt,
-		Mini_Carrack, 									Data\ShipNames\Carrack.txt,
+		Nebulon_B2, 									Data\ShipNames\Carrack.txt,
 	</ShipNameTextFiles>
 
 	<!-- Main menu in-game demo/attract playback -->
