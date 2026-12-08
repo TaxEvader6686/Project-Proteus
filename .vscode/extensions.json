@@ -1,0 +1,14 @@
+{
+    "recommendations": [
+        // Language support available
+        "alamoenginetools.aet-eaw-edit",
+        "sumneko.lua",
+        "redhat.vscode-xml",
+        // Auxiliary tools available
+        "alefragnani.project-manager",
+        "eamodio.gitlens",
+        "GitHub.vscode-pull-request-github",
+        "moshfeu.compare-folders",
+        "streetsidesoftware.code-spell-checker",
+    ]
+}
