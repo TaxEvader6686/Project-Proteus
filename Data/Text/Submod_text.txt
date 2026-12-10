@@ -2434,3 +2434,89 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
+TEXT_UNIT_CRUSADER_GUNBOAT,Crusader Gunboat
+TEXT_TOOLTIP_CRUSADER_GUNBOAT,A Crusader Corvette outfitted with turbolasers in place of the more common armament of laser cannons. While highly effective against smaller warships, it is much more vulnerable to enemy fighters and other small attack craft than the default configuration.
+TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP1,3x Light Dual Turbolasers: 1 / 5.0s / 5.0km
+TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP2,4x Light Turbolasers: 2 / 4.0s / 5.0km
+TEXT_UNIT_BARLOZ_GUNSHIP,Barloz Gunship
+TEXT_TOOLTIP_BARLOZ_GUNSHIP,An ancient freighter design which was the precursor to Corellia's various modern freighter lines. Despite its age, it was still a common site across the Galaxy centuries after its introduction, be that through old models being updated or bootleggers producing new models. Some models were converted into makeshift gunships by a variety of interests. This unit is best used to engage enemy capital ships in a swarm.
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL,Hull: 330 (Gunship)
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD,Shields: 180 / [3.6/R] (Corvette)
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE,Speed: 3.5 | Accel: 0.1 | Turn: 1.2
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1,3x Fighter Turbolasers: 2 / 3.0s / 4.0km
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2,1x Fighter Assault Concussion Missile: 2 / 30.0s / 3.0km
+TEXT_UNIT_BARLOZ_GUNSHIP_GROUP,Barloz Gunship Group
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_GROUP,Group: 15x Barloz Gunship
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_SQUADRON,Squadron: 3x Barloz Gunship
+TEXT_UNIT_BARLOZ_GUNSHIP_SQUADRON,Barloz Gunship Squadron
+TEXT_UNIT_SUPER_TRANSPORT_VI_TENDER,Super Transport VI Fleet Tender
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER,A conversion of the Super Transport VI that fills its considerable cargo bay with supplies for fleet support.
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_HULL,Hull: 600 (Corvette)
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_SHIELD,Shields: 400 / [9/R] (Gunship)
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_MOVE,Speed: 2.45 | Accel: 0.1 | Turn: 0.35
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_WEAP1,2x Light Dual Laser Cannons: 2 / 2.5s / 3.5km
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_TENDER,Fleet Tender: 50 / 2.0s / 1.3km
+TEXT_UNIT_DREADNAUGHT_UTAPAU,Utapauan Dreadnaught Heavy Cruiser
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU,A slightly enlarged Dreadnaught model produced by legally licensed shipyards over Utapau for the system's self defense forces. This model is based on the venerable Carrier model but features slightly larger hangars and more advanced weapons systems. 
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_HULL,Hull: 2400 (Heavy Frigate)
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SHIELD,Shields: 2400 / [24/R] (Heavy Frigate)
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SQUADRON,Fighters: 2 / 3 | Bombers: 1 / 2
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP1,2x Medium Dual Turbolasers: 2 / 2.5s / 6.1km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP2,2x Light Turbolasers: 2 / 2.5s / 5.1km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP3,2x Heavy Quad Laser Cannons: 2 / 1.25s / 4.6km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP4,1x Light Anti-Fighter Ion Cannon: 2 / 2.5s / 3.1km
+TEXT_TOOLTIP_BETASHUTTLE,The first of Telgorn's Assault Shuttle line, the Beta-class Assault Shuttle was an old design dating from the end of the Clone Wars. Saw a long service history despite various successor models. Can engage most targets efficiently.
+TEXT_TOOLTIP_BETASHUTTLE_GROUP,Group: 15x Beta-class Assault Shuttle
+TEXT_TOOLTIP_BETASHUTTLE_HULL,Hull: 175 (Gunship) 
+TEXT_TOOLTIP_BETASHUTTLE_MOVE,Speed: 4.5 | Accel: 0.05 | Turn 0.15
+TEXT_TOOLTIP_BETASHUTTLE_SHIELD,Shields: 145 (3.375/R) (Gunship)  
+TEXT_TOOLTIP_BETASHUTTLE_SQUADRON,Squadron: 3x Beta-class Assault Shuttle
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO,A modification of the venerable Beta-class Assault Shuttle which replaced its troop bays and much of its other systems to house a large torpedo bay for its size. This increase in firepower came at the cost of speed and shielding. Betas can defend themselves from fighters but are best utilized against capital ships.
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_GROUP,Group: 15x Beta Torpedo Boat
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE,Speed: 3.0 | Accel: 0.05 | Turn 0.15
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD,Shields: 125 (3.30/R) (Gunship)
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SQUADRON,Squadron: 3x Beta Torpedo Boat
+TEXT_TOOLTIP_BETASHUTTLE_WEAP1,2x Fighter Turbolasers: 2 / 2.0s / 4.0km 
+TEXT_TOOLTIP_BETASHUTTLE_WEAP2,2x Fighter Laser Cannons: 2 / 2.0s / 2.0km
+TEXT_TOOLTIP_BETASHUTTLE_WEAP3,1x Light Concussion Missile: 1 / 30.0s / 4.0km
+TEXT_TOOLTIP_BETASHUTTLE_WEAP4,1x Light Proton Torpedo: 1 / 12.75s / 4.0km
+TEXT_UNIT_BETA_SHUTTLE,TODO
+TEXT_UNIT_GAMMASHUTTLEA,TODO
+TEXT_UNIT_GAMMASHUTTLEB,TODO
+TEXT_UNIT_GAMMAPERSONNELCARRIER,TODO
+TEXT_UNIT_BETASHUTTLE_TORPEDO,TODO
+TEXT_UNIT_BETA_SHUTTLE_GROUP,TODO
+TEXT_UNIT_GAMMASHUTTLEA_GROUP,TODO
+TEXT_UNIT_GAMMASHUTTLEB_GROUP,TODO
+TEXT_UNIT_GAMMASPERSONNELCARRIER_GROUP,TODO
+TEXT_UNIT_BETA_SHUTTLE_SQUADRON,TODO
+TEXT_UNIT_BETASHUTTLE_SQUADRON,TODO
+TEXT_UNIT_GAMMASHUTTLEA_SQUADRON,TODO
+TEXT_UNIT_GAMMASHUTTLEB_SQUADRON,TODO
+TEXT_UNIT_GAMMAPERSONNELCARRIER_SQUADRON,TODO
+TEXT_UNIT_BETASHUTTLE_TORPEDO_GROUP,TODO
+TEXT_UNIT_BETASHUTTLE_TORPEDO_SQUADRON,TODO
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER,A refit of the classic CEC Gozanti Cruiser designs which added turbolasers, massively increasing the firepower the slow vessel could bring on target and allowing it to act as a makeshift capital ship. Such a conversion was popular with criminal groups who had no real way to access or even maintain larger warships and thus up-gunning the reliable and widely available Gozanti was their best option.
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_GROUP,Group: 15x Gozanti Cruiser Raider
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON,Squadron: 3x Gozanti Cruiser Raider
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1,1x Fighter Turbolaser: 2 / 2.0s / 4.0km
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2,4x Fighter Laser Cannon: 4 / 1.0s / 2.0km
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3,1x Light Proton Torpedo: 1 / 150.0s / 3.0km
+TEXT_UNIT_GOZANTI_CRUISER_RAIDER,Gozanti Cruiser Raider
+TEXT_UNIT_GOZANTI_CRUISER_RAIDER_GROUP,Gozanti Cruiser Raider Group
+TEXT_UNIT_GOZANTI_CRUISER_RAIDER_SQUADRON,Gozanti Cruiser Raider Squadron
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER,A variant of the versatile Gamma-class Assault Shuttle made to quickly transport troops to and from planetary surfaces. This variant stripped away much of the Gamma's offensive systems and Space Trooper launching capabilities in exchange for extra engine power and shields. Best used to intercept enemy fighters and bombers. 
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_GROUP,Group: 16x Gamma-class Light Personnel Carrier
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_MOVE,Speed: 7.5 | Accel: 0.15 | Turn: 0.15
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SHIELD,Shields: 175 (4.0/R) (Gunship)
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SQUADRON,Squadron: 4x Gamma-class Light Personnel Carrier
+TEXT_TOOLTIP_GAMMASHUTTLE_GROUP,Group: 15x Gamma-class Assault Shuttle
+TEXT_TOOLTIP_GAMMASHUTTLE_MOVE,Speed: 6.5 | Accel: 0.10 | Turn: 0.15
+TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD,Shield: 150 (3.375/R) (Gunship)
+TEXT_TOOLTIP_GAMMASHUTTLE_SQUADRON,Squadron: 3x Gamma-class Assault Shuttle
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1,4x Heavy Fighter Laser Cannons: 2 / 2.0s / 3.0km
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2,4x Fighter Turbolasers: 2 / 3.0s / 4.0km
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3,1x Fighter Ion Cannon: 2 / 2.0s / 3.0km
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP4,1x Fighter Assault Concussion Missile: 1 / 30.0s / 1.8km
+TEXT_TOOLTIP_GAMMASHUTTLEA,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to deal with enemy fighters and other gunships.
+TEXT_TOOLTIP_GAMMASHUTTLEB,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to attack larger capital ships.
