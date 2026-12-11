@@ -1516,7 +1516,7 @@
 			<Reduce_Production_Price_Ability Name="Mandal_Motors_Reduce_Production_Price">
 				<Applicable_Unit_Categories/>
 				<Applicable_Unit_Types>
-				Komrk_Gunship_Group_Influence, Keldabe, Keldabe_Influence, Lictor, Crusader_Gunship,
+				Komrk_Gunship_Group_Influence, Keldabe, Keldabe_Influence, Lictor, Crusader_Gunship, Crusader_Gunboat, 
 				Canderous_Assault_Tank_Company, Canderous_Assault_Tank_Lasers_Company
 				</Applicable_Unit_Types>
 				<Price_Reduction_Percentage>0.30</Price_Reduction_Percentage>
@@ -1526,7 +1526,7 @@
 			<Reduce_Production_Time_Ability Name="Mandal_Motors_Production_Time_Bonus">
 				<Applicable_Unit_Categories/>
 				<Applicable_Unit_Types>
-				Komrk_Gunship_Group_Influence, Keldabe, Keldabe_Influence, Lictor, Crusader_Gunship,
+				Komrk_Gunship_Group_Influence, Keldabe, Keldabe_Influence, Lictor, Crusader_Gunship, Crusader_Gunboat, 
 				Canderous_Assault_Tank_Company, Canderous_Assault_Tank_Lasers_Company
 				</Applicable_Unit_Types>
 				<Time_Reduction_Percentage>0.30</Time_Reduction_Percentage>
@@ -1954,7 +1954,7 @@
 			<Reduce_Production_Price_Ability Name="Rendili_Reduce_Production_Price">
 				<Applicable_Unit_Categories/>
 				<Applicable_Unit_Types>
-				Customs_Corvette, Shadow_Customs_Corvette, Imperial_DHC, DHC_Carrier, PDF_DHC, Victory_I_Star_Destroyer, Victory_II_Star_Destroyer, Crimson_Victory_II_Star_Destroyer, Gladiator_I, Gladiator_II, Battle_Horn, Neutron_Star, NR_DHC, Alliance_Assault_Frigate, Alliance_Assault_Frigate_II, Republic_Star_Destroyer, Invincible_Cruiser,
+				Customs_Corvette, Shadow_Customs_Corvette, Imperial_DHC, DHC_Carrier, PDF_DHC, Victory_I_Star_Destroyer, Victory_II_Star_Destroyer, Crimson_Victory_II_Star_Destroyer, Gladiator_I, Gladiator_II, Battle_Horn, Neutron_Star, NR_DHC, Alliance_Assault_Frigate, Alliance_Assault_Frigate_II, Republic_Star_Destroyer, Invincible_Cruiser, Utapau_DHC, 
 				Lictor, PDF_DHC, Rep_DHC, DHC_Gunboat, Neutron_Star_Mercenary, Neutron_Star_Tender, Triumph_Star_Destroyer, Victory_II_Carrier, Victory_I_Fleet_Star_Destroyer, DHC_Interdictor, Imperial_Republic_Star_Destroyer, Modernized_DHC, Picket_DHC, Vector_Star_Destroyer, Dummy_Random_Unit_Rendili_VSD, Dummy_Random_Unit_Rendili_DHC, Dummy_Random_Unit_Rendili_NSBC, Dummy_Random_Unit_Rendili_GSD, Gladiator_Demolisher, Gladiator_II_Carrier, Comms_DHC, Proteus_Missile_DHC, Customs_Corvette_Gunboat, Invincible_Cruiser_Tender, Invincible_Cruiser_Modernized, 
 				</Applicable_Unit_Types>
 				<Price_Reduction_Percentage>0.30</Price_Reduction_Percentage>
@@ -1964,7 +1964,7 @@
 			<Reduce_Production_Time_Ability Name="Rendili_Production_Time_Bonus">
 				<Applicable_Unit_Categories/>
 				<Applicable_Unit_Types> 
-				Customs_Corvette, Shadow_Customs_Corvette, Imperial_DHC, DHC_Carrier, PDF_DHC, Victory_I_Star_Destroyer, Victory_II_Star_Destroyer, Crimson_Victory_II_Star_Destroyer, Gladiator_I, Gladiator_II, Battle_Horn, Neutron_Star, NR_DHC, Alliance_Assault_Frigate, Alliance_Assault_Frigate_II, Republic_Star_Destroyer, Invincible_Cruiser,
+				Customs_Corvette, Shadow_Customs_Corvette, Imperial_DHC, DHC_Carrier, PDF_DHC, Victory_I_Star_Destroyer, Victory_II_Star_Destroyer, Crimson_Victory_II_Star_Destroyer, Gladiator_I, Gladiator_II, Battle_Horn, Neutron_Star, NR_DHC, Alliance_Assault_Frigate, Alliance_Assault_Frigate_II, Republic_Star_Destroyer, Invincible_Cruiser, Utapau_DHC, 
 				Lictor, PDF_DHC, Rep_DHC, DHC_Gunboat, Neutron_Star_Mercenary, Neutron_Star_Tender, Triumph_Star_Destroyer, Victory_II_Carrier, Victory_I_Fleet_Star_Destroyer, DHC_Interdictor, Imperial_Republic_Star_Destroyer, Modernized_DHC, Picket_DHC, Vector_Star_Destroyer, Dummy_Random_Unit_Rendili_VSD, Dummy_Random_Unit_Rendili_DHC, Dummy_Random_Unit_Rendili_NSBC, Dummy_Random_Unit_Rendili_GSD, Gladiator_Demolisher, Gladiator_II_Carrier, Comms_DHC, Proteus_Missile_DHC, Customs_Corvette_Gunboat, Invincible_Cruiser_Tender, Invincible_Cruiser_Modernized, 
 				</Applicable_Unit_Types>
 				<Time_Reduction_Percentage>0.30</Time_Reduction_Percentage>

@@ -2514,7 +2514,10 @@
 		Invincible_Cruiser_Tender, 						Data\ShipNames\Invincible.txt,
 		Invincible_Cruiser_Modernized, 					Data\ShipNames\Invincible.txt,
 		Nebulon_B2, 									Data\ShipNames\Nebulon_B_Frigate.txt,
-		Nebulon_B2, 									Data\ShipNames\Carrack.txt,
+		Mini_Carrack, 									Data\ShipNames\Carrack.txt,
+		Crusader_Gunboat,								Data\ShipNames\Crusader.txt,
+		Super_Transport_VI_Tender, 						Data\ShipNames\Super_Transport_VI.txt,
+		Utapau_DHC,										Data\ShipNames\Dreadnaught_Republic.txt,
 	</ShipNameTextFiles>
 
 	<!-- Main menu in-game demo/attract playback -->
