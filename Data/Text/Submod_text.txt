@@ -106,6 +106,7 @@ TEXT_ENCYCLOPEDIA_CLASS_STARBORN,Starborn of Legend
 TEXT_ENCYCLOPEDIA_CLASS_STORMTROOPER,Stormtrooper
 TEXT_ENCYCLOPEDIA_CLASS_SWIRBLIES,Lord Being of the Swirblies
 TEXT_ENCYCLOPEDIA_CLASS_TACTICAL_DROID,Tactical Droid
+TEXT_ENCYCLOPEDIA_KAARENTH_RALLY_CENTER,A place of meeting for those radicalized by the Kaarenth Dissension's sinister agenda. Anything from troopers to superheavy vehicles passed through these commandeered spaceports.
 TEXT_ETA2_ASSAULT_SQUADRON,Assault Eta-2 Actis Squadron
 TEXT_ETA2_ASSAULT_SQUADRON_HALF,Assault Eta-2 Actis Squadron 1/2
 TEXT_ETA2_ASSAULT_SQUADRON2,Assault Eta-2 Actis Squadron x2
@@ -412,6 +413,30 @@ TEXT_STATBLOCK_BELBULLAB24_SQUADRON_HALF,Squadron: 6x Belbullab-24
 TEXT_STATBLOCK_BELBULLAB24_WEAP1,1x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_BELBULLAB24_WEAP2,1x Proton Rocket (AC): 1 / 25.0s / 3.0km
 TEXT_STATBLOCK_BELBULLAB24_WEAP3,1x Concussion Bomb (AC): 1 / 30.0s / 0.8km
+TEXT_STATBLOCK_PORAX_BASE,Health: 15 | Shields: 8
+TEXT_STATBLOCK_PORAX_FIGHTER_MOVE,Speed: 6.95 | Maneuverability: 4.0
+TEXT_STATBLOCK_PORAX_WEAP1,1 Heavy Fighter Laser Cannon: 4 / 2.0s
+TEXT_STATBLOCK_PORAX_WEAP3,Concussion Bomb: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_WEAP2,Proton Rocket: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_WEAP4,Fighter Ion Cannon: 2 / 2.0s
+TEXT_STATBLOCK_PORAX_WEAP5,Fighter Assault Concussion Missile Launcher: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_BOMBER_MOVE,Speed: 6.45 | Maneuverability: 3.6
+TEXT_STATBLOCK_PORAX_XANADU_MOVE,Speed: 7.0 | Maneuverability: 4.5
+TEXT_STATBLOCK_PORAX_SQUADRON,Squadron: 12x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_SQUADRON_HALF,Squadron: 6x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON,Squadron: 12x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF,Squadron: 6x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON,Squadron: 12x Porax-38 Elite
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE, 24x Porax-38 Elite
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF, 6x Porax-38 Elite
+TEXT_UNIT_PORAX,Porax-38 Fighter
+TEXT_UNIT_PORAX_BOMBER,Porax-38 Bomber
+TEXT_UNIT_PORAX_XANADU,Porax-38 Elite
+TEXT_TOOLTIP_PORAX,The standard fighter of the Utapauan Security Force and the source of many bootleg fighters. The Porax sported average speed and weaponry but an impressive hull and shield generator. This unit is best used to intercept enemy fighters and bombers.
+TEXT_TOOLTIP_PORAX_BOMBER,A makeshift but surprisingly effective conversion of the Utapauan Porax-38 which saw bomber-grade munitions attached to its wings. Keeping the standard laser cannons of the Porax-38, it sacrifices some of its flight performance as a result of the added mass from the munitions. This unit is best used to attack enemy capital ships.
+TEXT_TOOLTIP_PORAX_XANADU,Description: An elite configuration of the Porax Fighter similar to rare elite Rogue-class fighters used by bounty hunters during the Clone Wars. This model utilized a superior engine to the original, granting it superior shielding, firepower and speed to the original. This model can be used to comfortably engage any target.
 TEXT_STATBLOCK_BENJO_BASE,Health: 300 | Unshielded
 TEXT_STATBLOCK_BTLA2_YWING_BASE,Health: 18 | Shields: 8
 TEXT_STATBLOCK_BTLA2_YWING_MOVE,Speed: 4.26 | Maneuverability: 3.15
@@ -736,6 +761,7 @@ TEXT_TIE_OPPRESSOR_MISSILE_SQUADRON2,Missile TIE Oppressor Squadron x2
 TEXT_TIE_OPPRESSOR_TORPEDO_SQUADRON,Torpedo TIE Oppressor Squadron
 TEXT_TIE_OPPRESSOR_TORPEDO_SQUADRON_HALF,Torpedo TIE Oppressor Squadron 1/2
 TEXT_TIE_OPPRESSOR_TORPEDO_SQUADRON2,Torpedo TIE Oppressor Squadron x2
+TEXT_TOOLTI_BONUS_FIGHTERS_UTAPAU_DHC,Random Fighter Pool: Most fighters and bombers are randomly pulled from a list of Utapaun fighters.
 TEXT_TOOLTIP_008_SPEEDER,A model of heavy combat repulsorlift released during the height of the Galactic Civil War. The 008 was popular with remote Imperial garrisons in the Rim as well as mercenary units who acquire the vehicles through questionable means. While it proved a potent combatant, its service history and reputation was marred by a design flaw that caused the craft to become unstable if both weapons were fired simultaneously.
 TEXT_TOOLTIP_008_SPEEDER_COMPANY,Company: 2x 008 Heavy Landspeeder
 TEXT_TOOLTIP_008_SPEEDER_HEALTH,Health: 250 (Medium Vehicle)
@@ -775,6 +801,9 @@ TEXT_TOOLTIP_A6_PROTOTYPE_WEAP1,1x Heavy AV Blaster Cannon: 3 / 2.0s / 480m
 TEXT_TOOLTIP_A6_PROTOTYPE_WEAP2,1x Heavy AI Blaster Cannon: 8 / 2.0s / 480m
 TEXT_TOOLTIP_A6_PROTOTYPE_WEAP3,2x AI Blaster Cannons (AOE): 2 / 1.0s / 320m
 TEXT_TOOLTIP_A6_PROTOTYPE_WEAP4,2x Proton Missiles: 3 / 20.0s / 480m
+TEXT_TOOLTIP_AAT_PDF,Less powerful AAT configuration sold to smaller local forces and buyers. Lacks the secondary blaster weaponry but maintains the main weaponry and munitions. Lack of additional systems and armor seams provides a slight durability bonus.
+TEXT_TOOLTIP_AAT_PDF_COMPANY,Company: 3x PDF AAT
+TEXT_TOOLTIP_AAT_PDF_HEALTH,Health: 225 (Medium Vehicle)
 TEXT_TOOLTIP_ABAN,TODO FOR KOTORI
 TEXT_TOOLTIP_ABILITY_ARTILLERY,
 TEXT_TOOLTIP_ABILITY_ARTILLERY_MODE_DESCRIPTION,
@@ -864,6 +893,14 @@ TEXT_TOOLTIP_AV7_COMPANY,Company: 1x AV-7 Antivehicle Cannon
 TEXT_TOOLTIP_AV7_HEALTH,Health: 50 (Heavy Vehicle)
 TEXT_TOOLTIP_AV7_MOVE,Speed: 1.0 | Turn: 1.0 
 TEXT_TOOLTIP_AV7_WEAP1,1x Artillery Cannon: 1 / 8.333s / 1440m
+TEXT_TOOLTIP_BARLOZ_GUNSHIP,An ancient freighter design which was the precursor to Corellia's various modern freighter lines. Despite its age, it was still a common sight across the Galaxy centuries after its introduction, be that through old models being updated or bootleggers producing new models. Some models were converted into makeshift gunships by a variety of interests. This unit is best used to engage enemy capital ships in a swarm.
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_GROUP,Group: 15x Barloz Gunship
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL,Hull: 330 (Gunship)
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE,Speed: 3.5 | Accel: 0.1 | Turn: 1.2
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD,Shields: 180 / [3.6/R] (Corvette)
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_SQUADRON,Squadron: 3x Barloz Gunship
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1,3x Fighter Turbolasers: 2 / 3.0s / 4.0km
+TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2,1x Fighter Assault Concussion Missile: 2 / 30.0s / 3.0km
 TEXT_TOOLTIP_BATCH,Martio Batch was one of the original twelve Grand Admirals appointed by Emperor Palpatine. Batch preferred to avoid attention and disliked Imperial court politics. As a result of his low profile, he earned the nickname the "Invisible Admiral." Following the Imperial defeat at the Battle of Yavin in 0 BBY, the Emperor tasked Batch with designing a fool-proof cloaking device on pain of death. Despite succeeding initially, the project was destroyed by the Rebels and Batch fled into hiding, fearing the Emperor's wrath, until hearing news of Palpatine's death at Endor.
 TEXT_TOOLTIP_BATCH_FIGHTERS_RESEARCH,TODO
 TEXT_TOOLTIP_BATCH_INFANTRY_RESEARCH,TODO
@@ -880,6 +917,21 @@ TEXT_TOOLTIP_BELBULLAB23,Variant Belbullab design that acts as a heavy assault c
 TEXT_TOOLTIP_BELBULLAB24,Derivative of the Belbullab design spun into an average-performance bomber. Used as a more individually powerful asset compared to swarms of lighter droid bombers, and remained more popular with holdouts and small cells afterwards due to the pilotable nature. At least one instance was taken by Imperial forces for study.
 TEXT_TOOLTIP_BENGILA_URLAN,Bengila Urlan was the Arch-Provost of Rendili StarDrive during the Clone Wars. As Kuat Drive Yards eclipsed Rendili as the most important shipwright for the Republic, Urlan fought back as best he could, ordering spies and infochants to steal Kuati designs and secret, and poach and perhaps even eliminate key Kuat personnel.
 TEXT_TOOLTIP_BENJO,Benjo, also known as ST-1-2 is one of the original members of Alpha Squadron. Benjo previously flew under the command of Villian Dance as his right panelman and second-in-command. Dance later defected to the Rebel Alliance, at which time Benjo unofficially took command of Alpha Squadron due to his rank. Despite the betrayal of his previous squadron leader, Benjo kept his call sign and still admires Dance for their piloting skill witnessed during their mission in the Horuz system.
+TEXT_TOOLTIP_BETASHUTTLE,The first of Telgorn's Assault Shuttle line, the Beta-class Assault Shuttle was an old design dating from the end of the Clone Wars. Saw a long service history despite various successor models. Can engage most targets efficiently.
+TEXT_TOOLTIP_BETASHUTTLE_GROUP,Group: 15x Beta-class Assault Shuttle
+TEXT_TOOLTIP_BETASHUTTLE_HULL,Hull: 175 (Gunship) 
+TEXT_TOOLTIP_BETASHUTTLE_MOVE,Speed: 4.5 | Accel: 0.05 | Turn 0.15
+TEXT_TOOLTIP_BETASHUTTLE_SHIELD,Shields: 145 (3.375/R) (Gunship)  
+TEXT_TOOLTIP_BETASHUTTLE_SQUADRON,Squadron: 3x Beta-class Assault Shuttle
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO,A modification of the venerable Beta-class Assault Shuttle which replaced its troop bays and much of its other systems to house a large torpedo bay for its size. This increase in firepower came at the cost of speed and shielding. Betas can defend themselves from fighters but are best utilized against capital ships.
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_GROUP,Group: 15x Beta Torpedo Boat
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE,Speed: 3.0 | Accel: 0.05 | Turn 0.15
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD,Shields: 125 (3.30/R) (Gunship)
+TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SQUADRON,Squadron: 3x Beta Torpedo Boat
+TEXT_TOOLTIP_BETASHUTTLE_WEAP1,2x Fighter Turbolasers: 2 / 2.0s / 4.0km 
+TEXT_TOOLTIP_BETASHUTTLE_WEAP2,2x Fighter Laser Cannons: 2 / 2.0s / 2.0km
+TEXT_TOOLTIP_BETASHUTTLE_WEAP3,1x Light Concussion Missile: 1 / 30.0s / 4.0km
+TEXT_TOOLTIP_BETASHUTTLE_WEAP4,1x Light Proton Torpedo: 1 / 12.75s / 4.0km
 TEXT_TOOLTIP_BONUS_COMMS_DHC_FIGHTER,Communications Ship: 6% Combat bonus for all fighters
 TEXT_TOOLTIP_BONUS_DISCOUNT_COMPANY_LOW2,Price: -10% | Time: -10%
 TEXT_TOOLTIP_BONUS_ENHANCED_SENSORS_ORGANIC,Force Hunters: Reveals mines and stealth units
@@ -1010,7 +1062,7 @@ TEXT_TOOLTIP_COMMAND_DREAM_OF_A_QUIET_LIFE,Bou'Halec Star Dreadnought, Dream of 
 TEXT_TOOLTIP_COMMAND_EVISCERATOR_FEL,Imperial-II Star Destroyer, Eviscerator
 TEXT_TOOLTIP_COMMAND_FROSTFIRE,Modified Ascendancy Star Destroyer, Frostfire
 TEXT_TOOLTIP_COMMAND_GREED,Imperial-II Star Destroyer, Greed
-TEXT_TOOLTIP_COMMAND_GURNST,Commands: Elite Mercenary Platoon Taskforce Bravo
+TEXT_TOOLTIP_COMMAND_GURNST,Commands: Elite Mercenary Platoon, Taskforce Bravo
 TEXT_TOOLTIP_COMMAND_HSSISSK_SQUADRON,Zssisk Strike Squadron
 TEXT_TOOLTIP_COMMAND_MAHKKAR,Interceptor I-class Frigate
 TEXT_TOOLTIP_COMMAND_MAHLER,Imperial-II Star Destroyer, Mahler
@@ -1081,6 +1133,9 @@ TEXT_TOOLTIP_CR90B_SHIELD,Shields: 720 / [14.4/R] (Corvette)
 TEXT_TOOLTIP_CR90B_WEAP1,6x Light Dual Turbolasers: 1 / 5.0s / 5.0km
 TEXT_TOOLTIP_CR90B_WEAP2,2x Light Ion Cannons: 1 / 5.0s / 5.0km
 TEXT_TOOLTIP_CRUEYA_VANDRON,TODO
+TEXT_TOOLTIP_CRUSADER_GUNBOAT,A Crusader Corvette outfitted with turbolasers in place of the more common armament of laser cannons. While highly effective against smaller warships, it is much more vulnerable to enemy fighters and other small attack craft than the default configuration.
+TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP1,3x Light Dual Turbolasers: 1 / 5.0s / 5.0km
+TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP2,4x Light Turbolasers: 2 / 4.0s / 5.0km
 TEXT_TOOLTIP_CUSTOMS_CORVETTE_GUNBOAT,A configuration of the Rendili Light Corvette trading the stock model's laser turrets for a set of powerful turbolasers, granting the ship the ability to threaten larger ships at the cost of close defense against smaller targets. Less suited for customs and patrol duties, this variant saw some usage among pirates and warlord forces as a fast gunship.
 TEXT_TOOLTIP_CUSTOMS_CORVETTE_GUNBOAT_WEAP1,2x Medium Dual Turbolasers: 2 / 5.0s / 3.0km
 TEXT_TOOLTIP_DAKOVA,Admiral Dakova was an Imperial naval officer present during the chaos following the Battle of Endor. Cautious and pragmatic, Dakova was concerned by High Admiral Tharkus's determination to defy the Imperial Senate and continue the war against the New Republic, warning that doing so would make them rebels themselves. Despite his reservations, Dakova would ultimately serve among the forces gathered under Tharkus's command.
@@ -1163,6 +1218,14 @@ TEXT_TOOLTIP_DREADNAUGHT_PICKET_WEAP1,2x Light Turbolasers: 2 / 2.0s / 5.1km
 TEXT_TOOLTIP_DREADNAUGHT_PICKET_WEAP2,2x Heavy Dual Ion Cannons: 2 / 4.0s / 7.1km
 TEXT_TOOLTIP_DREADNAUGHT_PICKET_WEAP3,1x Heavy Laser Cannon: 2 / 0.5s / 4.6km
 TEXT_TOOLTIP_DREADNAUGHT_PICKET_WEAP4,2x Medium Quad Laser Cannons: 2 / 0.5s / 4.1km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU,A slightly enlarged Dreadnaught model produced by legally licensed shipyards over Utapau for the system's self defense forces. This model is based on the venerable Carrier model but features slightly larger hangars and more advanced weapons systems. 
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_HULL,Hull: 2400 (Heavy Frigate)
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SHIELD,Shields: 2400 / [24/R] (Heavy Frigate)
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SQUADRON,Fighters: 2 / 3 | Bombers: 1 / 2
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP1,2x Medium Dual Turbolasers: 2 / 2.5s / 6.1km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP2,2x Light Turbolasers: 2 / 2.5s / 5.1km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP3,2x Heavy Quad Laser Cannons: 2 / 1.25s / 4.6km
+TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP4,1x Light Anti-Fighter Ion Cannon: 2 / 2.5s / 3.1km
 TEXT_TOOLTIP_DREAM_OF_A_QUIET_LIFE_WEAP,25x Missiles Trouts: 4 / 3.0s / 7.2km
 TEXT_TOOLTIP_EG_STORMTROOPER_COMPANY,Company: 32x Elite Guard Stormtrooper
 TEXT_TOOLTIP_EG_STORMTROOPER_COMPANY_WEAP1,12x Blaster Carbine: 3 / 1.25s / 220m
@@ -1337,6 +1400,21 @@ TEXT_TOOLTIP_FROSTFIRE_WEAP2,4x Medium Turbolasers: 2 / 0.75s / 6.3km
 TEXT_TOOLTIP_FROSTFIRE_WEAP3,2x Medium Dual Ion Cannons: 2 / 4.0s / 6.3km
 TEXT_TOOLTIP_FYYAR,An Imperial Admiral mainly known for his research projects rather than military campaigns. Fyyar worked on armor and shield technologies, including the Shadow Armor that the Reborn Dark Jedi would wear, empowered by Artusian crystals, as well as a mechanized battle suit for himself. Sometime after the Battle of Endor, Fyyar joined forces with Hethrir and Desann, lending his technological expertise and gaining command of the faction's advanced siege warship, the Doomgiver. However, Fyyar had little respect for the force-obsessed Hethrir and Desann and planned to take the throne for himself once the Jedi were out of the way.   
 TEXT_TOOLTIP_FYYAR_EMPEROR,TODO
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER,A variant of the versatile Gamma-class Assault Shuttle made to quickly transport troops to and from planetary surfaces. This variant stripped away much of the Gamma's offensive systems and Space Trooper launching capabilities in exchange for extra engine power and shields. Best used to intercept enemy fighters and bombers. 
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_GROUP,Group: 16x Gamma-class Light Personnel Carrier
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_MOVE,Speed: 7.5 | Accel: 0.15 | Turn: 0.15
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SHIELD,Shields: 175 (4.0/R) (Gunship)
+TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SQUADRON,Squadron: 4x Gamma-class Light Personnel Carrier
+TEXT_TOOLTIP_GAMMASHUTTLE_GROUP,Group: 15x Gamma-class Assault Shuttle
+TEXT_TOOLTIP_GAMMASHUTTLE_MOVE,Speed: 6.5 | Accel: 0.10 | Turn: 0.15
+TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD,Shield: 150 (3.375/R) (Gunship)
+TEXT_TOOLTIP_GAMMASHUTTLE_SQUADRON,Squadron: 3x Gamma-class Assault Shuttle
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1,4x Heavy Fighter Laser Cannons: 2 / 2.0s / 3.0km
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2,4x Fighter Turbolasers: 2 / 3.0s / 4.0km
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3,1x Fighter Ion Cannon: 2 / 2.0s / 3.0km
+TEXT_TOOLTIP_GAMMASHUTTLE_WEAP4,1x Fighter Assault Concussion Missile: 1 / 30.0s / 1.8km
+TEXT_TOOLTIP_GAMMASHUTTLEA,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to deal with enemy fighters and other gunships.
+TEXT_TOOLTIP_GAMMASHUTTLEB,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to attack larger capital ships.
 TEXT_TOOLTIP_GAT,The Ground Armored Tank served as a shielded fast attack platform early in the war, often in opposition to the comparable Saber tanks. Due to losses and poor direct performance against loyalist assets, the design ceased production relatively quickly into the war in favour of Techno Union alternatives.
 TEXT_TOOLTIP_GAT_COMPANY,Company: 4x GAT
 TEXT_TOOLTIP_GAT_HEALTH,Health: 100 (Medium Vehicle)
@@ -1354,6 +1432,12 @@ TEXT_TOOLTIP_GLADIATOR2_CARRIER_SQUADRON,Fighters: 1.5 / 1.5 | Bombers: 1 / 1
 TEXT_TOOLTIP_GLADIATOR2_CARRIER_WEAP1,2x Medium Dual Turbolasers: 2 / 3.33s / 6.1km
 TEXT_TOOLTIP_GLADIATOR2_CARRIER_WEAP2,2x Medium Dual Ion Cannons: 2 / 3.33s / 6.1km
 TEXT_TOOLTIP_GLADIATOR2_CARRIER_WEAP3,2x Medium Dual Laser Cannons: 2 / 1.0s / 4.1km
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER,A refit of the classic CEC Gozanti Cruiser designs which added turbolasers, massively increasing the firepower the slow vessel could bring on target and allowing it to act as a makeshift capital ship. Such a conversion was popular with criminal groups who had no real way to access or even maintain larger warships and thus up-gunning the reliable and widely available Gozanti was their best option.
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_GROUP,Group: 15x Gozanti Cruiser Raider
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON,Squadron: 3x Gozanti Cruiser Raider
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1,1x Fighter Turbolaser: 2 / 2.0s / 4.0km
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2,4x Fighter Laser Cannon: 4 / 1.0s / 2.0km
+TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3,1x Light Proton Torpedo: 1 / 150.0s / 3.0km
 TEXT_TOOLTIP_GPA_RESEARCH,Using our domestic developments, replace our TIE Fighters with General-Purpose Attack Fighters.
 TEXT_TOOLTIP_GRONN_UPGRADE,Upgrade: Mandator-III
 TEXT_TOOLTIP_GRUNGER_UPGRADE,Upgrade: Executor
@@ -1419,6 +1503,15 @@ TEXT_TOOLTIP_HETHRIR,A force sensitive Firrerreo who served the Empire as Darth 
 TEXT_TOOLTIP_HETHRIR_HEALTH,Health: 210 [2%/5s] (Hero)
 TEXT_TOOLTIP_HETHRIR_MOVE,Speed: 1.3
 TEXT_TOOLTIP_HETHRIR_WEAP1,1x Lightsaber: 1 / 0.2s / 1m
+TEXT_TOOLTIP_HMP,The gunship colloquially known as the HMP is a joint effort between Baktoid and Haor Chall developed in response to the success of the Republic's LAAT and underperformance of the earlier MAF. It is armed with three laser cannon turrets and two racks of seven missiles which can be fitted with different kinds of ordnance along with two wingtip hardpoints for a variety of weapons.
+TEXT_TOOLTIP_HMP_COMPANY,Company: 2x HMP Gunship
+TEXT_TOOLTIP_HMP_HEALTH,Health: 120 (Heavy Speeder)
+TEXT_TOOLTIP_HMP_MOVE,Speed: 5.0 | Turn: 4.0 
+TEXT_TOOLTIP_HMP_SHIELD,Shields: 100 / [10/R] (Speeder)
+TEXT_TOOLTIP_HMP_WEAP1,1x AV Blaster Cannon: 1 / 2.0s / 400m
+TEXT_TOOLTIP_HMP_WEAP2,2x AI Blaster Cannons: 4 / 3.0s / 400m
+TEXT_TOOLTIP_HMP_WEAP3,1x Light AI Blaster Cannon: 4 / 2.0s / 400m
+TEXT_TOOLTIP_HMP_WEAP4,1x Concussion Missile: 2 / 12.0s / 400m
 TEXT_TOOLTIP_HORNET,A large carrier developed by the SoroSuub Corporation in the years before the Clone Wars. Twin command towers allow the Hornet to efficiently direct starfighter operations of large fleets, a feature that would later appear on several Kuat Drive Yards ship designs. Despite its classification as a carrier, the armament allows it to serve as a passible heavy frigate.
 TEXT_TOOLTIP_HORNET_HULL,Hull: 2090 (Frigate)
 TEXT_TOOLTIP_HORNET_MOVE,Speed: 2.0 | Accel: 0.03 | Turn: 0.25
@@ -1487,6 +1580,7 @@ TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_SQUAD_WEAP2,5x Heavy AV Missile Launcher: 1 / 
 TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_WEAP1,1x DL-44 Blaster Pistol: 1 / 1.5s / 220m
 TEXT_TOOLTIP_JU9_JUGGERNAUT_DROID_WEAP2,1x Heavy AV Missile Launcher: 1 / 9.0s / 320m
 TEXT_TOOLTIP_JUGGERNAUT_A4_COMPANY,Company: 1x A4 Juggernaut
+TEXT_TOOLTIP_KAARENTH_RALLY_CENTER_BONUS,Allows the recruitment of infantry and vehicles from across the known galaxy.
 TEXT_TOOLTIP_KALE,An Imperial officer stationed on Kuat, Anton Kale firmly believed the Empire was the galaxy's best hope for lasting order. Fascinated by starship engineering and naval design, he personally lobbied for assignment to Kuat so he could oversee the construction and testing of the Empire's most advanced warships. Following Endor, Kale remained committed to defending Imperial rule from the Kuat Sector.
 TEXT_TOOLTIP_KANTOS,General Kantos was a senior Imperial Army officer and close subordinate of High Admiral Tharkus. Though initially reluctant to defy the Imperial Senate, Kantos became an enthusiastic supporter of Tharkus's pursuit of the Heart of the Jedi, encouraging the High Admiral to seize its power for himself and ultimately helping foster his ambitions to become the new Emperor.
 TEXT_TOOLTIP_KASTOR,Kastor was one half of the Dioskouroi, a pair of elite shapeshifting operatives serving High Admiral Tharkus. Alongside Pollux, Kastor used his ability to assume other identities to infiltrate Tharkus's enemies and manipulate events from within, making the pair invaluable agents in the High Admiral's schemes.
@@ -1497,7 +1591,7 @@ TEXT_TOOLTIP_KDY_DEMO_SHIP_WEAP2,100x Heavy Dual Turbolaser 2 / 5.0s / 8.6km
 TEXT_TOOLTIP_KDY_DEMO_SHIP_WEAP3,10x Heavy Quad Ion Cannon 2 / 5.0s / 8.6km
 TEXT_TOOLTIP_KDY_DEMO_SHIP_WEAP4,12x Light Triple Ion Cannon 2 / 5.0s / 6.6km
 TEXT_TOOLTIP_KIEZ_UPGRADE,Upgrade: Executor
-TEXT_TOOLTIP_KIHRAXZ,--TODO COYOTE--
+TEXT_TOOLTIP_KIHRAXZ,Originally designed for Black Sun, the Kihraxz was the first entry in TransGalMeg's starfighter line shortly before the Galctic Civil War. Compared to the Z-95, the Kihraxz featured superior weaponry and shields, making it a match for even some military fighters. This unit is best used to intercept enemy bombers and fighters.
 TEXT_TOOLTIP_KILE_HANNAD,Kile Hannad was a Imperial Royal Guardsmen who served under the Empire. Like other Royal Guards, Kile was trained at the Imperial Royal Guard Academy on Yinchorr where he partook in extensive training in the deadly arts. Trained in the use of many common and exotic weapons and martial arts, Kile found he preferred to use his concealed heavy blaster pistol in a pinch. During Kile's service, he found himself working alongside the likes of Kir Kanos.
 TEXT_TOOLTIP_KILE_HANNAD_HEALTH,Health: 160 (Hero)
 TEXT_TOOLTIP_KILE_HANNAD_MOVE,Speed: 1.1
@@ -1675,7 +1769,11 @@ TEXT_TOOLTIP_PROVIDENCE_PIRATE_SQUADRON,Fighters: 1 / 3 | Bombers: 2 / 6
 TEXT_TOOLTIP_QUASAR_TENDER,While most well known as an improvised carrier due to its open space-facing cargo hold, the Quasar Fire continued to mainly be used in its intended role as a freighter and supply ship by many galactic governments and entities. Their ubiquity and versatility made them excellent fleet support vessels and tenders when carrying repair teams and spare parts.
 TEXT_TOOLTIP_QUASAR_TENDER_SQUADRON,Fighters: 0.5 / 0.5
 TEXT_TOOLTIP_QUASAR_TENDER_TENDER,Fleet Tender: 50 / 2.0s / 1.7km
+TEXT_TOOLTIP_RANDOM_AS_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random airspeeder wing.
+TEXT_TOOLTIP_RANDOM_AV_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random advanced vehicle company.
+TEXT_TOOLTIP_RANDOM_HV_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random heavy vehicle company.
 TEXT_TOOLTIP_RANDOM_INFANTRY_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random platoon of infantry.
+TEXT_TOOLTIP_RANDOM_LV_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random light vehicle company.
 TEXT_TOOLTIP_RBANN,Rbann was a Kubaz Imperial spy who worked directly for Blackhole, the shadowy Director of Imperial Intelligence. In 1 ABY, Blackhole dispatched Rbann to the "Gambler's World" of Vorzyd V, ordering the Kubaz to track prominent Rebel leaders Luke Skywalker and Leia Organa, who Blackhole had learned had been sent to Vorzyd V to disrupt Imperial operations there. Rbann quickly managed to track them to the Casino Royale in the capital city of Efavan, and his stormtroopers overpowered the Rebels and imprisoned them aboard Rbann's ship.
 TEXT_TOOLTIP_REBORN_DARKJEDI,The strongest of Desann's dark side followers, empowered by the Valley of the Jedi and wearing Shadow Armor made from cortosis. While originally few in number, Desann and Hethrir threatened to use the Valley's power to create an entire army of them to unleash upon the Galaxy, prompting intervention by the New Republic Agent and Jedi Kyle Katarn. These Reborn are fearsome duelists, able to cut through most enemies with ease and challenge even trained Jedi. In addition to their lightsabers and force powers, they possess personal cloaking fields for ambushes and infiltration. Extremely hard to put down, but not invincible.
 TEXT_TOOLTIP_REBORN_SHADOWTROOPER,The strongest of Desann's dark side followers, empowered by the Valley of the Jedi and wearing Shadow Armor made from cortosis. While originally few in number, Desann and Hethrir threatened to use the Valley's power to create an entire army of them to unleash upon the Galaxy, prompting intervention by the New Republic Agent and Jedi Kyle Katarn. These Reborn forgo lightsabers in favor of heavy weaponry for sabotage missions and to deal with threats that their lightsaber-wielding brethren struggle against. Extremely hard to put down, but not invincible.
@@ -1731,6 +1829,13 @@ TEXT_TOOLTIP_RESPAWN_ROGRISS,Tactical Retreat: Respawns in an ISD-I if defeated
 TEXT_TOOLTIP_ROEK,Roek was an officer in the Starfleet of the Galactic Empire. after the Battle of Endor, Admiral Roek and his fleet were recalled to the Core Worlds to defend the Corellian system from the New Republic. Roek replaced Admiral Jaeffis who was previously responsible for the defense of the Corellian shipyards with his fleet of 25 Star Destroyers, and partook in the Empire's withdraw from the system. Roek's fleet eventually passed into the hands of Grand Admiral Grunger.
 TEXT_TOOLTIP_ROGRISS_UPGRADE2,Upgrade: Praetor (Requires Kuat and Kuat Minor Warlord)
 TEXT_TOOLTIP_ROOK,TODO
+TEXT_TOOLTIP_RX200,Designed by Rothana Heavy Engineering, The RX-200 Falchion Class Assault Tank was a mobile direct fire artillery piece of the Grand Army of the Republic. Its large Ion beam cannon is effective against vulnerable targets such as droids, speeders and aircraft, relegating the vehicle to a specialist role.
+TEXT_TOOLTIP_RX200_COMPANY,Company: 1x RX-200 Falchion
+TEXT_TOOLTIP_RX200_HEALTH,Health: 850 (Heavy Vehicle)
+TEXT_TOOLTIP_RX200_MOVE,Speed: 1.5 | Turn: 1.0
+TEXT_TOOLTIP_RX200_WEAP1,1x Ion Beam: 16 / 2.0s / 600m
+TEXT_TOOLTIP_RX200_WEAP2,2x Heavy AI Blaster Cannons: 2 / 1.0s / 320m
+TEXT_TOOLTIP_RX200_WEAP3,1x Ion Beam: 16 / 1.0s / 600m
 TEXT_TOOLTIP_SCHMONG,Kiara Schmong was a Sullustan arms dealer and spy who constantly switched affiliations, though she most prominently worked for the Kaarenth Dissension. Selling them illegally sourced SoroSuub hardware and scientific secrets stolen from the Brothers Teradoc, she was last seen fleeing New Republic authorities.
 TEXT_TOOLTIP_SCIMITAR_RESEARCH_BOMBER1,Finance mass production of a Sienar assault fighter based off Tomax Bren's proposed TIE Bomber MK2, replacing the TIE Bomber completely.
 TEXT_TOOLTIP_SEPARATOR_DEFAULT_BLOCK,===============DEFAULT GARRISONS===============
@@ -1832,6 +1937,34 @@ TEXT_TOOLTIP_SITHSPAWN,Sithspawn was the personal starfighter of Namman Cha. It 
 TEXT_TOOLTIP_SITHSPAWN_BASE,Health: 220 | Shields: 200
 TEXT_TOOLTIP_SITHSPAWN_MOVE,Speed: 6.05 | Maneuverability: 4.24
 TEXT_TOOLTIP_SITHSPAWN_WEAP1,1x Fighter Laser Cannon: 6 / 1.2s / 1.0km
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER,Skakoan commandos that are tasked with missions of vital importance to the Techno Union, ranging from exfiltration of corporate VIPs to guarding research outposts. Unlike traditional life-support suits seen on Skakoans outside their homeworld, Combat Engineer's suits are loaded with a variety of armaments, including wrist-mounted guns and portable explosives. These Skakoans carry out their task with fatal efficacy, and are even willing to detonate their pressure suits from sudden decompression so long as they can complete their objective.
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY,Company: 15x Skakoan Combat Engineer
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP1,15x Wrist Blaster: 2 / 1.25s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP2,5x Wrist AI Blaster Cannon: 1 / 1.5s / 280m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP3,5x Underslung Light AV Missile: 1 / 10.0s / 280m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP4,5x Wrist Disruptor: 1 / 7.5s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP5,5x Wrist Slugthrower: 1 / 1.5s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP6,5x Wrist Flamer: 10 / 10.0s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_COMPANY_WEAP7,5x Underslung Concussion Grenade: 1 / 12.0s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_HEALTH,Health: 18 (Infantry)
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_MOVE,Speed: 1.0
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD,Squad: 5x Skakoan Combat Engineer
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD1_WEAP1,5x Wrist Blaster: 2 / 1.25s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD1_WEAP2,5x Wrist AI Blaster Cannon: 1 / 1.5s / 280m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD1_WEAP3,5x Underslung Light AV Missile: 1 / 10.0s / 280m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD2_WEAP1,5x Wrist Blaster: 2 / 1.25s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD2_WEAP2,5x Wrist Disruptor: 1 / 7.5s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD2_WEAP3,5x Wrist Slugthrower: 1 / 1.5s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD3_WEAP1,5x Wrist Blaster: 2 / 1.25s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD3_WEAP2,5x Wrist Flamer: 10 / 10.0s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_SQUAD3_WEAP3,5x Underslung Concussion Grenade: 1 / 12.0s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP1,1x Wrist Blaster: 2 / 1.25s / 240m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP2,1x Wrist AI Blaster Cannon: 1 / 1.5s / 280m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP3,1x Underslung Light AV Missile: 1 / 10.0s / 280m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP4,1x Wrist Disruptor: 1 / 7.5s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP5,1x Wrist Slugthrower: 1 / 1.5s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP6,1x Wrist Flamer: 10 / 10.0s / 220m
+TEXT_TOOLTIP_SKAKOAN_COMBAT_ENGINEER_WEAP7,1x Underslung Concussion Grenade: 1 / 12.0s / 240m
 TEXT_TOOLTIP_SKIPRAYK,A variant of Skipray Blastboat configured as a heavy bomber. The design saw limited popularity with the Empire compared to Sienar's other heavy bomber options, but became infamous for its use by criminal organizations - especially the Zann Consortium. Best utilized against enemy capital ships. 
 TEXT_TOOLTIP_SKIPRAYM,A later model of the venerable GAT-12 Skipray line. This variant sacrificed warhead capacity to allow for more powerful engines and was used by Imperial forces and other authorities as an interceptor. This unit can be used against a variety of targets.
 TEXT_TOOLTIP_SKIPRAYZ,An experimental Skipray Blastboat used exclusively by the Kaarenth Dissension. This design was based on the GAT-12G variant and incorporated downscaled version of the Zeta One Ion Cannon into its arsenal. Specialized against capital ships.
@@ -1884,6 +2017,12 @@ TEXT_TOOLTIP_STRIKE_CRUISER_ZETA,A rare variant of the Loronar Strike Cruiser de
 TEXT_TOOLTIP_STRIKE_CRUISER_ZETA_SHIELD,Shields: 1200 / [21/R] (Frigate)
 TEXT_TOOLTIP_STRIKE_CRUISER_ZETA_WEAP1,1x Ultraheavy Ion Cannon: 2 / 3.33s / 8.1km
 TEXT_TOOLTIP_STRIKE_CRUISER_ZETA_WEAP2,2x Medium Ion Cannons: 2 / 2.0s / 6.1km
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER,A conversion of the Super Transport VI that fills its considerable cargo bay with supplies for fleet support.
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_HULL,Hull: 600 (Corvette)
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_MOVE,Speed: 2.45 | Accel: 0.1 | Turn: 0.35
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_SHIELD,Shields: 400 / [9/R] (Gunship)
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_TENDER,Fleet Tender: 50 / 2.0s / 1.3km
+TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_WEAP1,2x Light Dual Laser Cannons: 2 / 2.5s / 3.5km
 TEXT_TOOLTIP_SUPERCRUISER,A support Acclamator variant with extensive transport equipment and sensor and ECM suites.
 TEXT_TOOLTIP_SUPERCRUISER_HULL,Hull: 2100 (Frigate)
 TEXT_TOOLTIP_SUPERCRUISER_MOVE,Speed: 4.9 | Accel: 0.2 | Turn: 0.45
@@ -2082,6 +2221,8 @@ TEXT_UNIT_1L_TANK_AV,Imperial-class 1-L Assault Tank
 TEXT_UNIT_1L_TANK_AV_COMPANY,1-L Assault Tank Company
 TEXT_UNIT_1L_TANK_AV_COMPANY,1-L Assault Tank Company
 TEXT_UNIT_A6_PROTOTYPE,A6 Juggernaut Prototype
+TEXT_UNIT_AAT_PDF,PDF Armored Assault Tank
+TEXT_UNIT_AAT_PDF_COMPANY,PDF AAT Company
 TEXT_UNIT_ACCLAMATOR_BATTLESHIP,Acclamator Battleship
 TEXT_UNIT_ACCLAMATOR_DESTROYER,Acclamator Destroyer
 TEXT_UNIT_ACCLAMATOR_I_SUPPORT,Acclamator Cargo Ship
@@ -2103,6 +2244,9 @@ TEXT_UNIT_AT_XT_WALKER,AT-XT Walker
 TEXT_UNIT_AUREK_STARFIGHTER,Modernized Aurek Strikefighter
 TEXT_UNIT_AUXILIA,Auxilia Pursuit Destroyer
 TEXT_UNIT_AV7,AV-7 Antivehicle Cannon
+TEXT_UNIT_BARLOZ_GUNSHIP,Barloz Gunship
+TEXT_UNIT_BARLOZ_GUNSHIP_GROUP,Barloz Gunship Group
+TEXT_UNIT_BARLOZ_GUNSHIP_SQUADRON,Barloz Gunship Squadron
 TEXT_UNIT_BATCH_FIGHTERS_RESEARCH,Starfighter Improvement Program
 TEXT_UNIT_BATCH_INFANTRY_RESEARCH,Infantry Reform Program
 TEXT_UNIT_BATCH_SHIPS_RESEARCH,Shipyard Overhaul Program
@@ -2114,6 +2258,13 @@ TEXT_UNIT_BAYONET,Bayonet Light Cruiser
 TEXT_UNIT_BELBULLAB22,Belbullab-22
 TEXT_UNIT_BELBULLAB23,Belbullab-23
 TEXT_UNIT_BELBULLAB24,Belbullab-24
+TEXT_UNIT_BETA_SHUTTLE,TODO
+TEXT_UNIT_BETA_SHUTTLE_GROUP,TODO
+TEXT_UNIT_BETA_SHUTTLE_SQUADRON,TODO
+TEXT_UNIT_BETASHUTTLE_SQUADRON,TODO
+TEXT_UNIT_BETASHUTTLE_TORPEDO,TODO
+TEXT_UNIT_BETASHUTTLE_TORPEDO_GROUP,TODO
+TEXT_UNIT_BETASHUTTLE_TORPEDO_SQUADRON,TODO
 TEXT_UNIT_BRAK_FIGHTERS_RESEARCH,Fighter Modernization Program
 TEXT_UNIT_BRAK_FLEET_RESEARCH,Brak Sector Fleet Modernization Program
 TEXT_UNIT_BRANDEI_ISD_RESEARCH,Stealth ISD Research
@@ -2148,6 +2299,7 @@ TEXT_UNIT_COYOTE_BOMBER,Coyote Advanced Droid Bomber
 TEXT_UNIT_CR20,CR20 Transport
 TEXT_UNIT_CR25,CR25 Transport
 TEXT_UNIT_CR90B,CR90B Gunboat
+TEXT_UNIT_CRUSADER_GUNBOAT,Crusader Gunboat
 TEXT_UNIT_CUSTOMS_CORVETTE_GUNBOAT,Customs Corvette Gunboat
 TEXT_UNIT_DASTA_PROCURE_FIGHTERS,Fighter Procurement Deal
 TEXT_UNIT_DEFOLIATOR,Defoliator Deployment Tank
@@ -2158,6 +2310,7 @@ TEXT_UNIT_DREADNAUGHT_MISSILE_PROTEUS,Dreadnaught Missile Cruiser
 TEXT_UNIT_DREADNAUGHT_MODERNIZED,Modernized Dreadnaught Heavy Cruiser
 TEXT_UNIT_DREADNAUGHT_PICKET,Dreadnaught Support Cruiser
 TEXT_UNIT_DREADNAUGHT_UPGRADE,PDF Dreadnaught Heavy Cruiser Upgrade
+TEXT_UNIT_DREADNAUGHT_UTAPAU,Utapauan Dreadnaught Heavy Cruiser
 TEXT_UNIT_EG_STORMTROOPER_COMPANY,Elite Guard Stormtrooper Platoon
 TEXT_UNIT_ETA2_FIGHTER,Eta-2 Actis Interceptor
 TEXT_UNIT_ETA2_FIGHTER_ASSAULT,Assault Eta-2 Actis Interceptor
@@ -2171,10 +2324,22 @@ TEXT_UNIT_FAUX_STORMTROOPER_GRENADIER,Faux Stormtrooper Grenadier
 TEXT_UNIT_FAUX_STORMTROOPER_PLATOON,Faux Stormtrooper Platoon
 TEXT_UNIT_FAUX_STORMTROOPER_SERGEANT,Faux Stormtrooper Sergeant
 TEXT_UNIT_FAUX_STORMTROOPER_SQUAD,Faux Stormtrooper Squad
+TEXT_UNIT_GAMMAPERSONNELCARRIER,TODO
+TEXT_UNIT_GAMMAPERSONNELCARRIER_SQUADRON,TODO
+TEXT_UNIT_GAMMASHUTTLEA,TODO
+TEXT_UNIT_GAMMASHUTTLEA_GROUP,TODO
+TEXT_UNIT_GAMMASHUTTLEA_SQUADRON,TODO
+TEXT_UNIT_GAMMASHUTTLEB,TODO
+TEXT_UNIT_GAMMASHUTTLEB_GROUP,TODO
+TEXT_UNIT_GAMMASHUTTLEB_SQUADRON,TODO
+TEXT_UNIT_GAMMASPERSONNELCARRIER_GROUP,TODO
 TEXT_UNIT_GAT,Ground Armored Tank
 TEXT_UNIT_GAT_COMPANY,GAT Company
 TEXT_UNIT_GLADIATOR_DEMOLISHER,Gladiator-I Refit
 TEXT_UNIT_GLADIATOR2_CARRIER,Gladiator-II Carrier
+TEXT_UNIT_GOZANTI_CRUISER_RAIDER,Gozanti Cruiser Raider
+TEXT_UNIT_GOZANTI_CRUISER_RAIDER_GROUP,Gozanti Cruiser Raider Group
+TEXT_UNIT_GOZANTI_CRUISER_RAIDER_SQUADRON,Gozanti Cruiser Raider Squadron
 TEXT_UNIT_GPA_RESEARCH,General Purpose Attack Fighter Research
 TEXT_UNIT_H60,H-60 Tempest
 TEXT_UNIT_HAET,HAET-221
@@ -2255,7 +2420,11 @@ TEXT_UNIT_PROCURATOR,Procurator Battlecruiser
 TEXT_UNIT_PROCURATOR_UPGRADE,Modernize Procurator
 TEXT_UNIT_PROTEUS_A9_RESEARCH,Acquire A-9 Interceptors.
 TEXT_UNIT_QUASAR_TENDER,Quasar Fire Fleet Tender
+TEXT_UNIT_RANDOM_AS_KAARENTH,Random airspeeder recruit
+TEXT_UNIT_RANDOM_AV_KAARENTH,Random advanced vehicle recruit
+TEXT_UNIT_RANDOM_HV_KAARENTH,Random heavy vehicle recruit
 TEXT_UNIT_RANDOM_INFANTRY_KAARENTH,Random Infantry Recruitment
+TEXT_UNIT_RANDOM_LV_KAARENTH,Random light vehicle recruitment
 TEXT_UNIT_REBORN_DARKJEDI,Reborn Dark Jedi
 TEXT_UNIT_REBORN_DARKJEDI_COMPANY,Reborn Dark Jedi Squad
 TEXT_UNIT_REBORN_SHADOWTROOPER,Reborn Shadowtrooper
@@ -2274,6 +2443,7 @@ TEXT_UNIT_REPUBLIC_TIE,T.I.E. Starfighter
 TEXT_UNIT_REPUBLIC_Z95_HEADHUNTER,Republic Z-95 Headhunter
 TEXT_UNIT_RG_STORMTROOPER_PLATOON,Royal Guard Stormtrooper Platoon
 TEXT_UNIT_RHO_SHUTTLE,Rho-class Transport Shuttle
+TEXT_UNIT_RX200,RX-200 Falchion
 TEXT_UNIT_SHADOW_ACCLAMATOR_I,Shadow Acclamator-I Cruiser (Carrier)
 TEXT_UNIT_SHADOW_AT_AT_WALKER,Shadow AT-AT Walker
 TEXT_UNIT_SHADOW_SCOUT_TROOPER_ASSAULT_SQUAD,Shadow Scout Trooper Carbineer Squad 
@@ -2324,6 +2494,13 @@ TEXT_UNIT_SITH_STRIDER_COMPANY,Sith Strider Company
 TEXT_UNIT_SITH_WAR_MAMMOTH,Sith War Mammoth
 TEXT_UNIT_SITH_WAR_MAMMOTH_COMPANY,Sith War Mammoth Company
 TEXT_UNIT_SITHSPAWN,Sithspawn
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_ASSAULT,Skakoan Combat Engineer Assault
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_ASSAULT_SQUAD,Skakoan Combat Engineer Assault Squad
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_PLATOON,Skakoan Combat Engineer Platoon
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_SAPPER,Skakoan Combat Engineer Sapper
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_SAPPER_SQUAD,Skakoan Combat Engineer Sapper Squad
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_SPECIALIST,Skakoan Combat Engineer Specialist
+TEXT_UNIT_SKAKOAN_COMBAT_ENGINEER_SPECIALIST_SQUAD,Skakoan Combat Engineer Specialist Squad
 TEXT_UNIT_SKIPRAYK,Skipray Blastboat GAT-12k
 TEXT_UNIT_SKIPRAYK_SQUADRON,Skipray Blastboat GAT-12k Squadron
 TEXT_UNIT_SKIPRAYK_SQUADRON_HALF,Skipray Blastboat GAT-12k Squadron 1/2
@@ -2351,6 +2528,7 @@ TEXT_UNIT_STARWING_ASSAULT,Xg-1 Star Wing Assault
 TEXT_UNIT_STARWING_FIGHTER,Xg-1 Star Wing Fighter
 TEXT_UNIT_STORMTROOPER_HWT_COMPANY,Stormtrooper Weapons Specialist Platoon
 TEXT_UNIT_STRIKE_CRUISER_ZETA,Strike Cruiser Zeta Two Refit
+TEXT_UNIT_SUPER_TRANSPORT_VI_TENDER,Super Transport VI Fleet Tender
 TEXT_UNIT_TAPANI_ASSAULT_FRIGATE,Tapani Assault Frigate
 TEXT_UNIT_THARKUS_MISSILETIE,Missile TIE Research
 TEXT_UNIT_THETA_ASSAULT_SHUTTLE,Theta Assault Shuttle
@@ -2434,89 +2612,3 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
-TEXT_UNIT_CRUSADER_GUNBOAT,Crusader Gunboat
-TEXT_TOOLTIP_CRUSADER_GUNBOAT,A Crusader Corvette outfitted with turbolasers in place of the more common armament of laser cannons. While highly effective against smaller warships, it is much more vulnerable to enemy fighters and other small attack craft than the default configuration.
-TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP1,3x Light Dual Turbolasers: 1 / 5.0s / 5.0km
-TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP2,4x Light Turbolasers: 2 / 4.0s / 5.0km
-TEXT_UNIT_BARLOZ_GUNSHIP,Barloz Gunship
-TEXT_TOOLTIP_BARLOZ_GUNSHIP,An ancient freighter design which was the precursor to Corellia's various modern freighter lines. Despite its age, it was still a common site across the Galaxy centuries after its introduction, be that through old models being updated or bootleggers producing new models. Some models were converted into makeshift gunships by a variety of interests. This unit is best used to engage enemy capital ships in a swarm.
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL,Hull: 330 (Gunship)
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD,Shields: 180 / [3.6/R] (Corvette)
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE,Speed: 3.5 | Accel: 0.1 | Turn: 1.2
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1,3x Fighter Turbolasers: 2 / 3.0s / 4.0km
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2,1x Fighter Assault Concussion Missile: 2 / 30.0s / 3.0km
-TEXT_UNIT_BARLOZ_GUNSHIP_GROUP,Barloz Gunship Group
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_GROUP,Group: 15x Barloz Gunship
-TEXT_TOOLTIP_BARLOZ_GUNSHIP_SQUADRON,Squadron: 3x Barloz Gunship
-TEXT_UNIT_BARLOZ_GUNSHIP_SQUADRON,Barloz Gunship Squadron
-TEXT_UNIT_SUPER_TRANSPORT_VI_TENDER,Super Transport VI Fleet Tender
-TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER,A conversion of the Super Transport VI that fills its considerable cargo bay with supplies for fleet support.
-TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_HULL,Hull: 600 (Corvette)
-TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_SHIELD,Shields: 400 / [9/R] (Gunship)
-TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_MOVE,Speed: 2.45 | Accel: 0.1 | Turn: 0.35
-TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_WEAP1,2x Light Dual Laser Cannons: 2 / 2.5s / 3.5km
-TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_TENDER,Fleet Tender: 50 / 2.0s / 1.3km
-TEXT_UNIT_DREADNAUGHT_UTAPAU,Utapauan Dreadnaught Heavy Cruiser
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU,A slightly enlarged Dreadnaught model produced by legally licensed shipyards over Utapau for the system's self defense forces. This model is based on the venerable Carrier model but features slightly larger hangars and more advanced weapons systems. 
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_HULL,Hull: 2400 (Heavy Frigate)
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SHIELD,Shields: 2400 / [24/R] (Heavy Frigate)
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SQUADRON,Fighters: 2 / 3 | Bombers: 1 / 2
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP1,2x Medium Dual Turbolasers: 2 / 2.5s / 6.1km
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP2,2x Light Turbolasers: 2 / 2.5s / 5.1km
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP3,2x Heavy Quad Laser Cannons: 2 / 1.25s / 4.6km
-TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP4,1x Light Anti-Fighter Ion Cannon: 2 / 2.5s / 3.1km
-TEXT_TOOLTIP_BETASHUTTLE,The first of Telgorn's Assault Shuttle line, the Beta-class Assault Shuttle was an old design dating from the end of the Clone Wars. Saw a long service history despite various successor models. Can engage most targets efficiently.
-TEXT_TOOLTIP_BETASHUTTLE_GROUP,Group: 15x Beta-class Assault Shuttle
-TEXT_TOOLTIP_BETASHUTTLE_HULL,Hull: 175 (Gunship) 
-TEXT_TOOLTIP_BETASHUTTLE_MOVE,Speed: 4.5 | Accel: 0.05 | Turn 0.15
-TEXT_TOOLTIP_BETASHUTTLE_SHIELD,Shields: 145 (3.375/R) (Gunship)  
-TEXT_TOOLTIP_BETASHUTTLE_SQUADRON,Squadron: 3x Beta-class Assault Shuttle
-TEXT_TOOLTIP_BETASHUTTLE_TORPEDO,A modification of the venerable Beta-class Assault Shuttle which replaced its troop bays and much of its other systems to house a large torpedo bay for its size. This increase in firepower came at the cost of speed and shielding. Betas can defend themselves from fighters but are best utilized against capital ships.
-TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_GROUP,Group: 15x Beta Torpedo Boat
-TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE,Speed: 3.0 | Accel: 0.05 | Turn 0.15
-TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD,Shields: 125 (3.30/R) (Gunship)
-TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SQUADRON,Squadron: 3x Beta Torpedo Boat
-TEXT_TOOLTIP_BETASHUTTLE_WEAP1,2x Fighter Turbolasers: 2 / 2.0s / 4.0km 
-TEXT_TOOLTIP_BETASHUTTLE_WEAP2,2x Fighter Laser Cannons: 2 / 2.0s / 2.0km
-TEXT_TOOLTIP_BETASHUTTLE_WEAP3,1x Light Concussion Missile: 1 / 30.0s / 4.0km
-TEXT_TOOLTIP_BETASHUTTLE_WEAP4,1x Light Proton Torpedo: 1 / 12.75s / 4.0km
-TEXT_UNIT_BETA_SHUTTLE,TODO
-TEXT_UNIT_GAMMASHUTTLEA,TODO
-TEXT_UNIT_GAMMASHUTTLEB,TODO
-TEXT_UNIT_GAMMAPERSONNELCARRIER,TODO
-TEXT_UNIT_BETASHUTTLE_TORPEDO,TODO
-TEXT_UNIT_BETA_SHUTTLE_GROUP,TODO
-TEXT_UNIT_GAMMASHUTTLEA_GROUP,TODO
-TEXT_UNIT_GAMMASHUTTLEB_GROUP,TODO
-TEXT_UNIT_GAMMASPERSONNELCARRIER_GROUP,TODO
-TEXT_UNIT_BETA_SHUTTLE_SQUADRON,TODO
-TEXT_UNIT_BETASHUTTLE_SQUADRON,TODO
-TEXT_UNIT_GAMMASHUTTLEA_SQUADRON,TODO
-TEXT_UNIT_GAMMASHUTTLEB_SQUADRON,TODO
-TEXT_UNIT_GAMMAPERSONNELCARRIER_SQUADRON,TODO
-TEXT_UNIT_BETASHUTTLE_TORPEDO_GROUP,TODO
-TEXT_UNIT_BETASHUTTLE_TORPEDO_SQUADRON,TODO
-TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER,A refit of the classic CEC Gozanti Cruiser designs which added turbolasers, massively increasing the firepower the slow vessel could bring on target and allowing it to act as a makeshift capital ship. Such a conversion was popular with criminal groups who had no real way to access or even maintain larger warships and thus up-gunning the reliable and widely available Gozanti was their best option.
-TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_GROUP,Group: 15x Gozanti Cruiser Raider
-TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON,Squadron: 3x Gozanti Cruiser Raider
-TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1,1x Fighter Turbolaser: 2 / 2.0s / 4.0km
-TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2,4x Fighter Laser Cannon: 4 / 1.0s / 2.0km
-TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3,1x Light Proton Torpedo: 1 / 150.0s / 3.0km
-TEXT_UNIT_GOZANTI_CRUISER_RAIDER,Gozanti Cruiser Raider
-TEXT_UNIT_GOZANTI_CRUISER_RAIDER_GROUP,Gozanti Cruiser Raider Group
-TEXT_UNIT_GOZANTI_CRUISER_RAIDER_SQUADRON,Gozanti Cruiser Raider Squadron
-TEXT_TOOLTIP_GAMMAPERSONNELCARRIER,A variant of the versatile Gamma-class Assault Shuttle made to quickly transport troops to and from planetary surfaces. This variant stripped away much of the Gamma's offensive systems and Space Trooper launching capabilities in exchange for extra engine power and shields. Best used to intercept enemy fighters and bombers. 
-TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_GROUP,Group: 16x Gamma-class Light Personnel Carrier
-TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_MOVE,Speed: 7.5 | Accel: 0.15 | Turn: 0.15
-TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SHIELD,Shields: 175 (4.0/R) (Gunship)
-TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SQUADRON,Squadron: 4x Gamma-class Light Personnel Carrier
-TEXT_TOOLTIP_GAMMASHUTTLE_GROUP,Group: 15x Gamma-class Assault Shuttle
-TEXT_TOOLTIP_GAMMASHUTTLE_MOVE,Speed: 6.5 | Accel: 0.10 | Turn: 0.15
-TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD,Shield: 150 (3.375/R) (Gunship)
-TEXT_TOOLTIP_GAMMASHUTTLE_SQUADRON,Squadron: 3x Gamma-class Assault Shuttle
-TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1,4x Heavy Fighter Laser Cannons: 2 / 2.0s / 3.0km
-TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2,4x Fighter Turbolasers: 2 / 3.0s / 4.0km
-TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3,1x Fighter Ion Cannon: 2 / 2.0s / 3.0km
-TEXT_TOOLTIP_GAMMASHUTTLE_WEAP4,1x Fighter Assault Concussion Missile: 1 / 30.0s / 1.8km
-TEXT_TOOLTIP_GAMMASHUTTLEA,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to deal with enemy fighters and other gunships.
-TEXT_TOOLTIP_GAMMASHUTTLEB,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to attack larger capital ships.
