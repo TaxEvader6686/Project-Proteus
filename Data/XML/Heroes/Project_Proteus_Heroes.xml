@@ -459,9 +459,9 @@
 				<Applicable_Unit_Categories>All</Applicable_Unit_Categories>
 				<Applicable_Unit_Types />
 				<Excluded_Unit_Types> Ground_Ion_Cannon, Ground_Hypervelocity_Gun </Excluded_Unit_Types>
-				<Damage_Bonus_Percentage>0.6</Damage_Bonus_Percentage>    
-				<Defense_Bonus_Percentage>0.6</Defense_Bonus_Percentage>
-				<Movement_Speed_Bonus_Percentage>0.6</Movement_Speed_Bonus_Percentage>
+				<Damage_Bonus_Percentage>0.06</Damage_Bonus_Percentage>    
+				<Defense_Bonus_Percentage>0.06</Defense_Bonus_Percentage>
+				<Movement_Speed_Bonus_Percentage>0.06</Movement_Speed_Bonus_Percentage>
 				<Stacking_Category>0</Stacking_Category>
 			</Combat_Bonus_Ability>
 			<Battlefield_Modifier_Ability Name="Command_Tier_02_FOW_Increase">
@@ -7553,8 +7553,6 @@
 		<Ranking_In_Category>6</Ranking_In_Category>
 
 		<Affiliation>Independent_Forces</Affiliation>
-		
-        <Highlight_Blob_Material_Name>Highlight_EotH_Hero</Highlight_Blob_Material_Name>
 
 		<Abilities SubObjectList="Yes"> <!-- Command_Tier_06 -->
 			<Combat_Bonus_Ability Name="Command_Tier_06_Combat_Bonus">
@@ -7710,7 +7708,7 @@
 				<Movement_Speed_Bonus_Percentage>0.06</Movement_Speed_Bonus_Percentage>
 				<Stacking_Category>0</Stacking_Category>
 			</Combat_Bonus_Ability>
-			<Battlefield_Modifier_Ability Name="Command_Tier_03_FOW_Increase">
+			<Battlefield_Modifier_Ability Name="Command_Tier_02_FOW_Increase">
 				<Initially_Enabled>Yes</Initially_Enabled>
 				<Activation_Style>Ground_Automatic</Activation_Style>
 				<FOW_Reveal_Range_Multiplier>1.06</FOW_Reveal_Range_Multiplier>
@@ -7744,12 +7742,10 @@
 		<Text_ID>TEXT_HERO_VOSS</Text_ID>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_SEPARATOR_TRAITS_BLOCK
-		TEXT_TOOLTIP_TRAIT_COMMAND_TIER_03_LAND
+		TEXT_TOOLTIP_TRAIT_COMMAND_TIER_02_LAND
 		TEXT_TOOLTIP_TRAIT_SPECIALIZATION_INFANTRY
 		TEXT_TOOLTIP_SEPARATOR_BIO_BLOCK
 		TEXT_TOOLTIP_VOSS
-		TEXT_TOOLTIP_SEPARATOR_COMMANDS_BLOCK
-		TEXT_TOOLTIP_COMMAND_VOSS
 		TEXT_TOOLTIP_SEPARATOR_ESCORTS_BLOCK
 		TEXT_TOOLTIP_ESCORT_VOSS
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
@@ -7760,7 +7756,7 @@
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SERGEANT_MAJOR </Encyclopedia_Unit_Class>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_LIEUTENANT </Encyclopedia_Unit_Class>
 		<Icon_Name>I_BUTTON_VOSS.tga</Icon_Name>
 		
 		<Company_Transport_Unit>Shuttle_Tyderium</Company_Transport_Unit>
@@ -8852,7 +8848,7 @@
 
 	<HeroUnit Name="Alexander_Julstaan">
 		<Variant_Of_Existing_Type>Non_Combat_Hero_Template</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_HERO_ALEXANDER_JULSTAAN</Text_ID>
+		<Text_ID>TEXT_HERO_ALEXANDER_JULSTAN</Text_ID>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_SEPARATOR_TRAITS_BLOCK
 		TEXT_TOOLTIP_TRAIT_ADMIN_TIER_MOFF
