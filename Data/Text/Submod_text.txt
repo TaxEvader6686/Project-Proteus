@@ -47,7 +47,7 @@ TEXT_COMPANY_BANKOFTHECORE_DESCRIPTION,The Bank of the Core was a Coruscant-base
 TEXT_COMPANY_GARRISON_PRAJI_ESTATES_1,Corporate Security Trooper Squad: 1 / 1
 TEXT_COMPANY_GARRISON_PRAJI_ESTATES_2,Elite Mercenary Heavy Squad: 1 / 1
 TEXT_COMPANY_ISB_HQ,ISB Headquarters
-TEXT_COMPANY_ISB_HQ_DESCRIPTION,The Imperial Security Bureau, often referred to as the ISB, was an internal security and intelligence organ of the Galactic Empire closely tied into COMPNOR. It had a bitter rivalry with Imperial Intelligence, which the ISB sought to sideline and replace. ISB agents were embedded In many formations, organizations and ship crews, ensuring loyalty and paranoia and often conducting dirty work that would create too much paperwork if handled by more institutional entities. Their intelligence gathering and black ops capabilities rivaled that of Imperial Intelligence.
+TEXT_COMPANY_ISB_HQ_DESCRIPTION,The Imperial Security Bureau, often referred to as the ISB, was an internal security and intelligence organ of the Galactic Empire closely tied into COMPNOR. It had a bitter rivalry with Imperial Intelligence, which the ISB sought to sideline and replace. ISB agents were embedded in many formations, organizations and ship crews, ensuring loyalty and paranoia and often conducting dirty work that would create too much paperwork if handled by more institutional entities. Their intelligence gathering and black ops capabilities rivaled those of Imperial Intelligence.
 TEXT_COMPANY_LANT_MINING_HQ,Lant Mining Corporation Offices
 TEXT_COMPANY_LANT_MINING_HQ_DESCRIPTION,The offices of Lant Mining Corporation, headquartered on Demar in the Brak Sector. Despite having its own private security force, the company worked closely with the Empire to secure their transports and mining sites as they mined minerals and ores for various corporations. As a key economic player and Imperial ally in the Brak Sector, they came under sustained attack by Rebel forces and irregulars during the Galactic Civil War. 
 TEXT_COMPANY_PRAJI_ESTATES,House Praji Estate
@@ -56,11 +56,11 @@ TEXT_COMPANY_TIERFON_CAPITAL,Tierfon Sector Fleet HQ
 TEXT_COMPANY_TIERFON_DESCRIPTION,The main base of the Tierfon Sector Fleet, with extensive command centers and dockyard facilities. Functions as a dreadnaught-level shipyard and the faction's capital, but can be relocated much cheaper and faster than other capital buildings.
 TEXT_COMPANY_UBIQTORATE_BASE,Ubiqtorate Base
 TEXT_COMPANY_UBIQTORATE_BASE_DESCRIPTION,One of multiple large bases of the Imperial Ubiqtorate, an organization overseeing all aspects of various Imperial Intelligence Agencies. Their archives and surveillance facilities provide intel on nearby planets in a large radius.
-TEXT_CONQUEST_PROTEUS_ANAXES,Feyet Kiez: Greetings Commander, the Empire has fallen into chaos and disarray ever since our catastrophic defeat at Endor. It is our task to bring stability and security back to the galactic center before we set out to punish the insidious traitors that call themselves rebels. Our enemies will soon learn the lesson that Anaxes isn't called the Defender of the Core for nothing.
+TEXT_CONQUEST_PROTEUS_ANAXES,Feyet Kiez: Greetings, Commander, the Empire has fallen into chaos and disarray ever since our catastrophic defeat at Endor. It is our task to bring stability and security back to the galactic center before we set out to punish the insidious traitors that call themselves rebels. Our enemies will soon learn the lesson that Anaxes isn't called the Defender of the Core for nothing.
 TEXT_CONQUEST_PROTEUS_BALMORRA,Hinch Beltane: There has never been a better moment to finally seize our freedom than now. The Emperor is dead, and his lackeys in disarray. It is time for a new course, Commander. Rally our forces and make sure that all the other galactic powers are put on notice: they can buy our products, but they cannot have us as their subjects again. As of this hour, Balmorra is once again independent and open for business - and you are free to use whatever force you deem necessary to ensure it stays that way.
 TEXT_CONQUEST_PROTEUS_BATCH,TODO
 TEXT_CONQUEST_PROTEUS_BRENTAAL,Soontir Fel: I have wrestled with it these past few days, but I cannot deny that Phennir is right. Isard is leading what's left of the Empire to an ignoble end, and I refuse to let myself and my men be dragged down with her. I can do more for the Empire as a warlord than Isard's pawn. We will show the galaxy what the Empire is still capable of.
-TEXT_CONQUEST_PROTEUS_CENTRALITY,Sris Lehhett: Hello Commander, the galaxy has fallen into chaos ever since the Emperor died above Endor. It is our duty to preserve stability within the Centrality. For this reason we need to rebuild our fleet to fulfill the ardous task of restarting our economy. I trust you commander to complete this task.
+TEXT_CONQUEST_PROTEUS_CENTRALITY,Sris Lehhett: Hello, Commander, the galaxy has fallen into chaos ever since the Emperor died above Endor. It is our duty to preserve stability within the Centrality. For this reason we need to rebuild our fleet to fulfill the ardous task of restarting our economy. I trust you commander to complete this task.
 TEXT_CONQUEST_PROTEUS_COMPNOR,TODO
 TEXT_CONQUEST_PROTEUS_DASTA_RAGEZ_RETIRE, Baron D'Asta: Old friend, the time has come. I have held on as long as I could, and I can no longer ignore the warnings of my doctors. There is still much to do, many family affairs to settle; and I must use the time I have left. As of today, I am stepping back from commanding our forces. My daughter will take my place at the helm of our efforts. Serve her as faithfully as you have served me.
 TEXT_CONQUEST_PROTEUS_DROMMEL,TODO
@@ -133,17 +133,9 @@ TEXT_EVENT_KUAT_BC_CHOICE_HEADER,Battlecruiser Choice
 TEXT_EVENT_KUAT_BC_CHOICE_PRAETOR,Praetor-II Battlecruiser
 TEXT_EVENT_KUAT_BC_CHOICE_PRAETOR_CARRIER,Praetor Carrier Battlecruiser
 TEXT_EVENT_KUAT_BC_CHOICE_SORANNAN,Sorannan Star Destroyer
-TEXT_EVENT_NIVERS_BELLATOR_CHOICE_BODY,               Choose a desgin to acquire as successor to the failed Bellator Star Dreadnought.
-TEXT_EVENT_NIVERS_BELLATOR_CHOICE_BODY,               Choose a desgin to acquire as successor to the failed Bellator Star Dreadnought.
-TEXT_EVENT_NIVERS_BELLATOR_CHOICE_BODY,               Choose a desgin to acquire as successor to the failed Bellator Star Dreadnought.
-TEXT_EVENT_NIVERS_MANDATOR2_CHOICE_BODY,              Choose a desgin to acquire as successor to the failed Mandator-II Star Dreadnought.
-TEXT_EVENT_NIVERS_MANDATOR2_CHOICE_BODY,              Choose a desgin to acquire as successor to the failed Mandator-II Star Dreadnought.
-TEXT_EVENT_NIVERS_MANDATOR2_CHOICE_BODY,              Choose a desgin to acquire as successor to the failed Mandator-II Star Dreadnought.
-TEXT_EVENT_NIVERS_MANDATOR3_CHOICE_BODY,              Choose a desgin to acquire as successor to the failed Mandator-III Star Dreadnought.
-TEXT_EVENT_NIVERS_MANDATOR3_CHOICE_BODY,              Choose a desgin to acquire as successor to the failed Mandator-III Star Dreadnought.
-TEXT_EVENT_NIVERS_MANDATOR3_CHOICE_BODY,              Choose a desgin to acquire as successor to the failed Mandator-III Star Dreadnought.
-TEXT_EVENT_NIVERS_SSD_CHOICE_HEADER,              Star Dreadnought Choice
-TEXT_EVENT_NIVERS_SSD_CHOICE_HEADER,              Star Dreadnought Choice
+TEXT_EVENT_NIVERS_BELLATOR_CHOICE_BODY,               Choose a design to acquire as successor to the failed Bellator Star Dreadnought.
+TEXT_EVENT_NIVERS_MANDATOR2_CHOICE_BODY,              Choose a design to acquire as successor to the failed Mandator-II Star Dreadnought.
+TEXT_EVENT_NIVERS_MANDATOR3_CHOICE_BODY,              Choose a design to acquire as successor to the failed Mandator-III Star Dreadnought.
 TEXT_EVENT_NIVERS_SSD_CHOICE_HEADER,              Star Dreadnought Choice
 TEXT_EVENT_TOOLTIP_DASTA_FIGHTER_CHOICE_IMPERIAL,Offer the Imperial Remnant logistical and financial support in return for some of their best starfighter models. 
 TEXT_EVENT_TOOLTIP_DASTA_FIGHTER_CHOICE_REBEL,Offer the New Republic a trade agreement and diplomatic recognition in exchange for some of their modern starfighter models.
@@ -158,7 +150,7 @@ TEXT_EVENT_WARLORD_CHOICE_BATCH,Batch's Empire
 TEXT_EVENT_WARLORD_CHOICE_BRANDEI,Thrawn Remnants
 TEXT_EVENT_WARLORD_CHOICE_CARIDA,Imperial Carida
 TEXT_EVENT_WARLORD_CHOICE_CENTRALITY,The Centrality
-TEXT_EVENT_WARLORD_CHOICE_COMPNOR,Compnor
+TEXT_EVENT_WARLORD_CHOICE_COMPNOR,COMPNOR
 TEXT_EVENT_WARLORD_CHOICE_DROMMEL,Oplovis Sector
 TEXT_EVENT_WARLORD_CHOICE_FEL,Brentaal Houses
 TEXT_EVENT_WARLORD_CHOICE_GRUNGER,Grunger's Empire
@@ -191,7 +183,7 @@ TEXT_GOVERNMENT_EMPIRE_SSD_HERO_DESANNE,Desanne (commands Bellator Star Dreadnou
 TEXT_GOVERNMENT_EMPIRE_SSD_HERO_HARRSK,Blitzer Harrsk (commands Mandator-III Star Dreadnought, Megador)
 TEXT_GOVERNMENT_EMPIRE_SSD_HERO_MICHAEL,Michael (commands Executor Star Dreadnought, Terror)
 TEXT_GOVERNMENT_EMPIRE_SSD_HERO_TAX,xXTaxEvaderXx (commands Modified Bou'Halec Star Dreadnought, Dream of a Quiet Life)
-TEXT_GOVERNMENT_EMPIRE_SSD_HERO_THARKUS,(commands Executor Star Dreadnought, Ambition)
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_THARKUS,Tharkus (commands Executor Star Dreadnought, Ambition)
 TEXT_GOVERNMENT_PROTEUS_DISPLAY_NIVERS1,Super Star Destroyers are the pinnacle of Imperial military might, any design for such a ship that can be destroyed in combat is unworthy of further production and will be replaced by another.
 TEXT_GOVERNMENT_PROTEUS_DISPLAY_NIVERS2,Possible Replacements:
 TEXT_GOVERNMENT_PROTEUS_DISPLAY_NIVERS3,Mandator-II Star Dreadnought: Bellator Star Dreadnought or Mandator-III Star Dreadnought
@@ -228,7 +220,7 @@ TEXT_HEADHUNTER_MODERNIZED_SQUADRON2,Modernized Z-95 Headhunter Squadron x2
 TEXT_HERO_1214,Destruction1214
 TEXT_HERO_17786,17786
 TEXT_HERO_ABAN,Aban
-TEXT_HERO_ALEXANDER_JULSTAAN,Alexander Julstaan IV
+TEXT_HERO_ALEXANDER_JULSTAN,Alexander Julstan IV
 TEXT_HERO_BATCH,Martio Batch
 TEXT_HERO_BENGILA_URLAN,Bengila Urlan
 TEXT_HERO_BENJO,Benjo
@@ -306,13 +298,13 @@ TEXT_NTB_630_SQUADRON,NTB-630 Squadron
 TEXT_NTB_630_SQUADRON_HALF,NTB-630 Squadron 1/2
 TEXT_NTB_630_SQUADRON2,NTB-630 Squadron x2
 TEXT_PROTEUS_DESCRIPTION_ALLIED_TION,Based on the planet of Jaminere, Moff Gronn ruled over the Allied Tion Sector, one of the pieces the former Tion Hegemony was broken into after the Clone Wars. In order to hold on to his power in the face of warlords and New Republic incursions and secure a steady supply of fighters, Gronn had to agree to a deal with Lady Valles Santhe not to invade Lianna in exchange for continued deliveries of new TIE Fighters.
-TEXT_PROTEUS_DESCRIPTION_ANAXES,Azure Hammer Command was the name given to the First Army which was tasked with the defence of the Coruscant Sector since the Clone Wars. It's headquarter was the planet Anaxes. After the battle of Endor it became an imperial holdout in the core, lead by Admiral Feyet Kiez aboard his Executor Super Star Destroyer "Whelm". However, in 8 ABY, Kiez and his SSD vanished from the system under mysterious circumstances which lead the remaining Imperial forces to capitulate to the advancing New Republic.
-TEXT_PROTEUS_DESCRIPTION_BALMORRA,The Planet Balmorra was occupied by the Empire and forced to produce war walkers despite the natives desire for independence. Hinch Beltane, the ruthless Imperial governor, also subscribed to that goal, leading Balmorra into mercantilist independence while maintaining full personal control as an autocrat for a time, until the armies of the Reborn Emperor forced him back into the fold. Under Beltane, the Balmorrans rebelled once more and successfully drove off the Empire for good.
+TEXT_PROTEUS_DESCRIPTION_ANAXES,Azure Hammer Command was the name given to the First Army which was tasked with the defence of the Coruscant Sector since the Clone Wars. It's headquarters was the planet Anaxes. After the battle of Endor it became an imperial holdout in the core, led by Admiral Feyet Kiez aboard his Executor Super Star Destroyer "Whelm". However, in 8 ABY, Kiez and his SSD vanished from the system under mysterious circumstances which led the remaining Imperial forces to capitulate to the advancing New Republic.
+TEXT_PROTEUS_DESCRIPTION_BALMORRA,The Planet Balmorra was occupied by the Empire and forced to produce war walkers despite the natives' desire for independence. Hinch Beltane, the ruthless Imperial governor, also subscribed to that goal, leading Balmorra into mercantilist independence while maintaining full personal control as an autocrat for a time, until the armies of the Reborn Emperor forced him back into the fold. Under Beltane, the Balmorrans rebelled once more and successfully drove off the Empire for good.
 TEXT_PROTEUS_DESCRIPTION_BATCH,TODO
 TEXT_PROTEUS_DESCRIPTION_BRANDEI,--TODO TEXT_PROTEUS_DESCRIPTION_BRANDEI--
 TEXT_PROTEUS_DESCRIPTION_CARIDA,--TODO TEXT_PROTEUS_DESCRIPTION_CARIDA--
-TEXT_PROTEUS_DESCRIPTION_CENTRALITY,The Centrality is a remote Sector in the Outer Rim which bordered Hutt space. The sector was part of the Empire but largely left alone due to it's extreme remoteness. It was ruled over by the Sorcerer of Tund until he was killed by Lando Calrissian. After the Empire was defeated at Endor, the Centrality regained it's independence but otherwise had little to no influence on the galaxy. They were sceptical of the New Republic but nonetheless signed a treaty of goodwill with them.
-TEXT_PROTEUS_DESCRIPTION_COMPNOR,Made up of the Empire's finest youths, COMPNOR is the pillar of the Empire's Foundation, with the original Old Republic in mind, COMPOR Lord Crueya Vandron plans on regaining what was lost at Endor and reforging the Empire anew with the young men and women of the Empire to fight Rogue Imperials and Rebels alike to keep the New Order alive.
+TEXT_PROTEUS_DESCRIPTION_CENTRALITY,The Centrality is a remote Sector in the Outer Rim which bordered Hutt space. The sector was part of the Empire but largely left alone due to its extreme remoteness. It was ruled over by the Sorcerer of Tund until he was killed by Lando Calrissian. After the Empire was defeated at Endor, the Centrality regained its independence but otherwise had little to no influence on the galaxy. They were sceptical of the New Republic but nonetheless signed a treaty of goodwill with them.
+TEXT_PROTEUS_DESCRIPTION_COMPNOR,Made up of the Empire's finest youths, COMPNOR is the pillar of the Empire's Foundation, with the original Old Republic in mind, COMPNOR Lord Crueya Vandron plans on regaining what was lost at Endor and reforging the Empire anew with the young men and women of the Empire to fight Rogue Imperials and Rebels alike to keep the New Order alive.
 TEXT_PROTEUS_DESCRIPTION_DROMMEL,TODO
 TEXT_PROTEUS_DESCRIPTION_FEL,--TODO TEXT_PROTEUS_DESCRIPTION_FEL--
 TEXT_PROTEUS_DESCRIPTION_GRUNGER,One of the original twelve Grand Admirals, Grunger wasted no time consolidating his powerbase and making a play for control of the Imperial Remnant once he learned of Palpatine's death. Aggressive and capable, he was one of the main contenders for the Imperial Throne, and his growing strength worried the Central Committee of Grand Moffs and other Imperial warlords.
@@ -323,11 +315,11 @@ TEXT_PROTEUS_DESCRIPTION_PRAJI,After conquering his ancient family home world of
 TEXT_PROTEUS_DESCRIPTION_REBORN,The Imperial Procurator of Justice, Lord Hethrir, went underground following the Imperial defeat at Endor, building a network of support in the shadows. After Palpatine's final death, he rechristened his faction 'Empire Reborn' and worked with the Dark Jedi Desann and Admiral Galak Fyyar in creating a new army of force-using soldiers to unleash upon the galaxy.
 TEXT_PROTEUS_DESCRIPTION_RENDILI,The core world of Rendili, a center of shipbuilding and military industry, became an Imperial fortress world after the death of the Emperor, successfully holding out even as most of the core was liberated by the New Republic. Following the end of the Reborn Emperor's campaigns, the Imperial forces on Rendili left and the planet joined the New Republic.
 TEXT_PROTEUS_DESCRIPTION_SCREED,After his career peaked during the Outer Rim Sieges, Admiral Terrinald Screed would slowly fade into irrelevance over the course of Palpatine's reign and the Galactic Civil War, exacerbated by his failed schemes to seize new worlds and resources for the Empire to boost his own prestige. After retreating from the battle of Endor, Screed would desert Death Squadron and the Empire, carving out his own fiefdom.
-TEXT_PROTEUS_DESCRIPTION_SHADOW_ACADEMY,The Second Imperium was a hardliner faction within the Imperial Remnant, forming alongside but unaffiliated with the Replacement Warlords of the Deep Core. Originally obscure and unimportant, they surged to momentary prominence after the Pellaeon-Gavrisom-Treaty, decrying the peace accords as surrender and urging the Imperial splinters to make war upon the New Republic. To rally support, four royal guards faked the return of Emperor Palpatine and started the Shadow Academy, a mobile cloaked facility for indoctrinating young force-sensitives into dark jedi, and embarked on a campaign of piracy and sabotage to build up forces to assault the Jedi Praxeum on Yavin IV.  
+TEXT_PROTEUS_DESCRIPTION_SHADOW_ACADEMY,The Second Imperium was a hardliner faction within the Imperial Remnant, forming alongside but unaffiliated with the Replacement Warlords of the Deep Core. Originally obscure and unimportant, they surged to momentary prominence after the Pellaeon-Gavrisom-Treaty, decrying the peace accords as surrender and urging the Imperial splinters to make war upon the New Republic. To rally support, four royal guards faked the return of Emperor Palpatine and started the Shadow Academy, a mobile cloaked facility for indoctrinating young force-sensitives into Dark Jedi, and embarked on a campaign of piracy and sabotage to build up forces to assault the Jedi Praxeum on Yavin IV.  
 TEXT_PROTEUS_DESCRIPTION_STORM_COMMANDOS,Prior to the Battle of Endor, General Weir of the Storm Commandos was placed in charge of an imperial outpost on Tralus which stockpiled weapons and vehicles and projected imperial power over the Corellia system. Amidst the chaos following the Rebellion's victory at Endor, this outpost would serve as a rallying point for the remaining Storm Commandos and as a staging area for terror attacks and insurgent operations against the New Republic and its sympathizers.
 TEXT_PROTEUS_DESCRIPTION_TATOOINE,TODO
 TEXT_PROTEUS_DESCRIPTION_THARKUS,Led by the Imperial hardliner High Admiral Tharkus, this splinter faction emerged from his refusal to accept peace with the New Republic as the Empire fractured after Endor. Distrustful of politicians and civilian leadership, Tharkus gathered loyal military forces and a select group of operatives, including the shapeshifting Dioskouroi, with the goal of continuing the war and seizing control of the Empire for himself by claiming the legendary "Heart of the Jedi".
-TEXT_PROTEUS_DESCRIPTION_THORN,A secretive dark jedi who pledged his allegiance to the Emperor while serving his own agenda, Daymon Thorn, also known as the Wardog of the Empire, has returned from his sujourn at the news of the Emperor's death. With a small army of followers and the power of a set of ancient crystals at his disposal, he seeks to claim the Imperial Throne for himself, and himself alone.
+TEXT_PROTEUS_DESCRIPTION_THORN,A secretive Dark Jedi who pledged his allegiance to the Emperor while serving his own agenda, Daymon Thorn, also known as the Wardog of the Empire, has returned from his sujourn at the news of the Emperor's death. With a small army of followers and the power of a set of ancient crystals at his disposal, he seeks to claim the Imperial Throne for himself, and himself alone.
 TEXT_PROTEUS_DESCRIPTION_TRAX,TODO
 TEXT_PROTEUS_DESCRIPTION_VEERS,After Veers broke with Sander Delvardus over the latter's mismanagement of the Seswenna campaign, he went north on his own in the wake of the New Republic sweeping through the core worlds and consolidating their power. Many other warlords distrusted Veers due to his past as Vader's favored ground commander, and so he and his loyal men drifted for a while without a power base of their own until he was contacted by a person calling themselves the Omnipotent Battle Leader.
 TEXT_PROTEUS_DESCRIPTION_X1,--TODO TEXT_PROTEUS_DESCRIPTION_X1--
@@ -344,7 +336,7 @@ TEXT_REPUBLIC_TIE_SQUADRON,T.I.E. Starfighter Squadron
 TEXT_REPUBLIC_TIE_SQUADRON_HALF,T.I.E. Starfighter Squadron 1/2
 TEXT_REPUBLIC_TIE_SQUADRON2,T.I.E. Starfighter Squadron x2
 TEXT_REPUBLICSD_RENDILI_DESCRIPTION,Walex Blissex, the former star designer at Rendili StarDrive, is still in touch with his former co-workers, and through them we have learned that he has had plans for an impressive new capital ship for a while now, a design that the rebels are not yet willing or able to put into production. But we could. It will take a lot of persuasion, but using his former Rendili colleagues as intermediaries, we might be able to convince him to license the design to us for 'local defense' despite his rebel sympathies.
-TEXT_RESEARCH_MAELSTROM_SWAP1_DESCRIPTION,Upgrade ships previously used for patrol and planetary defense into more modernized, heavy hitting, military warships. (Locks Patrol Acclamator and ISD-I in return for their assault versions)
+TEXT_RESEARCH_MAELSTROM_SWAP1_DESCRIPTION,Upgrade ships previously used for patrol and planetary defense into more modernized, heavy-hitting, military warships. (Locks Patrol Acclamator and ISD-I in return for their assault versions)
 TEXT_RESEARCH_MAELSTROM_SWAP1_NAME,Militarize Patrol Vessels
 TEXT_RESEARCH_MAELSTROM_SWAP2_DESCRIPTION,Return our shipyards to producing capital ships more suited for patrol and planetary defense duties. (Locks Acc-I Assault and ISD-I Assault in return for their patrol variants.)
 TEXT_RESEARCH_MAELSTROM_SWAP2_NAME,Restore Patrol Vessels
@@ -353,9 +345,9 @@ TEXT_RESEARCH_SELLASAS_SWAP1_NAME,Switch to Support Loadouts
 TEXT_RESEARCH_SELLASAS_SWAP2_DESCRIPTION,Switch the loadouts of newly commissioned Dreadnaught Cruisers, Carrack Cruisers, Victory Star Destroyers and Imperial Star Destroyers to more firepower-centric configurations. 
 TEXT_RESEARCH_SELLASAS_SWAP2_NAME,Switch to Combat Loadouts
 TEXT_ROGRISS_RETURN,Teren Rogriss: Losing the Aurora is unfortunate, but hardly the end of my service. Prepare the Agonizer for departure.\n[ Teren Rogriss has returned in command of the Imperial-I Star Destroyer Agonizer ]
-TEXT_SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON,Shielded Missile TIE F⁬ighter Squadron
-TEXT_SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON_HALF,Shielded Missile TIE F⁬ighter Squadron 1/2
-TEXT_SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON2,Shielded Missile TIE F⁬ighter Squadron x2
+TEXT_SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON,Shielded Missile TIE Fighter Squadron
+TEXT_SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON_HALF,Shielded Missile TIE Fighter Squadron 1/2
+TEXT_SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON2,Shielded Missile TIE Fighter Squadron x2
 TEXT_SHIELDED_TIE_BOMBER_SQUADRON,Shielded TIE Bomber Squadron
 TEXT_SHIELDED_TIE_BOMBER_SQUADRON_HALF,Shielded TIE Bomber Squadron 1/2
 TEXT_SHIELDED_TIE_BOMBER2_SQUADRON,Shielded TIE Bomber Squadron x2
@@ -413,30 +405,6 @@ TEXT_STATBLOCK_BELBULLAB24_SQUADRON_HALF,Squadron: 6x Belbullab-24
 TEXT_STATBLOCK_BELBULLAB24_WEAP1,1x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_BELBULLAB24_WEAP2,1x Proton Rocket (AC): 1 / 25.0s / 3.0km
 TEXT_STATBLOCK_BELBULLAB24_WEAP3,1x Concussion Bomb (AC): 1 / 30.0s / 0.8km
-TEXT_STATBLOCK_PORAX_BASE,Health: 15 | Shields: 8
-TEXT_STATBLOCK_PORAX_FIGHTER_MOVE,Speed: 6.95 | Maneuverability: 4.0
-TEXT_STATBLOCK_PORAX_WEAP1,1 Heavy Fighter Laser Cannon: 4 / 2.0s
-TEXT_STATBLOCK_PORAX_WEAP3,Concussion Bomb: 1 / 37.5s
-TEXT_STATBLOCK_PORAX_WEAP2,Proton Rocket: 1 / 37.5s
-TEXT_STATBLOCK_PORAX_WEAP4,Fighter Ion Cannon: 2 / 2.0s
-TEXT_STATBLOCK_PORAX_WEAP5,Fighter Assault Concussion Missile Launcher: 1 / 37.5s
-TEXT_STATBLOCK_PORAX_BOMBER_MOVE,Speed: 6.45 | Maneuverability: 3.6
-TEXT_STATBLOCK_PORAX_XANADU_MOVE,Speed: 7.0 | Maneuverability: 4.5
-TEXT_STATBLOCK_PORAX_SQUADRON,Squadron: 12x Porax-38 Fighter
-TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Fighter
-TEXT_STATBLOCK_PORAX_SQUADRON_HALF,Squadron: 6x Porax-38 Fighter
-TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON,Squadron: 12x Porax-38 Bomber
-TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Bomber
-TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF,Squadron: 6x Porax-38 Bomber
-TEXT_STATBLOCK_PORAX_XANADU_SQUADRON,Squadron: 12x Porax-38 Elite
-TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE, 24x Porax-38 Elite
-TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF, 6x Porax-38 Elite
-TEXT_UNIT_PORAX,Porax-38 Fighter
-TEXT_UNIT_PORAX_BOMBER,Porax-38 Bomber
-TEXT_UNIT_PORAX_XANADU,Porax-38 Elite
-TEXT_TOOLTIP_PORAX,The standard fighter of the Utapauan Security Force and the source of many bootleg fighters. The Porax sported average speed and weaponry but an impressive hull and shield generator. This unit is best used to intercept enemy fighters and bombers.
-TEXT_TOOLTIP_PORAX_BOMBER,A makeshift but surprisingly effective conversion of the Utapauan Porax-38 which saw bomber-grade munitions attached to its wings. Keeping the standard laser cannons of the Porax-38, it sacrifices some of its flight performance as a result of the added mass from the munitions. This unit is best used to attack enemy capital ships.
-TEXT_TOOLTIP_PORAX_XANADU,Description: An elite configuration of the Porax Fighter similar to rare elite Rogue-class fighters used by bounty hunters during the Clone Wars. This model utilized a superior engine to the original, granting it superior shielding, firepower and speed to the original. This model can be used to comfortably engage any target.
 TEXT_STATBLOCK_BENJO_BASE,Health: 300 | Unshielded
 TEXT_STATBLOCK_BTLA2_YWING_BASE,Health: 18 | Shields: 8
 TEXT_STATBLOCK_BTLA2_YWING_MOVE,Speed: 4.26 | Maneuverability: 3.15
@@ -534,6 +502,24 @@ TEXT_STATBLOCK_NTB_630_SQUADRON_HALF,Squadron: 6x NTB-630
 TEXT_STATBLOCK_NTB_630_WEAP1,1x Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_NTB_630_WEAP2,1x Proton Rocket (AC): 1 / 12.5s / 3.0km
 TEXT_STATBLOCK_NTB_630_WEAP3,1x Concussion Bomb (AC): 1 / 15.0s / 0.8km
+TEXT_STATBLOCK_PORAX_BASE,Health: 15 | Shields: 8
+TEXT_STATBLOCK_PORAX_BOMBER_MOVE,Speed: 6.45 | Maneuverability: 3.6
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON,Squadron: 12x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF,Squadron: 6x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_FIGHTER_MOVE,Speed: 6.95 | Maneuverability: 4.0
+TEXT_STATBLOCK_PORAX_SQUADRON,Squadron: 12x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_SQUADRON_HALF,Squadron: 6x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_WEAP1,1x Heavy Fighter Laser Cannon: 4 / 2.0s
+TEXT_STATBLOCK_PORAX_WEAP2,Proton Rocket: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_WEAP3,Concussion Bomb: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_WEAP4,Fighter Ion Cannon: 2 / 2.0s
+TEXT_STATBLOCK_PORAX_WEAP5,Fighter Assault Concussion Missile Launcher: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_XANADU_MOVE,Speed: 7.0 | Maneuverability: 4.5
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON,Squadron: 12x Porax-38 Elite
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Elite
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF,Squadron: 6x Porax-38 Elite
 TEXT_STATBLOCK_PRAETORIAN_ESCORT_BASE,Health: 140 | Shields: 60
 TEXT_STATBLOCK_REPUBLIC_Z95_BASE,Health: 15 | Shields: 4
 TEXT_STATBLOCK_REPUBLIC_Z95_ESCORT_BASE,Health: 130 | Shields: 50
@@ -783,7 +769,7 @@ TEXT_TOOLTIP_17786,17786 was a Force sensitive stormtrooper, the son of Grand Ad
 TEXT_TOOLTIP_17786_HEALTH,Health: 180 [2%/5s] (Hero)
 TEXT_TOOLTIP_17786_MOVE,Speed: 1.3
 TEXT_TOOLTIP_17786_WEAP1,1x Wrist Rocket: 1 / 10.0s / 240m
-TEXT_TOOLTIP_1HB_TANK,A variant of the more common Imperial-class 1-H Heavy Repuslortank that offered the same protection and speed with an alternative weapons loadout. This model excelled against other vehicles but was vulnerable to infantry attacks.
+TEXT_TOOLTIP_1HB_TANK,A variant of the more common Imperial-class 1-H Heavy Repulsortank that offered the same protection and speed with an alternative weapons loadout. This model excelled against other vehicles but was vulnerable to infantry attacks.
 TEXT_TOOLTIP_1HB_TANK_COMPANY,Company: 2x 1-HB Repulsortank
 TEXT_TOOLTIP_1HB_TANK_WEAP1,1x AV Beam Cannon: 12 / 3.5s / 320m
 TEXT_TOOLTIP_1HB_TANK_WEAP2,2x AV Blaster Cannons: 2 / 2.0s / 400m
@@ -794,7 +780,7 @@ TEXT_TOOLTIP_1L_TANK_AV_COMPANY,Company: 4x Imperial-class 1-L Assault Tank
 TEXT_TOOLTIP_1L_TANK_AV_COMPANY,Company: 4x Imperial-class 1-L Assault Tank
 TEXT_TOOLTIP_1L_TANK_AV_WEAP1,1x AV Blaster Cannon: 1 / 1.0s / 400m
 TEXT_TOOLTIP_1L_TANK_AV_WEAP1,1x AV Blaster Cannon: 1 / 1.0s / 400m
-TEXT_TOOLTIP_A6_PROTOTYPE,A prototype of the A6 Juggernaut, it is rather well armed and armored than its predecessor, the A5 Juggernaut. Though stripped down version of the final product, it is still capable of handling large enemies on it own.
+TEXT_TOOLTIP_A6_PROTOTYPE,A prototype of the A6 Juggernaut, it is rather well armed and armored than its predecessor, the A5 Juggernaut. Though stripped down version of the final product, it is still capable of handling large enemies on its own.
 TEXT_TOOLTIP_A6_PROTOTYPE_HEALTH,Health: 1300 (Heavy Vehicle)
 TEXT_TOOLTIP_A6_PROTOTYPE_INFANTRY_HEAL,1x Infantry Healing: 3 / 1.0s / 160m
 TEXT_TOOLTIP_A6_PROTOTYPE_WEAP1,1x Heavy AV Blaster Cannon: 3 / 2.0s / 480m
@@ -807,7 +793,7 @@ TEXT_TOOLTIP_AAT_PDF_HEALTH,Health: 225 (Medium Vehicle)
 TEXT_TOOLTIP_ABAN,TODO FOR KOTORI
 TEXT_TOOLTIP_ABILITY_ARTILLERY,
 TEXT_TOOLTIP_ABILITY_ARTILLERY_MODE_DESCRIPTION,
-TEXT_TOOLTIP_ACCLAMATOR_BATTLESHIP,Larger of the designs which were concieved as a bigger and individually better form of the successful Acclamator-class Assault Ships. This borderline battleship form remains well armed and is notably more durable than other classes in its lineage, but lacks the flexibility and ruggedness of designs pushed out by parent company Kuat Drive Yards, resulting in significantly lower production and popularity.
+TEXT_TOOLTIP_ACCLAMATOR_BATTLESHIP,Larger of the designs which were conceived as a bigger and individually better form of the successful Acclamator-class Assault Ships. This borderline battleship form remains well armed and is notably more durable than other classes in its lineage, but lacks the flexibility and ruggedness of designs pushed out by parent company Kuat Drive Yards, resulting in significantly lower production and popularity.
 TEXT_TOOLTIP_ACCLAMATOR_BATTLESHIP_HULL,Hull: 7500 (Capital)
 TEXT_TOOLTIP_ACCLAMATOR_BATTLESHIP_MOVE,Speed: 4.55 | Accel: 0.2 | Turn: 0.35
 TEXT_TOOLTIP_ACCLAMATOR_BATTLESHIP_SHIELD,Shields: 7000 / [35/R] (Capital)
@@ -838,10 +824,10 @@ TEXT_TOOLTIP_ALTOR_CARRIER_WEAP2,2x Heavy Turbolasers: 2 / 5.0s / 7.9km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP3,5x Medium Quad Laser Cannons: 2 / 2.5s / 4.9km
 TEXT_TOOLTIP_ARMORED_INTERCEPTOR_RESEARCH_ELROOD,Configure Elroods TIE Interceptors with additional hull plating, granting them improved survivability.
 TEXT_TOOLTIP_ARMYGUARD_SQUAD_MEDIUM_WEAP1,9x Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_AS_INTERCEPTOR_ELITE,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install some torpedo launchers and upgraded laser cannons with power systems to match. The increased power supply and propulsion systems allow the craft to compensate for its increased mass from all the added systems. The result is a heavy fighter with enormous firepower that retains a stunning nimbleness, at the cost of being expensive and requiring a lot of maintenance. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-build Royal Guard Interceptors surpass them.
-TEXT_TOOLTIP_AS_INTERCEPTOR_ION,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to replace the chin-mounted secondary laser cannons with ion cannons, with upgraded power and propulsion systems to regain some of the base model's agility despite the additional mass. The result is a capable fighter, able to engage a wide variety of targets, but expensive and difficult to maintain. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-build Royal Guard Interceptors surpass them.
-TEXT_TOOLTIP_AS_INTERCEPTOR_MISSILE,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install internal launchers for small anti-fighter missiles and hardpoints for anti-ship munitions on the wings. In addition, an overhaul of the power and propulsion systems claws back some of the stock model's performance lost to the increased mass. The result is an expensive and maintenance-heavy fighter that is exceptionally versatile and deadly while remaining nimble despite the heavier load and shield generator. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-build Royal Guard Interceptors surpass them.
-TEXT_TOOLTIP_AS_INTERCEPTOR_UPGUNNED,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install the necessary power systems to operate the chin-mounted secondary laser cannons at increased power. Upgraded propulsion systems offset the additional weight of the new systems, bringing flight performance closer to the slimmer stock Interceptor models. The result is a versatile interceptor with enormous firepower and surprising agility, at the cost of being expensive to upgrade and maintain. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-build Royal Guard Interceptors surpass them.
+TEXT_TOOLTIP_AS_INTERCEPTOR_ELITE,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install some torpedo launchers and upgraded laser cannons with power systems to match. The increased power supply and propulsion systems allow the craft to compensate for its increased mass from all the added systems. The result is a heavy fighter with enormous firepower that retains a stunning nimbleness, at the cost of being expensive and requiring a lot of maintenance. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-built Royal Guard Interceptors surpass them.
+TEXT_TOOLTIP_AS_INTERCEPTOR_ION,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to replace the chin-mounted secondary laser cannons with ion cannons, with upgraded power and propulsion systems to regain some of the base model's agility despite the additional mass. The result is a capable fighter, able to engage a wide variety of targets, but expensive and difficult to maintain. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-built Royal Guard Interceptors surpass them.
+TEXT_TOOLTIP_AS_INTERCEPTOR_MISSILE,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install internal launchers for small anti-fighter missiles and hardpoints for anti-ship munitions on the wings. In addition, an overhaul of the power and propulsion systems claws back some of the stock model's performance lost to the increased mass. The result is an expensive and maintenance-heavy fighter that is exceptionally versatile and deadly while remaining nimble despite the heavier load and shield generator. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-built Royal Guard Interceptors surpass them.
+TEXT_TOOLTIP_AS_INTERCEPTOR_UPGUNNED,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install the necessary power systems to operate the chin-mounted secondary laser cannons at increased power. Upgraded propulsion systems offset the additional weight of the new systems, bringing flight performance closer to the slimmer stock Interceptor models. The result is a versatile interceptor with enormous firepower and surprising agility, at the cost of being expensive to upgrade and maintain. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-built Royal Guard Interceptors surpass them.
 TEXT_TOOLTIP_ASSAULT_SPHERE,A modified version of the feared Torpedo Sphere, making use of more easily sourced capital-grade assault concussion missiles rather than expensive specialized proton torpedoes. While less capable of piercing heavy shielding, it is still a potent siege platform in fleet actions and when bombarding planetary targets without adequate shielding. Favored by warlords who have the space infrastructure to maintain these massive vessels but do not have reliable access to the limited proton torpedo production of the galaxy.
 TEXT_TOOLTIP_ASSAULT_SPHERE_WEAP2,20x Assault Concussion Missile Magazines: 4 / 3.0s / 7.4km
 TEXT_TOOLTIP_ATACT,Large cargo transport with forward weaponry. Although the AT-ACT was not built for combat it was still capable of posing a decent threat to enemy combatants. It is best used to support armies in head-on assaults of enemy forces while other forces destroy the enemy.
@@ -850,7 +836,7 @@ TEXT_TOOLTIP_ATACT_REPAIR,1x Infantry Healing and Vehicle Repair: 5 / 1.0s / 150
 TEXT_TOOLTIP_ATACT_WEAP1,2x Heavy AV Blaster Cannon: 1 / 3.0s / 480m
 TEXT_TOOLTIP_ATAT_IC,The Ion refit Imperial AT-AT was an uncommon variation that replaced its super heavy laser cannons with heavy ion cannons. Although ion cannons were rarely found aboard ground walkers, some minor warlords converted a small number of their All Terrain Armored Transport fleets into mobile ion cannon platforms.
 TEXT_TOOLTIP_ATAT_IC_WEAP1,1x Super Heavy AV Ion Cannon: 4 / 2.0s / 480m
-TEXT_TOOLTIP_ATKT,A variant of the common AT-ST often used by planetary garrison forces deployed on anti-insurgency operations. Also known as the AT-ST 'Hunter', the AT-KT features an array of weapons geared towards pacifying partisan resistance rather than battlefield engagements. Their most notable use was on Kashyyyk as part of the Imperial occupation forces, where they worked alongside AT-APs in bombarding Wookie settlements.
+TEXT_TOOLTIP_ATKT,A variant of the common AT-ST often used by planetary garrison forces deployed on anti-insurgency operations. Also known as the AT-ST 'Hunter', the AT-KT features an array of weapons geared towards pacifying partisan resistance rather than battlefield engagements. Their most notable use was on Kashyyyk as part of the Imperial occupation forces, where they worked alongside AT-APs in bombarding Wookiee settlements.
 TEXT_TOOLTIP_ATKT_COMPANY,Company: 4x AT-KT Walker
 TEXT_TOOLTIP_ATKT_HEALTH,Health: 155 (Light Vehicle)
 TEXT_TOOLTIP_ATKT_MOVE,Speed: 1 | Turn: 4.0 
@@ -915,7 +901,7 @@ TEXT_TOOLTIP_BAYONET_WEAP2,1x Medium Laser Cannon: 2 / 0.85s / 4.1km
 TEXT_TOOLTIP_BELBULLAB22,Fighter created by the Techno Union in preparation for the Clone Wars to serve as a bulkier and hardier support and escort element within CIS fighter groups. Famously used in a modified form by General Grievous as his personal starfighter, the design had mild continuity among mercenary groups, Force users and resistance cells afterwards.
 TEXT_TOOLTIP_BELBULLAB23,Variant Belbullab design that acts as a heavy assault craft. Armed with heavier weaponry, it is well suited to engage Republic fighters such as the ARC-170, but is more rarely sighted compared to the more standard fighter and bomber Belbullab starfighters.
 TEXT_TOOLTIP_BELBULLAB24,Derivative of the Belbullab design spun into an average-performance bomber. Used as a more individually powerful asset compared to swarms of lighter droid bombers, and remained more popular with holdouts and small cells afterwards due to the pilotable nature. At least one instance was taken by Imperial forces for study.
-TEXT_TOOLTIP_BENGILA_URLAN,Bengila Urlan was the Arch-Provost of Rendili StarDrive during the Clone Wars. As Kuat Drive Yards eclipsed Rendili as the most important shipwright for the Republic, Urlan fought back as best he could, ordering spies and infochants to steal Kuati designs and secret, and poach and perhaps even eliminate key Kuat personnel.
+TEXT_TOOLTIP_BENGILA_URLAN,Bengila Urlan was the Arch-Provost of Rendili StarDrive during the Clone Wars. As Kuat Drive Yards eclipsed Rendili as the most important shipwright for the Republic, Urlan fought back as best he could, ordering spies and infochants to steal Kuati designs and secrets, and poach and perhaps even eliminate key Kuat personnel.
 TEXT_TOOLTIP_BENJO,Benjo, also known as ST-1-2 is one of the original members of Alpha Squadron. Benjo previously flew under the command of Villian Dance as his right panelman and second-in-command. Dance later defected to the Rebel Alliance, at which time Benjo unofficially took command of Alpha Squadron due to his rank. Despite the betrayal of his previous squadron leader, Benjo kept his call sign and still admires Dance for their piloting skill witnessed during their mission in the Horuz system.
 TEXT_TOOLTIP_BETASHUTTLE,The first of Telgorn's Assault Shuttle line, the Beta-class Assault Shuttle was an old design dating from the end of the Clone Wars. Saw a long service history despite various successor models. Can engage most targets efficiently.
 TEXT_TOOLTIP_BETASHUTTLE_GROUP,Group: 15x Beta-class Assault Shuttle
@@ -1698,7 +1684,7 @@ TEXT_TOOLTIP_NAVYCOMMANDO_SQUAD_MEDIC_WEAP1,9x Blaster Carbine: 3 / 1.25s / 220m
 TEXT_TOOLTIP_NEBULONB2,A short lived successor to the venerable Nebulon-B. While not as popular as preceding and succeeding Kuati frigates, the B2 still packed a respectable armament that allowed it to threaten larger and smaller vessels alike.
 TEXT_TOOLTIP_NEBULONB2_HULL,Hull: 950 (Frigate)
 TEXT_TOOLTIP_NEBULONB2_MOVE,Speed: 4.2 | Accel: 0.175 | Turn: 0.4
-TEXT_TOOLTIP_NEBULONB2_SHIELD,Shields: 900 (15.75r/R) (Frigate)
+TEXT_TOOLTIP_NEBULONB2_SHIELD,Shields: 900 (15.75/R) (Frigate)
 TEXT_TOOLTIP_NEBULONB2_SQUADRON,Fighters: 0.5 / 0.5
 TEXT_TOOLTIP_NEBULONB2_WEAP1,2x Medium Dual Turbolasers: 2 / 3.33s / 3.1km
 TEXT_TOOLTIP_NEBULONB2_WEAP2,4x Light Turbolasers: 2 / 1.90s / 2.6km
@@ -1741,6 +1727,9 @@ TEXT_TOOLTIP_PAC_WEAP1,2x Light AI Blaster Cannons: 4 / 1.5s / 240m
 TEXT_TOOLTIP_PIRA_LEEMAD,The chief administrator of the Lant Mining Corporation's operations in the Brak Sector. Despite having their own corporate security force, Lant Mining operations came under increasing pressure from rebel and pirate activity, spurring on closer cooperation with the Imperial authorities in the Brak Sector. 
 TEXT_TOOLTIP_POLLUX,Pollux was one half of the Dioskouroi, a pair of elite shapeshifting operatives in the service of High Admiral Tharkus. Able to assume the appearance of others, Pollux used his unusual abilities to infiltrate enemy ranks, gather intelligence, and carry out covert assignments alongside his partner, Kastor.
 TEXT_TOOLTIP_POLLUX_HAX,Pollux Hax was among the Emperor Palpatine's closest advisers and the longtime head of the Imperial Propaganda Dissemination Division of COMPNOR. As an ardent advocate of the New Order, Hax spent his entire career spreading propaganda in favor of the Emperor and his ideology. His expertise in information control and political indoctrination aided the suppression of dissent across the galaxy.
+TEXT_TOOLTIP_PORAX,The standard fighter of the Utapauan Security Force and the source of many bootleg fighters. The Porax sported average speed and weaponry but an impressive hull and shield generator. This unit is best used to intercept enemy fighters and bombers.
+TEXT_TOOLTIP_PORAX_BOMBER,A makeshift but surprisingly effective conversion of the Utapauan Porax-38 which saw bomber-grade munitions attached to its wings. Keeping the standard laser cannons of the Porax-38, it sacrifices some of its flight performance as a result of the added mass from the munitions. This unit is best used to attack enemy capital ships.
+TEXT_TOOLTIP_PORAX_XANADU,Description: An elite configuration of the Porax Fighter similar to rare elite Rogue-class fighters used by bounty hunters during the Clone Wars. This model utilized a superior engine to the original, granting it superior shielding, firepower and speed to the original. This model can be used to comfortably engage any target.
 TEXT_TOOLTIP_PRAETOR_I,A large battleship produced before the Clone Wars to be flaunted by wealthy sectors and planets. While the vessels originally had hamstrung hyperdrives due to regulations, wartime conditions saw them upgraded out of necessity as task force leaders and response units. 
 TEXT_TOOLTIP_PRAETOR_I_HULL,Hull: 32940 (Capital)
 TEXT_TOOLTIP_PRAETOR_I_MOVE,Speed: 2.45 | Accel: 0.1 | Turn: 0.175
@@ -2037,7 +2026,7 @@ TEXT_TOOLTIP_SYNTAX_ERROR_WEAP3,2x Light Quad Turbolasers: 2 / 5.0s / 5.3km
 TEXT_TOOLTIP_SYNTAX_ERROR_WEAP6,3x Missile Trouts: 5 / 12.5s / 7.2km
 TEXT_TOOLTIP_T11,T-11 was an JV-Z1/S DataBank Droid, the Republic counterpart to the Separatist's Tactical Droid line. Following the end of the Clone Wars, T-11 was reassigned to command a garbage scowl and became the subject of a failed reprogramming. T-11's programming started to behave in a manner similar to organics afflicted with psychosis, flashing between his older personality and a slough of new ones.  
 TEXT_TOOLTIP_T11_SQUADRON,Fighters: 0.5 / 0
-TEXT_TOOLTIP_TANNON_PRAJI,The elderly patriarch of House Praji, Tannon Praji was a shrewd businessman and consummate patron of the arts who served as Coruscant's Minister of Ingress during the Separatist Crisis and the Clone Wars. Under his stewardship the Prajii continued to be a staple fixture in political, financial and military affairs in the Republic. Managing to ingratiate himself with Palpatine and his inner circle, Tannon Praji would continue his bureaucratic career under the Empire, though he faded from public view with the years. 
+TEXT_TOOLTIP_TANNON_PRAJI,The elderly patriarch of House Praji, Tannon Praji was a shrewd businessman and consummate patron of the arts who served as Coruscant's Minister of Ingress during the Separatist Crisis and the Clone Wars. Under his stewardship the Praji continued to be a staple fixture in political, financial and military affairs in the Republic. Managing to ingratiate himself with Palpatine and his inner circle, Tannon Praji would continue his bureaucratic career under the Empire, though he faded from public view with the years. 
 TEXT_TOOLTIP_TAPANI_ASSAULT_FRIGATE,The Tapani-class Assault Frigate is the primary capital ship utilized in the Tapani Sector and can be found in the fleets of the Tapani Noble Families as well as the Freeworlds. Although they are slow, these heavily armored frigates are equipped with enough firepower to challenge heavier military warships.
 TEXT_TOOLTIP_TAPANI_ASSAULT_FRIGATE_HULL,Hull: 2275 (Heavy Frigate)
 TEXT_TOOLTIP_TAPANI_ASSAULT_FRIGATE_MOVE,Speed: 2.8 | Accel: 0.02 | Turn: 0.25
@@ -2060,17 +2049,17 @@ TEXT_TOOLTIP_THORN_MOVE,Speed: 1.5
 TEXT_TOOLTIP_THORN_UPGRADE,Upgrade: Modified Assertor
 TEXT_TOOLTIP_THORN_WEAP1,1x Lightsaber: 1 / 0.3s / 1m
 TEXT_TOOLTIP_TIE_AVENGER_ASSAULT,An alternate loadout of the TIE Avenger equipped with assault concussion missiles instead of standard concussion missiles. Well equipped for facing clustered groups of enemy fighters or assisting bombers in actions against frigates and capital ships. Larger munitions lead to fewer missiles carried than on the standard model.
-TEXT_TOOLTIP_TIE_AVENGER_BOMBER,TIE Avenger model outfitted with as many rockets and light bombs as possible for bomber duties without sacrificing the Avenger's impressive speed and manuverability. While not directly as effective as other bombers its impressive speed gives it a unique ability to excel in hit-and-run attacks on enemy capital ships.
+TEXT_TOOLTIP_TIE_AVENGER_BOMBER,TIE Avenger model outfitted with as many rockets and light bombs as possible for bomber duties without sacrificing the Avenger's impressive speed and maneuverability. While not directly as effective as other bombers its impressive speed gives it a unique ability to excel in hit-and-run attacks on enemy capital ships.
 TEXT_TOOLTIP_TIE_AVENGER_TORPS,An alternate loadout of the TIE Avenger equipped with proton torpedoes instead of concussion missiles. Still well suited for all situations.
 TEXT_TOOLTIP_TIE_DEFENDER_BOMBER,A variant of the TIE Defender that mounts bomber-grade munitions with only a minor reduction to flight performance.
 TEXT_TOOLTIP_TIE_DEFENDER_RED_STAR,Created a year after the disaster at Endor, Red Star Squadron was formed by starfighter ace Iran Ryad along with like-minded pilots who shared Ryad's idea of a zero-tolerance border policy. These Imperial pilots would relentlessly pursue any starships that entered Imperial space without permission.
 TEXT_TOOLTIP_TIE_FIGHTER_BF2,A rare ad-hoc modification of the ubiquitous TIE Fighter, almost always operating from the equally rare Imperial Carrier Conversion Star Destroyers. It featured shields and a small proton torpedo magazine to keep up with the heavier X-Wings of the Rebellion and be a more versatile platform in carrier-to-carrier combat and anti-insurgency missions. However, despite upgraded components and the engineers' best tuning efforts, the additional systems impacted the flight performance significantly, making the normally nimble craft much more sluggish. The increased cost, reduced agility, and susceptibility to component sabotage made this variant a rare sight outside its original duties. Most famous for its service with naval forces attached to the 501st Legion.
-TEXT_TOOLTIP_TIE_FIGHTER_MISSILE,A modern iteration of a Clone Wars-era modification of earlier T.I.E. models. Due to its thinner frame, the TIE/ln can only carry a few missiles on external hardpoints, limiting the effectiveness of the upgrade but providing a modest improvement without affecting performance in other categories like a more extensive refit would. Originally rare sight, this configuration has become more common after the Battle of Endor; with Warlords scrambling to get the most out of their aging TIE fleets.
+TEXT_TOOLTIP_TIE_FIGHTER_MISSILE,A modern iteration of a Clone Wars-era modification of earlier T.I.E. models. Due to its thinner frame, the TIE/ln can only carry a few missiles on external hardpoints, limiting the effectiveness of the upgrade but providing a modest improvement without affecting performance in other categories like a more extensive refit would. Originally a rare sight, this configuration has become more common after the Battle of Endor; with Warlords scrambling to get the most out of their aging TIE fleets.
 TEXT_TOOLTIP_TIE_GT_BOMBER,An original Sienar bomber in the early days of the New Order. Its small payload made it unpopular, leading to its quick replacement by the TIE Bomber. Though uncommon, the original bomber configuration of the TIE/gt would still see service in parts of the Imperial Navy that didn't have easy access to the TIE Bomber, especially among Imperial Warlords in the Outer Rim.
 TEXT_TOOLTIP_TIE_GT_TORPS,An alternate loadout of the TIE/gt equipped with heavy proton torpedoes for higher single-target effectiveness than assault concussion missiles. Best used to assist bombers in actions against enemy capital ships.
 TEXT_TOOLTIP_TIE_INTERCEPTOR_BF2,A rare modification of the TIE Interceptor made to complement the equally rare Special Mission Refit TIE/Ln that due to Imperial priorities ended up being fielded before the standard model of its class. Based on a modification of the TIE X3, this version of the TIE Interceptor carried added missiles, shields and an engine boost capability at the cost of the vessel's base speed. Very good at engaging enemy fighters and bombers, but vulnerable to sabotage. Most famous for its service with naval forces attached to the 501st Legion.
 TEXT_TOOLTIP_TIE_INTERCEPTOR_ION,A somewhat obscure modification of the TIE Interceptor, replacing the nose-mounted secondary lasers with fighter-grade ion cannons and upgrading the frame's power systems to compensate for the increased power draw. The end result is better at tackling shielded fighters and larger targets but otherwise retains the performance of the stock configuration. While undeniably an upgrade over the base model, the increased cost and maintenance load makes it a rare sight.
-TEXT_TOOLTIP_TIE_LIGHT_BOMBER,A post-Endor modification of the common TIE/sa with a tongue-in-cheek name. Originally an improvisation by garrisons and task forces with stressed or threatened supply lines; the flight mechanics removed the secondary launchers and support systems and reduced the primary payload to reduce mass and complexity, as well as tuning the power systems for speed. While less versatile or threatening as the base model, these stripped variants proved much easier to maintain and boasted a higher mission survival rate in certain scenarios due to their improved flight performance.
+TEXT_TOOLTIP_TIE_LIGHT_BOMBER,A post-Endor modification of the common TIE/sa with a tongue-in-cheek name. Originally an improvisation by garrisons and task forces with stressed or threatened supply lines; the flight mechanics removed the secondary launchers and support systems and reduced the primary payload to reduce mass and complexity, as well as tuning the power systems for speed. While less versatile or threatening than the base model, these stripped variants proved much easier to maintain and boasted a higher mission survival rate in certain scenarios due to their improved flight performance.
 TEXT_TOOLTIP_TIE_OPPRESSOR_MISSILE,Blame Supernova if this is still in at release.
 TEXT_TOOLTIP_TIE_OPPRESSOR_TORPEDO,Blame Supernova if this is still in at release.
 TEXT_TOOLTIP_TILAS_MAGORE,A minor Imperial Advisor, Magore was in charge of Subjugating the Brak Sector. Moff Lesan Ramier reported to him, and Magore in turn to Palpatine. However, Ramier was ultimately running the Imperial affairs in the sector itself, simply reporting any good news to Magore so the latter could gain influence at the Imperial court.
@@ -2166,7 +2155,7 @@ TEXT_TOOLTIP_VENATOR_WEAP3_ZETA,2x Heavy Turbolasers: 2 / 3.3s / 7.2km
 TEXT_TOOLTIP_VENATOR_WEAP4_ZETA,2x Heavy Dual Ion Cannons: 1 / 5.0s / 7.2km
 TEXT_TOOLTIP_VENATOR_WEAP5_ZETA,2x Proton Torpedoes: 2 / 20.0s / 5.2km
 TEXT_TOOLTIP_VENATOR_ZETA,--TODO coyote--
-TEXT_TOOLTIP_VICTORY_PATROL,One of the many post-Clone Wars configurations of the common Victory-Class Star Destroyer. This variant stripped the missiles in favor of a light armament specialized to deal with smaller, lighter enemy craft while being less expensive to maintain and deploy as the fully loaded models. Very popular with garrisons in remote Sectors with limited resources as a result, they provided a way to project power without committing heavy assets. While not as dangerous as most other variants, they were still capable of dealing with most common pirate and rebel threats in backwater regions.
+TEXT_TOOLTIP_VICTORY_PATROL,One of the many post-Clone Wars configurations of the common Victory-Class Star Destroyer. This variant stripped the missiles in favor of a light armament specialized to deal with smaller, lighter enemy craft while being less expensive to maintain and deploy than the fully loaded models. Very popular with garrisons in remote Sectors with limited resources as a result, they provided a way to project power without committing heavy assets. While not as dangerous as most other variants, they were still capable of dealing with most common pirate and rebel threats in backwater regions.
 TEXT_TOOLTIP_VICTORY2_CARRIER,A refitted star destroyer for system patrol and anti-piracy duties in remote sectors using the common Victory II-Class hull as a base. With much of the onboard cargo capacity converted to housing fighter craft and support systems, the operational range is lower than usual for patrol ships, so they mostly guard Imperial outposts and transit hubs. While the firepower is scaled back to accommodate the increased power usage of the command and control systems, this variant can still defend itself well from attackers in a lower weight class while supporting allied forces with its complement.
 TEXT_TOOLTIP_VICTORY2_SHIELD_CARRIER,Shields: 3000 / [37.5/R] (Heavy Frigate)
 TEXT_TOOLTIP_VICTORY2_SQUADRON_CARRIER,Fighters: 2 / 4 | Bombers: 1 / 2
@@ -2193,7 +2182,7 @@ TEXT_TOOLTIP_VX_AA_DROID_HEALTH,Health: 65 (Light Vehicle)
 TEXT_TOOLTIP_VX_AA_DROID_MOVE,Speed: 1.75 | Turn: 1.0
 TEXT_TOOLTIP_VX_AA_DROID_WEAP1,1x Flak Missile: 2 / 2.0s / 400m
 TEXT_TOOLTIP_VX_AA_DROID_WEAP2,1x Light AI Blaster Cannon: 4 / 1.0s / 200m
-TEXT_TOOLTIP_VX_ARTILLERY_DROID,A simple and reliable military droid model employed and maintained for millenia which was sold to nearly everyone who would pay by Czerka Corporation. Consists of little more than a tracked base, targeting sensors, and support for racks of missiles. Useful for bombarding enemy positions at range.
+TEXT_TOOLTIP_VX_ARTILLERY_DROID,A simple and reliable military droid model employed and maintained for millennia which was sold to nearly everyone who would pay by Czerka Corporation. Consists of little more than a tracked base, targeting sensors, and support for racks of missiles. Useful for bombarding enemy positions at range.
 TEXT_TOOLTIP_VX_ARTILLERY_DROID_COMPANY,Company: 2x VX-series Artillery Droid
 TEXT_TOOLTIP_VX_ARTILLERY_DROID_HEALTH,Health: 75 (Light Vehicle)
 TEXT_TOOLTIP_VX_ARTILLERY_DROID_MOVE,Speed: 1.5 | Turn: 1.0
@@ -2203,7 +2192,7 @@ TEXT_TOOLTIP_X1_MOVE,Speed: 1.1
 TEXT_TOOLTIP_X1_WEAP1,1x Lightsaber: 1 / 0.1s / 1m
 TEXT_TOOLTIP_YARNAR,A TIE Fighter pilot stationed on Celanon in the D'Asta Sector during the later phases of Galactic Civil War.
 TEXT_TOOLTIP_YEORG_CAPTISON,Yeorg Captison was a member of the notable Bakuran Captison family of politicians and was married to Tiree Captison. Yeorg was elected to the Bakuran Senate as Prime Minister around four years before the beginning of the Clone Wars. After the Empire took control over Bakura they allowed him to remain as Prime Minister, though the post held little authority, as it was now subservient to the Imperial governor, Wilek Nereus.
-TEXT_TOOLTIP_YV929,A heavily armed corellian freighter that became popular with the pirates and rebels which it was designed to ward off. This "flying brick" as it is often called also made its way to the Corporate Sector Authority. The heavy armor and armament make it well suited to engaging hard targets like cruisers.
+TEXT_TOOLTIP_YV929,A heavily armed Corellian freighter that became popular with the pirates and rebels which it was designed to ward off. This "flying brick" as it is often called also made its way to the Corporate Sector Authority. The heavy armor and armament make it well suited to engaging hard targets like cruisers.
 TEXT_TOOLTIP_Z95_HEADHUNTER_MODERNIZED,Over its many decades of service across the galaxy the Z-95 Headhunter has spawned countless variations and refits. This version takes the base hullform and installs modern engines and shield generators, along with an internal proton torpedo launcher and lightweight flechette missiles under the wings in an attempt to compete with more modern fighters at a lower cost. While not as capable as the T-65 X-Wing line, it is still a significant improvement on the base hull.
 TEXT_TORRENT_SQUADRON,V-19 Torrent Squadron
 TEXT_TORRENT_SQUADRON_HALF,V-19 Torrent Squadron 1/2
@@ -2415,6 +2404,9 @@ TEXT_UNIT_PHASE_TWO_PLATOON,Republic Surplus Trooper Platoon
 TEXT_UNIT_PHASE_TWO_RIFLEMAN,Republic Surplus Trooper Rifleman 
 TEXT_UNIT_PHASE_TWO_RIFLEMAN_GRENADIER,Republic Surplus Trooper Rifleman Grenadier 
 TEXT_UNIT_PHASE_TWO_SQUAD,Republic Surplus Trooper Squad
+TEXT_UNIT_PORAX,Porax-38 Fighter
+TEXT_UNIT_PORAX_BOMBER,Porax-38 Bomber
+TEXT_UNIT_PORAX_XANADU,Porax-38 Elite
 TEXT_UNIT_PRAETOR_I,Praetor-I Battlecruiser
 TEXT_UNIT_PROCURATOR,Procurator Battlecruiser
 TEXT_UNIT_PROCURATOR_UPGRADE,Modernize Procurator
