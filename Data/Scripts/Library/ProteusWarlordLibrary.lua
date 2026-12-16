@@ -1610,6 +1610,25 @@ return {
 			CustomRewardTable = true,
 			CustomFieldBasePad = "Field_Base_Pad_Praji",		
 		},
+	--	["RHAMALAI"] = {
+		--	FriendlyName = "Rhamalai Command",
+	--		Planets = {"SKYE"},
+		--	LeaderTable = {["YRROS_TEAM"] = {"YRROS_SA5"}},
+	--		LeaderEndingNames = {"Emperor Fel"},
+	--		HeroList = {"Yrros_Team", "Vedder_Team"},
+	--		UnlockList = {
+				-- Space 
+
+				-- Ground
+
+
+
+--			},
+	--		FactionOverride = "Rebel",
+	--		IntroText = "TEXT_CONQUEST_PROTEUS_RHAMALAI",
+--			IntroHolo = "Imperial_Army_Officer_Loop",
+--		},
+	
 		["RENDILI"] = {
 			FriendlyName = "Imperial Rendili",
 			Planets = {"RENDILI"},

@@ -119,7 +119,8 @@ return {
 			DROMMEL = {"STARWING_SQUADRON", false},					
 			BATCH = {"TIE_OPPRESSOR_SQUADRON", false},	
 			IMPERIAL_CORELLIA = {"", false},	
-			ALLIED_TION = {"TOSCAN_BOMBER_SQUADRON", false},													
+			ALLIED_TION = {"TOSCAN_BOMBER_SQUADRON", false},	
+			RHAMALAI = {"", false},																
 		}
 
 		if simpletypes[owner] then

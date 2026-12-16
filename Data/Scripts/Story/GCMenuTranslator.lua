@@ -87,6 +87,7 @@ return {
 	["DROMMEL"] ="faction_84",
 	["BATCH"] ="faction_85",
 	["IMPERIAL_CORELLIA"] ="faction_86",
+	["RHAMALAI"] ="faction_87",
 	["SECRET"] ="faction_94",
 	
 
@@ -181,6 +182,7 @@ return {
 		"DROMMEL",
 		"BATCH",
 		"IMPERIAL_CORELLIA",
+		"RHAMALAI",
 		"SECRET",
 	},
 

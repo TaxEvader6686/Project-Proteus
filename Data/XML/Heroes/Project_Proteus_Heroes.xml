@@ -6408,6 +6408,29 @@
 				<Berserker_Duration_In_Secs>3.0</Berserker_Duration_In_Secs>
 				<Applicable_Unit_Categories>Infantry</Applicable_Unit_Categories>
 			</Berserker_Ability>
+
+	<!-- Admin_Tier_Admin_01 -->
+			<Reduce_Production_Price_Ability Name="Admin_Tier_Admin_01_Reduce_Production_Price">
+				<Applicable_Unit_Categories>All</Applicable_Unit_Categories>
+				<Excluded_Unit_Categories>Upgrade | Wall</Excluded_Unit_Categories>
+				<Applicable_Unit_Types></Applicable_Unit_Types>
+				<Price_Reduction_Percentage>0.15</Price_Reduction_Percentage>
+				<Stacking_Category>50</Stacking_Category>
+			</Reduce_Production_Price_Ability>
+
+			<Reduce_Production_Time_Ability Name="Admin_Tier_Admin_01_Reduce_Production_Time">
+				<Applicable_Unit_Categories>All</Applicable_Unit_Categories>
+				<Excluded_Unit_Categories>Upgrade | Wall</Excluded_Unit_Categories>
+				<Applicable_Unit_Types></Applicable_Unit_Types>
+				<Time_Reduction_Percentage>0.15</Time_Reduction_Percentage>
+				<Stacking_Category>50</Stacking_Category>
+				<Galaxy_Wide> No </Galaxy_Wide>
+			</Reduce_Production_Time_Ability>
+
+			<Planet_Income_Bonus_Ability Name="Admin_Tier_Admin_01_Income_Bonus">
+				<Specific_Mod_Source_Text>TEXT_ECONOMY_ADMIN_01</Specific_Mod_Source_Text>
+				<Percentage_Income_Modifier>0.05</Percentage_Income_Modifier> <!-- X percent of base planetary income -->
+			</Planet_Income_Bonus_Ability>
 		</Abilities>
 	</HeroUnit>
 
@@ -8232,7 +8255,7 @@
 		TEXT_TOOLTIP_CAPABILITY_RESTRICTED_HYPERDRIVE
 		</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_RESEARCH_DIRECTOR </Encyclopedia_Unit_Class>
-		<Icon_Name>I_BUTTON_NOBLES_ADMIN.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_IMPERIAL_NOBLES_ADMIN.tga</Icon_Name>
 		
 		<Ranking_In_Category>7</Ranking_In_Category>
 		
@@ -8276,7 +8299,7 @@
 		TEXT_TOOLTIP_CAPABILITY_RESTRICTED_HYPERDRIVE
 		</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_IMPERIAL_NOBLE </Encyclopedia_Unit_Class>
-		<Icon_Name>I_BUTTON_NOBLES_ADMIN.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_IMPERIAL_NOBLES_ADMIN.tga</Icon_Name>
 		
 		<Company_Transport_Unit>Shuttle_Tyderium_Admin</Company_Transport_Unit>
 		<Company_Units>Nobles</Company_Units>

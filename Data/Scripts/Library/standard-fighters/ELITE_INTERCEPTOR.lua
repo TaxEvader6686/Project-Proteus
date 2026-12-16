@@ -119,12 +119,13 @@ return {
 			NIVERS = {"TIE_V1_SQUADRON", false},
 			COMPNOR = {"TIE_X7_SQUADRON", false},
 			MINOS = {"PREYBIRD_SQUADRON", false},
-			TATOOINE = {"", false},
+			TATOOINE = {"UPGUNNED_SHIELDED_ARMORED_INTERCEPTOR_SQUADRON", false},
 			TRAX = {"", false},	
 			DROMMEL = {"TIE_AVENGER_SQUADRON", false},					
 			BATCH = {"TIE_PHANTOM_SQUADRON", false},
 			IMPERIAL_CORELLIA = {"", false},	
-			ALLIED_TION = {"MISSILE_ETA2_ACTIS_SQUADRON", false},																	
+			ALLIED_TION = {"MISSILE_ETA2_ACTIS_SQUADRON", false},
+			RHAMALAI = {"", false},																					
 		}
 		
 		if owner == "REBEL" then
