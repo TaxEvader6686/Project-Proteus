@@ -79,8 +79,7 @@
 	<Debug_Dummy Name="Sith_Krath_Artillery">							<!-- Referenced by multiple LandMode lua files -->
 	</Debug_Dummy>
 
-	<Debug_Dummy Name="VX_Artillery_Droid">								<!-- Referenced by multiple LandMode lua files -->
-	</Debug_Dummy>
+	<!-- VX_Artillery_Droid imported from FotR -->						<!-- Referenced by multiple LandMode lua files -->
 
 	<Debug_Dummy Name="Morut_Gun_Platform">								<!-- Referenced by multiple LandMode lua files -->
 	</Debug_Dummy>
