@@ -17190,6 +17190,7 @@
 
 		</Unit_Abilities_Data>
 	</Squadron>
+
 	<Container Name="Sith_Bomber_Squadron_Container">
 		<Text_ID>TEXT_UNIT_SITH_BOMBER_SQUADRON</Text_ID>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER </Encyclopedia_Unit_Class>
@@ -17601,8 +17602,8 @@
 		</Unit_Abilities_Data>
 	</Container>
 
-	<SpaceUnit Name="Porax_Fighter">
-		<Text_ID>TEXT_UNIT_BELBULLAB22</Text_ID>
+		<SpaceUnit Name="Porax_Fighter">
+		<Text_ID>TEXT_UNIT_PORAX_FIGHTER</Text_ID>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_PORAX
@@ -17776,4 +17777,1947 @@
 		</Unit_Abilities_Data>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Porax_Bomber">
+		<Variant_Of_Existing_Type>Porax_Fighter</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_BOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER</Icon_Name>
+		
+				<No_Colorization_Color/>
+		<Scale_Factor>1</Scale_Factor>
+		<Select_Box_Scale>20</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-1</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+		<Mouse_Collide_Override_Sphere_Radius> 5.0 </Mouse_Collide_Override_Sphere_Radius>
+
+		<Mass>0.995</Mass>
+		<Max_Speed>6.45</Max_Speed>
+		<Min_Speed>3.6</Min_Speed>
+		<Max_Thrust>2.13</Max_Thrust>
+		<OverrideAcceleration>16.65</OverrideAcceleration>
+		<OverrideDeceleration>8.325</OverrideDeceleration>
+		<Max_Lift>3.33</Max_Lift>
+		<Max_Rate_Of_Turn>8.06</Max_Rate_Of_Turn>
+		<Max_Rate_Of_Roll>4.03</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>40</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+		<MoveAttackWhileStopped>True</MoveAttackWhileStopped>
+
+		<Tactical_Health>10</Tactical_Health>
+		<Armor_Type> ArmourS_Fighter </Armor_Type>
+		<Shield_Armor_Type></Shield_Armor_Type>
+		<Shield_Points>0</Shield_Points>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Collision_Box_Modifier>1.0</Collision_Box_Modifier>
+
+		<Energy_Capacity>500</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+
+		<Damage>1</Damage>
+		<AI_Combat_Power>11.85</AI_Combat_Power>
+
+		<Affiliation>Rebel</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Maintenance_Cost>0.1</Maintenance_Cost>
+
+		<Ship_Class>bomber</Ship_Class>
+		<CategoryMask> Bomber | AntiCapital</CategoryMask>
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>2</Formation_Priority>
+		<FormationOrder>4</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Victory_Relevant>no</Victory_Relevant>
+		<Is_Escort>no</Is_Escort>
+		<Is_Bomber>yes</Is_Bomber>
+		<Create_Team>Yes</Create_Team>
+		<Squadron_Capacity>0</Squadron_Capacity>
+		<Number_per_Squadron>12</Number_per_Squadron>
+
+		<Population_Value>0</Population_Value>
+
+		<SpaceBehavior>HUNT, FIGHTER_LOCOMOTOR, SELECTABLE, TARGETING, WEAPON, POWERED, HIDE_WHEN_FOGGED, AMBIENT_SFX, DAMAGE_TRACKING, NEBULA </SpaceBehavior>
+
+		<HardPoints>HP_Porax_Laser, HP_Porax_Bomb, HP_Porax_Missile</HardPoints>
+
+		<Target_Bones>ROOT</Target_Bones>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Infantry_Turret_Target>yes</Ground_Infantry_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Medium_Fighter_Explosion_Space</Death_Explosions>
+		<Spin_Away_On_Death>yes</Spin_Away_On_Death>
+		<Spin_Away_On_Death_Chance>1.0</Spin_Away_On_Death_Chance>
+		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
+		<Spin_Away_On_Death_Explosion>Medium_Fighter_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_X_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Select>Unit_Select_Tie_Bomber</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_TIE_Bomber</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_TIE_Bomber</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_TIE_Bomber</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_TIE_Bomber</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Asteroid_Field> Unit_Asteroids_TIE_Bomber </SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_TIE_Bomber </SFXEvent_Move_Into_Nebula>
+		<SFXEvent_Health_Low_Warning> Unit_Health_Low_TIE_Bomber </SFXEvent_Health_Low_Warning>
+		<SFXEvent_Health_Critical_Warning> Unit_Health_Critical_TIE_Bomber </SFXEvent_Health_Critical_Warning>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_Attack_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_HP_BAY_Tie_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_TIE_Bomber </SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+
+		<SFXEvent_Ambient_Moving> Unit_Sith_Fighter_Fly_By </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 10 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_TIE_Bomber_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<Death_SFXEvent_Start_Die>Unit_Sith_Fighter_Death_SFX</Death_SFXEvent_Start_Die>
+		
+		<Is_Visible_On_Radar>No</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+
+				<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>50.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Idle_Chase_Range>200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>200.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
+		<Strafe_Distance>500.0</Strafe_Distance>
+		<Begin_Turn_Towards_Distance>800.0</Begin_Turn_Towards_Distance>
+		<Targeting_Priority_Set>AntiFighter</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass> Space </MovementClass>
+
+		<Fires_Forward>no</Fires_Forward>
+		<Turret_Rotate_Extent_Degrees>20</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>40</Turret_Elevate_Extent_Degrees>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Build_Cost_Credits>30</Build_Cost_Credits>
+		<Build_Time_Seconds>5</Build_Time_Seconds>
+		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
+		<Custom_Footprint_Radius> 15.0 </Custom_Footprint_Radius>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</SpaceUnit>
+
+	<SpaceUnit name="Porax_Xanadu">
+	<Variant_Of_Existing_Type>Porax_Fighter</Variant_Of_Existing_Type>
+	<Text_ID>TEXT_UNIT_PORAX_XANADU</Text_ID>
+	<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+	<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_XANADU
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5	
+	</Encyclopedia_Text>
+
+	<Icon_Name>I_BUTTON_PORAX_XANADU.tga</Icon_Name>
+		<Mass>0.995</Mass>
+		<Max_Speed>7.00</Max_Speed>
+		<Min_Speed>4.5</Min_Speed>
+		<Max_Thrust>4.5</Max_Thrust>
+		<OverrideAcceleration>16.65</OverrideAcceleration>
+		<OverrideDeceleration>8.325</OverrideDeceleration>
+		<Max_Lift>3.33</Max_Lift>
+		<Max_Rate_Of_Turn>8.06</Max_Rate_Of_Turn>
+		<Max_Rate_Of_Roll>4.03</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>40</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+		<MoveAttackWhileStopped>True</MoveAttackWhileStopped>
+
+		<HardPoints>HP_Porax_Laser, HP_Porax_Ion, HP_Porax_Assault</HardPoints>
+	</SpaceUnit>
+
+		<Squadron Name="Porax_Squadron">
+
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_ONE.tga</Icon_Name>
+
+		<Autoresolve_Health>30</Autoresolve_Health>
+		<Damage>15</Damage>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>2</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>No</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation>Rebel</Affiliation>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Build_Cost_Credits>210</Build_Cost_Credits>
+		<Build_Time_Seconds>15</Build_Time_Seconds>
+		<Slice_Cost_Credits>400</Slice_Cost_Credits>
+		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>550</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 700</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size>12</Max_Squad_Size>
+		<Create_Team_Type>Porax_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>50.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>50.0,-10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-10.0,20.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-10.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-10.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-10.0,-20.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-70.0,-10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-70.0,10.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Generic_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>80.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Squadron>
+
+	<Container Name="Porax_Squadron_Container">
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_ONE.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.95</Max_Speed>
+		<Min_Speed>1.24</Min_Speed>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+		
+		<SFXEvent_Select>null</SFXEvent_Select>
+
+		<Max_Squad_Size>12</Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>50.0,10.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>50.0,-10.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-10.0,20.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-10.0,40.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-10.0,-40.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-10.0,-20.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-60.0,0.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-70.0,-10.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>-70.0,10.0,0.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>10</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Container>
+
+	<Squadron Name="Porax_Squadron_Double">
+
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON2</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_TWO.tga</Icon_Name>
+
+		<Autoresolve_Health>300</Autoresolve_Health>
+		<Damage>1</Damage>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>8</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation>Rebel</Affiliation>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Build_Cost_Credits>300</Build_Cost_Credits>
+		<Build_Time_Seconds>10</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures/>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>600</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 1000</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 24 </Max_Squad_Size>
+		<Create_Team_Type>Porax_Squadron_Double_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>60.0,0.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,80.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Generic_Tie_Fighter</SFXEvent_Build_Complete>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>80.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Squadron>
+
+	<Container Name="Porax_Squadron_Double_Container">
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON2</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		</Encyclopedia_Text>
+
+		<Icon_Name>I_BUTTON_PORAX_TWO.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.95</Max_Speed>
+		<Min_Speed>1.24</Min_Speed>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+		
+		<SFXEvent_Select>null</SFXEvent_Select>
+
+		<Max_Squad_Size> 24 </Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>60.0,0.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,80.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>80</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Container>
+
+	<Squadron Name="Porax_Squadron_Half">
+
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON_HALF
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_HALF.tga</Icon_Name>
+
+		<Autoresolve_Health>300</Autoresolve_Health>
+		<Damage>1</Damage>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>8</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation>Rebel</Affiliation>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Build_Cost_Credits>300</Build_Cost_Credits>
+		<Build_Time_Seconds>10</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures/>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>600</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 1000</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 6 </Max_Squad_Size>
+		<Create_Team_Type>PORAX_Squadron_Half_Container</Create_Team_Type>
+		<Squadron_Units>PORAX_FIGHTER, PORAX_FIGHTER, PORAX_FIGHTER</Squadron_Units>
+		<Squadron_Units>PORAX_FIGHTER, PORAX_FIGHTER, PORAX_FIGHTER</Squadron_Units>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Generic_Tie_Fighter</SFXEvent_Build_Complete>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>80.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Squadron>
+
+	<Container Name="Porax_Squadron_Half_Container">
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON_HALF
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_HALF.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.45</Max_Speed>
+		<Min_Speed>1.24</Min_Speed>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+		
+		<SFXEvent_Select>null</SFXEvent_Select>
+
+		<Max_Squad_Size> 6 </Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>80</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Container>
+
+		<Squadron Name="Porax_Bomber_Squadron">
+		<Variant_Of_Existing_Type>Porax_Squadron</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_BOMBERK_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_ONE.tga</Icon_Name>
+
+		<Create_Team_Type>Porax_Bomber_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax__Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Porax_Bomber_Squadron_Container">
+		<Variant_Of_Existing_Type>Porax_Squadron_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_BOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_ONE.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.45</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+	<Squadron Name="Porax_Bomber_Squadron_Double">
+		<Variant_Of_Existing_Type>Porax_Squadron_Double</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_TWO_TWO.tga</Icon_Name>
+
+		<Create_Team_Type>Porax_Bomber_Squadron_Double_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Porax_Bomber_Squadron_Double_Container">
+		<Variant_Of_Existing_Type>Porax_Squadron_Double_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_BOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_TWO_TWO.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.45</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+	<Squadron Name="Porax_Bomber_Squadron_Half">
+		<Variant_Of_Existing_Type>Porax_Squadron_Half</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_BOMBER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_BOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3 
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_HALF.tga</Icon_Name>
+
+		<Create_Team_Type>Porax_Bomber_Squadron_Half_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Porax_Bomber_Squadron_Half_Container">
+		<Variant_Of_Existing_Type>Porax_Squadron_Half_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3 
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_HALF.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.54</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+		<Squadron Name="Porax_Xanadu_Squadron">
+		<Variant_Of_Existing_Type>Porax_Squadron</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_XANADU
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_XANADU_ONE.tga</Icon_Name>
+
+		<Create_Team_Type>Porax_Xanadu_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax__Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Porax_Xanadu_Squadron_Container">
+		<Variant_Of_Existing_Type>Porax_Squadron_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_BOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_XANADU_ONE.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>7.00</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+		<Squadron Name="Porax_Xanadu_Squadron_Double">
+		<Variant_Of_Existing_Type>Porax_Squadron_Double</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_XANADU_TWO.tga</Icon_Name>
+
+		<Create_Team_Type>Porax_Xanadu_Squadron_Double_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Porax_Xanadu_Squadron_Double_Container">
+		<Variant_Of_Existing_Type>Porax_Squadron_Double_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_Xanadu_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_XANADU
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_XANADU_TWO.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>7.00</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+	<Squadron Name="Porax_Xanadu_Squadron_Half">
+		<Variant_Of_Existing_Type>Porax_Xanadu_Squadron_Half</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_XANADU_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_XANADU
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5 
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_HALF.tga</Icon_Name>
+
+		<Create_Team_Type>Porax_Xanadu_Squadron_Half_Container</Create_Team_Type>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Porax_Xanadu_Squadron_Half_Container">
+		<Variant_Of_Existing_Type>Porax_Squadron_Half_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PORAX_XANADU_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_PORAX_XANADU
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF
+		TEXT_STATBLOCK_PORAX_BASE
+		TEXT_STATBLOCK_PORAX_XANADU_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP4
+		TEXT_STATBLOCK_PORAX_WEAP5 
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_PORAX_XANADU_HALF.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>7.00</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+	<SpaceUnit Name="Razor_Fighter">
+	<TEXT_UNIT_ID>TEXT_UNIT_RAZOR_FIGHTER</TEXT_UNIT_ID>
+	<Encyclopedia_Text>
+	TEXT_TOOLTIP_RAZOR_FIGHTER
+	TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+	TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+	TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+	TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP1
+	TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP2
+	TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP3
+	</Encyclopedia_Text>
+
+		<Icon_Name>i_button_razor_fighter.tga</Icon_Name>
+
+		<Space_Model_Name>Nv_RazorFighter_Gray.ALO</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>0.5</Scale_Factor>
+		<Select_Box_Scale>18</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-1</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+		<Mouse_Collide_Override_Sphere_Radius> 5.0 </Mouse_Collide_Override_Sphere_Radius>
+
+		<Mass>0.985</Mass>
+		<Max_Speed>8.05</Max_Speed>
+		<Min_Speed>1.79</Min_Speed>
+		<Max_Thrust>5</Max_Thrust>
+		<OverrideAcceleration>4.97</OverrideAcceleration>
+		<OverrideDeceleration>2.49</OverrideDeceleration>
+		<Max_Lift>4.97</Max_Lift>
+		<Max_Rate_Of_Turn>4.00</Max_Rate_Of_Turn>
+		<Max_Rate_Of_Roll>4.00</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>40</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+		<MoveAttackWhileStopped>True</MoveAttackWhileStopped>
+
+		<Shield_Armor_Type>ShieldS_Fighter</Shield_Armor_Type>
+		<Shield_Points>2</Shield_Points>
+		<Shield_Refresh_Rate>0.3</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Fighter </Armor_Type>
+		<Tactical_Health>10</Tactical_Health>
+		<Collision_Box_Modifier>1.0</Collision_Box_Modifier>
+
+		<Energy_Capacity>500</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+
+		<Damage>1</Damage>
+		<AI_Combat_Power>2.28</AI_Combat_Power>
+
+		<Affiliation>Rebel</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Maintenance_Cost/>
+
+		<Ship_Class>fighter</Ship_Class>
+		<CategoryMask> Fighter | AntiFighter </CategoryMask>
+		<Property_Flags> SmallShip </Property_Flags>
+		<Ranking_In_Category/>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Victory_Relevant>no</Victory_Relevant>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Create_Team>Yes</Create_Team>
+		<Squadron_Capacity>12</Squadron_Capacity>
+		<Number_per_Squadron>12</Number_per_Squadron>
+
+		<Population_Value>0</Population_Value>
+
+		<SpaceBehavior>TELEKINESIS_TARGET,HUNT, SHIELDED, FIGHTER_LOCOMOTOR, SELECTABLE, TARGETING, WEAPON, POWERED, HIDE_WHEN_FOGGED, AMBIENT_SFX, DAMAGE_TRACKING, NEBULA, REVEAL, ABILITY_COUNTDOWN </SpaceBehavior>
+
+		<HardPoints> HP_Razor_Laser, HP_Razor_Ion, HP_Razor_Missile </HardPoints>
+
+		<Target_Bones>ROOT</Target_Bones>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Infantry_Turret_Target>yes</Ground_Infantry_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Medium_Fighter_Explosion_Space</Death_Explosions>
+		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
+		<Spin_Away_On_Death_Chance>0.4</Spin_Away_On_Death_Chance>
+		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
+		<Spin_Away_On_Death_Explosion>Medium_Fighter_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_TIE_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Hardpoint> Unit_Hardpoint_TIE_Fighter </SFXEvent_Hardpoint>
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Scarab</SFXEvent_Build_Complete>
+		
+		<SFXEvent_Select> Unit_Select_Pirate_Fighter </SFXEvent_Select>
+		<SFXEvent_Move> Unit_Move_Pirate_Fighter </SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Pirate_Fighter</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack> Unit_Attack_Pirate_Fighter </SFXEvent_Attack>
+		<SFXEvent_Guard> Unit_Guard_Pirate_Fighter </SFXEvent_Guard>
+		<SFXEvent_Assist_Move>Unit_Assist_Move_Pirate_Fighter</SFXEvent_Assist_Move>
+		<SFXEvent_Assist_Attack>Unit_Assist_Attack_Pirate_Fighter</SFXEvent_Assist_Attack>
+		<SFXEvent_Move_Into_Asteroid_Field> Unit_Asteroids_Pirate_Fighter </SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Pirate_Fighter </SFXEvent_Move_Into_Nebula>
+		<SFXEvent_Enemy_Damaged_Health_Low_Warning> Unit_Enemy_Health_Low_Pirate_Fighter </SFXEvent_Enemy_Damaged_Health_Low_Warning>
+		<SFXEvent_Enemy_Damaged_Health_Critical_Warning> Unit_Enemy_Health_Critical_Pirate_Fighter </SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+		<SFXEvent_Health_Low_Warning> Unit_Health_Low_Pirate_Fighter</SFXEvent_Health_Low_Warning>
+		<SFXEvent_Health_Critical_Warning> Unit_Health_Critical_Pirate_Fighter </SFXEvent_Health_Critical_Warning>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_HP_Bay_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Pirate_Fighter </SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+
+		<SFXEvent_Ambient_Moving> Unit_Belbullab_Fly_By </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 10 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Belbullab_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<Death_SFXEvent_Start_Die> Unit_Y_Wing_Death_SFX </Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>No</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>50.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Idle_Chase_Range>200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>200.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
+		<Strafe_Distance>500.0</Strafe_Distance>
+		<Begin_Turn_Towards_Distance>800.0</Begin_Turn_Towards_Distance>
+		<Targeting_Priority_Set>AntiFighter</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass> Space </MovementClass>
+
+		<Fires_Forward>no</Fires_Forward>
+		<Turret_Rotate_Extent_Degrees>20</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>40</Turret_Elevate_Extent_Degrees>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Build_Cost_Credits>30</Build_Cost_Credits>
+		<Build_Time_Seconds>5</Build_Time_Seconds>
+		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
+		<Custom_Footprint_Radius> 15.0 </Custom_Footprint_Radius>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
+	</SpaceUnit>
+
+	<Squadron name="Razor_Fighter_Squadron">
+		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_RAZOR_FIGHTER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_RAZOR_FIGHTER_SQUADRON_HALF
+		TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP1
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP2
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RAZOR_FIGHTER_SQUADRON_HALF.tga</Icon_Name>
+
+		<Autoresolve_Health>300</Autoresolve_Health>
+		<Damage>1</Damage>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>8</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation>Rebel</Affiliation>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Build_Cost_Credits>300</Build_Cost_Credits>
+		<Build_Time_Seconds>10</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures/>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>600</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 1000</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 12 </Max_Squad_Size>
+		<Create_Team_Type>PORAX_Squadron_Half_Container</Create_Team_Type>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Generic_Tie_Fighter</SFXEvent_Build_Complete>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>80.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Squadron>
+
+	
+		<Container Name="Razor_Fighter_Squadron_Container">
+		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_RAZOR_FIGHTER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_RAZOR_FIGHTER_SQUADRON
+		TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP1
+		TEXT_STATBLOCK_PORAX_FIGHTER_WEAP2
+		TEXT_STATBLOCK_PORAX_FIGHTER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RAZOR_FIGHTER_ONE.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>8.05</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+	<Squadron Name="Razor_Fighter_Squadron_Double">
+		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_RAZOR_FIGHTER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_RAZOR_FIGHTER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RAZOR_FIGHTER_TWO.tga</Icon_Name>
+
+		<Create_Team_Type>Razor_Fighter_Squadron_Double_Container</Create_Team_Type>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Razor_Fighter_Squadron_Double_Container">
+		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_RAZOR_FIGHTER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_RAZOR_FIGHTER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+		TEXT_STATBLOCK_PORAX_WEAP1
+		TEXT_STATBLOCK_PORAX_WEAP2
+		TEXT_STATBLOCK_PORAX_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RAZOR_FIGHTER_TWO.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>8.05</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+	<Squadron Name="Razor_Fighter_Squadron_Half">
+		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_RAZOR_FIGHTER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_RAZOR_FIGHTER_SQUADRON_HALF
+		TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP1
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP2
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RAZOR_FIGHTER_HALF.tga</Icon_Name>
+
+		<Create_Team_Type>Razor_Fighter_Squadron_Half_Container</Create_Team_Type>
+		<Squadron_Units>Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter, Razor_Fighter</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Razor_Fighter_Squadron_Half_Container">
+		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_RAZOR_FIGHTER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_RAZOR_FIGHTER_SQUADRON_HALF
+		TEXT_STATBLOCK_RAZOR_FIGHTER_BASE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_MOVE
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP1
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP2
+		TEXT_STATBLOCK_RAZOR_FIGHTER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RAZOR_FIGHTER_HALF.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>8.05</Max_Speed>
+		<Min_Speed>2.85</Min_Speed>
+	</Container>
+
+		<SpaceUnit Name="ARC40b">
+		<Text_ID>TEXT_UNIT_ARC40B</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text> 
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_BASE 
+		TEXT_STATBLOCK_ARC40B_MOVE
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+		<Space_Model_Name>RV_ARC40B.ALO</Space_Model_Name>
+		<LOD_Bias>2</LOD_Bias>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Select_Box_Scale>15</Select_Box_Scale>
+		<Select_Box_Z_Adjust>1.0f</Select_Box_Z_Adjust>
+		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
+
+				<Mouse_Collide_Override_Sphere_Radius> 5.0 </Mouse_Collide_Override_Sphere_Radius>
+
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+		<Mass>0.98</Mass>
+		<Max_Speed>6.48</Max_Speed>
+		<Min_Speed>1.28</Min_Speed>
+		<Max_Rate_Of_Turn>3.5</Max_Rate_Of_Turn>
+		<Max_Thrust>2.01</Max_Thrust>
+		<Max_Rate_Of_Roll>3.5</Max_Rate_Of_Roll>
+		<OverrideAcceleration>2.01</OverrideAcceleration>
+		<OverrideDeceleration>1.01</OverrideDeceleration>
+		<Bank_Turn_Angle>90</Bank_Turn_Angle>
+		<Begin_Turn_Towards_Distance>300.0</Begin_Turn_Towards_Distance>
+		<Fires_Forward>no</Fires_Forward>
+		<Turret_Rotate_Extent_Degrees>20</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>40</Turret_Elevate_Extent_Degrees>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+		<Maintenance_Cost>0.1</Maintenance_Cost>
+		<Max_Lift>2.01</Max_Lift>
+		<Affiliation>Empire</Affiliation>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Shield_Points>6</Shield_Points>
+		<Tactical_Health>14</Tactical_Health>
+		<Shield_Refresh_Rate>0.3</Shield_Refresh_Rate>
+		<Energy_Capacity>600</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+		<Armor_Type> ArmourS_Fighter </Armor_Type>
+        <Shield_Armor_Type>ShieldS_Fighter</Shield_Armor_Type>
+
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Ship_Class>fighter</Ship_Class>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Political_Control>0</Political_Control>
+		<Squadron_Capacity>15</Squadron_Capacity>
+		<Number_per_Squadron>12</Number_per_Squadron>
+		<Build_Cost_Credits>60</Build_Cost_Credits>
+		<Build_Time_Seconds>10</Build_Time_Seconds>
+		<Size_Value>4</Size_Value>  <!-- 8 -->
+		<SpaceBehavior>HUNT, ABILITY_COUNTDOWN, LURE, FIGHTER_LOCOMOTOR, SELECTABLE, TARGETING, WEAPON, POWERED, SHIELDED, HIDE_WHEN_FOGGED, AMBIENT_SFX, DAMAGE_TRACKING, NEBULA </SpaceBehavior>
+
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Damage>7</Damage>
+		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
+		<Space_FOW_Reveal_Range>700.0</Space_FOW_Reveal_Range>
+		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
+		<Death_Explosions>Tiny_Explosion_Space</Death_Explosions>
+		<Death_SFXEvent_Start_Die>Unit_X_Wing_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
+
+		<HardPoints>
+			HP_ARC40b_00, HP_ARC40b_01, HP_ARC40b_02
+		</HardPoints>
+
+		<SFXEvent_Select> Unit_Select_X_Wing </SFXEvent_Select>
+		<SFXEvent_Move> Unit_Move_X_Wing </SFXEvent_Move>
+	   <SFXEvent_Fleet_Move>Unit_Fleet_Move_X_Wing</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack> Unit_Attack_X_Wing </SFXEvent_Attack>
+		<SFXEvent_Guard> Unit_Guard_X_Wing </SFXEvent_Guard>
+		<SFXEvent_Health_Low_Warning> Unit_Health_Low_X_Wing </SFXEvent_Health_Low_Warning>
+		<SFXEvent_Health_Critical_Warning> Unit_Health_Critical_X_Wing </SFXEvent_Health_Critical_Warning>
+		<SFXEvent_Enemy_Damaged_Health_Low_Warning> Unit_Enemy_Health_Low_X_Wing </SFXEvent_Enemy_Damaged_Health_Low_Warning>
+		<SFXEvent_Enemy_Damaged_Health_Critical_Warning> Unit_Enemy_Health_Critical_X_Wing </SFXEvent_Enemy_Damaged_Health_Critical_Warning>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_X_Wing </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_X_Wing </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_X_Wing </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_X_Wing </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_X_Wing </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_X_Wing </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_X_Wing </SFXEvent_Attack_Hardpoint>
+		
+		<SFXEvent_Ambient_Moving> Unit_X_Wing_Fly_By </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 10 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_X_Wing_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Property_Flags> SmallShip </Property_Flags>
+		<Icon_Name>i_button_arc40b.tga</Icon_Name>
+		<Victory_Relevant>no</Victory_Relevant>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+		<Custom_Footprint_Radius> 7.0 </Custom_Footprint_Radius> <!-- 15 -->
+		<MovementClass> Space </MovementClass>
+		<FormationOrder>1</FormationOrder>
+		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
+		<Minimum_Follow_Distance>25.0</Minimum_Follow_Distance> <!-- 50 -->
+		<Create_Team>Yes</Create_Team>
+		<AI_Combat_Power>2.68</AI_Combat_Power>
+		<Collision_Box_Modifier>2.0</Collision_Box_Modifier>
+		<Targeting_Priority_Set>Fighter</Targeting_Priority_Set>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+		
+		<Abilities SubObjectList="Yes"> <!-- Code supplied by ThatOneBullet -->
+			<Force_Healing_Ability Name="Astromech_Repair">
+				<Activation_Style>Space_Automatic</Activation_Style> 
+				<Heal_Range>0.0</Heal_Range> 
+				<!-- Range must be zero to not affect other ships-->
+				<Heal_Percent>0.01</Heal_Percent>
+				<Heal_Amount>0.0</Heal_Amount>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>No</Single_Target_Heal>
+				<Applicable_Unit_Categories/>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected/>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.0, 1.0, 1.0</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+			</Force_Healing_Ability>
+		</Abilities>
+
+		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
+		<Spin_Away_On_Death_Chance>0.2</Spin_Away_On_Death_Chance>
+		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
+		<Spin_Away_On_Death_Explosion>Tiny_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_X_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<Strafe_Distance>500.0</Strafe_Distance>
+		<Population_Value>0</Population_Value>
+	</SpaceUnit>
+
+	<Squadron Name="ARC40b_Squadron">
+		<Text_ID>TEXT_ARC40B_SQUADRON</Text_ID>
+		<!--<Encyclopedia_Good_Against> TIE_Fighter TIE_Scout TIE_Bomber <Encyclopedia_Good_Against>-->
+		<!--<Encyclopedia_Vulnerable_To> Lancer_Frigate </Encyclopedia_Vulnerable_To>-->
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Autoresolve_Health>60</Autoresolve_Health>
+		<Damage>35</Damage>
+		<Affiliation>Empire</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Build_Cost_Credits>200</Build_Cost_Credits>
+		<Build_Time_Seconds>15</Build_Time_Seconds>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>Yes</Build_Can_Be_Unlocked_By_Slicer>
+		<Slice_Cost_Credits>2000</Slice_Cost_Credits>
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline>3</Required_Timeline>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Special_Structures>Non_Capital_Category_Dummy</Required_Special_Structures>
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+		<Create_Team_Type>ARC40b_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b,</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Offsets>30.0,0.0,0.0</Squadron_Offsets>
+ 		<Squadron_Offsets>0.0,15.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>0.0,-15.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,30.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,-30.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-60.0,45.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-60.0,-45.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,60.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,-60.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-120.0,75.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-120.0,-75.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,0.0,0.0</Squadron_Offsets>
+		<Max_Squad_Size> 12 </Max_Squad_Size>
+		<Icon_Name>i_button_arc40b_one.tga</Icon_Name>
+		<GUI_Model_Name>RV_awing.ALO</GUI_Model_Name>
+		<GUI_Distance>115</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Pirate_Fighter</SFXEvent_Build_Complete>
+		<FormationOrder>1</FormationOrder>
+		<Squadron_Formation_Error_Tolerance>10.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+		<Property_Flags> SmallShip </Property_Flags>
+		<Score_Cost_Credits> 600</Score_Cost_Credits>
+		<SpaceBehavior>ABILITY_COUNTDOWN</SpaceBehavior>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
+
+		
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_SQUADRON
+		TEXT_STATBLOCK_ARC40B_BASE
+		TEXT_STATBLOCK_ARC40B_MOVE 
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY </Encyclopedia_Unit_Class>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>675</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>18</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+		<Population_Value>0</Population_Value>
+	</Squadron>
+	
+	<Squadron Name="ARC40b_Squadron_Double">
+		<Text_ID>TEXT_ARC40B_SQUADRON2</Text_ID>
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Autoresolve_Health>120</Autoresolve_Health>
+		<Affiliation>Empire</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Build_Cost_Credits>300</Build_Cost_Credits>
+		<Build_Time_Seconds>15</Build_Time_Seconds>
+		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline />
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Special_Structures />
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+		<Create_Team_Type>ARC40b_Squadron_Double_Container</Create_Team_Type>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b, ARC40b</Squadron_Units>
+		
+		<Squadron_Offsets>30.0,0.0,0.0</Squadron_Offsets>
+ 		<Squadron_Offsets>0.0,15.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>0.0,-15.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,30.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,-30.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-60.0,45.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-60.0,-45.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,60.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,-60.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-120.0,75.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-120.0,-75.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,0.0,0.0</Squadron_Offsets>
+		
+		<Squadron_Offsets>30.0,0.0,40.0</Squadron_Offsets>
+ 		<Squadron_Offsets>0.0,15.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>0.0,-15.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,30.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,-30.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-60.0,45.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-60.0,-45.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,60.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,-60.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-120.0,75.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-120.0,-75.0,40.0</Squadron_Offsets>
+  		<Squadron_Offsets>-90.0,0.0,40.0</Squadron_Offsets>
+		
+		<Max_Squad_Size> 24 </Max_Squad_Size>
+		<Icon_Name>i_button_arc40b_two.tga</Icon_Name>
+		<GUI_Model_Name>EV_TieFighter.ALO</GUI_Model_Name>
+		<GUI_Distance>120</GUI_Distance>
+		<GUI_Offset>0 0 0</GUI_Offset>
+		<GUI_Velocity>45</GUI_Velocity>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Pirate_Fighter</SFXEvent_Build_Complete>
+
+		<FormationOrder>1</FormationOrder>
+		<Squadron_Formation_Error_Tolerance>10.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+		<Property_Flags> SmallShip </Property_Flags>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+
+		<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_ARC40B_BASE
+		TEXT_STATBLOCK_ARC40B_MOVE 
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY</Encyclopedia_Unit_Class>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>225</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites />
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+		<Population_Value>0</Population_Value>
+	</Squadron>
+	
+	<Squadron Name="ARC40b_Squadron_Half">
+		<Text_ID>TEXT_ARC40B_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_SQUADRON_HALF
+		TEXT_STATBLOCK_ARC40B_BASE
+		TEXT_STATBLOCK_ARC40B_MOVE 
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_arc40b_half.tga</Icon_Name>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Autoresolve_Health>300</Autoresolve_Health>
+		<Affiliation>Empire</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Build_Cost_Credits>300</Build_Cost_Credits>
+		<Build_Time_Seconds>10</Build_Time_Seconds>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Tech_Level>8</Tech_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+		<Create_Team_Type>ARC40b_Squadron_Half_Container</Create_Team_Type>
+
+		<Squadron_Units>ARC40b, ARC40b, ARC40b</Squadron_Units>
+		<Squadron_Units>ARC40b, ARC40b, ARC40b</Squadron_Units>
+
+		<Squadron_Offsets>30.0,0.0,0.0</Squadron_Offsets>
+ 		<Squadron_Offsets>0.0,15.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>0.0,-15.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,30.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-30.0,-30.0,0.0</Squadron_Offsets>
+  		<Squadron_Offsets>-45.0,0.0,0.0</Squadron_Offsets>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Pirate_Fighter</SFXEvent_Build_Complete>
+
+		<FormationOrder>1</FormationOrder>
+		<Squadron_Formation_Error_Tolerance>10.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+		<Property_Flags> SmallShip </Property_Flags>
+		<Score_Cost_Credits> 1000</Score_Cost_Credits>
+
+     	<Max_Squad_Size> 6 </Max_Squad_Size>
+
+		<Tactical_Bribe_Cost>600</Tactical_Bribe_Cost>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites />
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->
+		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
+		<Population_Value>0</Population_Value>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+					<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
+	</Squadron>
+	
+	<Container Name="ARC40b_Squadron_Container">
+		<Text_ID>TEXT_ARC40B_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_SQUADRON
+		TEXT_STATBLOCK_ARC40B_BASE
+		TEXT_STATBLOCK_ARC40B_MOVE 
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+		
+		<Encyclopedia_Good_Against>  </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To>  </Encyclopedia_Vulnerable_To>
+		<Icon_Name>i_button_arc40b_one.tga</Icon_Name>
+		
+		<!-- Same as unit -->
+		<Max_Speed>6.48</Max_Speed>
+		<Min_Speed>1.28</Min_Speed>
+		
+		<MovementClass>Space</MovementClass>
+		
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Show_Name>no</Show_Name>
+		
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+		
+		<Max_Squad_Size>12</Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,0.0</Squadron_Offsets>
+			
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+		
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+		
+		<Squadron_Formation_Error_Tolerance>80</Squadron_Formation_Error_Tolerance>
+		
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Idle_Chase_Range>200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>200.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+			<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Container>
+	
+	<Container Name="ARC40b_Squadron_Double_Container">
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY</Encyclopedia_Unit_Class>
+		<Text_ID>TEXT_ARC40B_SQUADRON2</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_ARC40B_BASE
+		TEXT_STATBLOCK_ARC40B_MOVE 
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_ARC40B_two.tga</Icon_Name>
+		
+		<Max_Squad_Size> 24 </Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>60.0,0.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,-60.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,-70.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-60.0,60.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-65.0,70.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-120.0,0.0,80.0</Squadron_Offsets>
+		<Squadron_Offsets>-125.0,-10.0,80.0</Squadron_Offsets>
+		
+		<!-- Same as unit -->
+		<Max_Speed>6.48</Max_Speed>
+		<Min_Speed>1.28</Min_Speed>
+		
+		<MovementClass>Space</MovementClass>
+		
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Show_Name>no</Show_Name>
+		
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+			
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+		
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+		
+		<Squadron_Formation_Error_Tolerance>80</Squadron_Formation_Error_Tolerance>
+		
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Idle_Chase_Range>200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>200.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+			<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+			
+	</Container>
+	
+	<Container Name="ARC40b_Squadron_Half_Container">
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY</Encyclopedia_Unit_Class>
+		<Text_ID>TEXT_ARC40B_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC40B
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_ARC40B_SQUADRON_HALF
+		TEXT_STATBLOCK_ARC40B_BASE
+		TEXT_STATBLOCK_ARC40B_MOVE 
+		TEXT_STATBLOCK_ARC40B_WEAP1
+		TEXT_STATBLOCK_ARC40B_WEAP2
+		TEXT_STATBLOCK_ARC40B_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_arc40b_half.tga</Icon_Name>
+		
+		<Max_Squad_Size> 6 </Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>0.0,30.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-5.0,40.0,0.0</Squadron_Offsets>
+		
+		<!-- Same as unit -->
+		<Max_Speed>6.48</Max_Speed>
+		<Min_Speed>1.28</Min_Speed>
+		
+		<MovementClass>Space</MovementClass>
+		
+		<CategoryMask> Fighter | AntiFighter</CategoryMask>
+		<Show_Name>no</Show_Name>
+		
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+			
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+		
+		<Space_FOW_Reveal_Range>500.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+		
+		<Squadron_Formation_Error_Tolerance>80</Squadron_Formation_Error_Tolerance>
+		
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Idle_Chase_Range>200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>200.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+			<!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+			
+	</Container>
+	
 </Project_Proteus_Fighters>

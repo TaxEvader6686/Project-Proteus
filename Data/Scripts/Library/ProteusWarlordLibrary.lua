@@ -386,7 +386,7 @@ return {
 				-- Space 
 				"Imperial_Boarding_Shuttle", "Delta_JV7_Group", "IPV1_Zeta", "Quasar_Tender", "Carrack_Cruiser_Zeta", "Strike_Cruiser", "Quasar", "Crusader_Gunship_Pirate", "Proteus_Kaloth",
 				"Gladiator_II", "Super_Transport_XI_Missile_Pirate", "Immobilizer_418_Refit", "Hornet_Assault_Carrier", "Neutron_Star_Mercenary", "Victory_I_Star_Destroyer", "Dauntless_Transport", "Providence_Carrier_Destroyer_Pirate",
-				"Maelstrom_Battlecruiser", "Imperial_I_Star_Destroyer",
+				"Maelstrom_Battlecruiser", "Imperial_I_Star_Destroyer", "Rhamalai_Valor",
 				"Praetor_Carrier_Battlecruiser", "Bellator_Star_Dreadnought",
 				-- Land
 				"Imperial_Army_Guard_Company", "Light_Mercenary_Company", "Republic_BARC_Company", "Random_Infantry_Kaarenth", "Random_LightVehicle_Kaarenth", "Random_HeavyVehicle_Kaarenth", "Random_AdvancedVehicle_Kaarenth", "Random_AirSpeeder_Kaarenth",

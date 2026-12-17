@@ -10038,6 +10038,93 @@
 		
 	</SpaceUnit>
 
+		<SpaceUnit Name="Rhamalai_Valor">
+		<Text_ID>TEXT_UNIT_VALOR</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 680</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_VALOR
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_VALOR_HULL
+		TEXT_TOOLTIP_VALOR_SHIELD
+		TEXT_TOOLTIP_VALOR_MOVE
+		TEXT_TOOLTIP_VALOR_SQUADRON
+		TEXT_TOOLTIP_VALOR_WEAP1
+		TEXT_TOOLTIP_VALOR_WEAP2
+		TEXT_TOOLTIP_VALOR_WEAP3
+		TEXT_TOOLTIP_VALOR_WEAP4
+		TEXT_TOOLTIP_VALOR_WEAP5
+		TEXT_TOOLTIP_VALOR_WEAP6
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_REP_DREADNAUGHT.TGA</Icon_Name>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Tech_Level>0</Tech_Level>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Capital_Category_Dummy
+		</Required_Special_Structures>
+		<Space_Model_Name>Rep_Dreadnaught.ALO</Space_Model_Name>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<HardPoints>
+		HP_Valor_Engine, HP_Valor_Hangar01, HP_Valor_Hangar02, HP_Valor_Hangar03, HP_Valor_Hangar04, HP_Valor_MD_01, HP_Valor_MD_02, HP_Valor_Laser01, HP_Valor_Laser02, HP_Valor_Laser03, HP_Valor_Laser04, HP_Valor_Laser05, HP_Valor_Laser06, HP_Valor_Laser07, HP_Valor_Laser08, HP_Valor_Turbo01, HP_Valor_Turbo02, HP_Valor_Turbo03, HP_Valor_Turbo04, HP_Valor_Turbo05, HP_Valor_Turbo06, HP_Valor_Turbo07, HP_Valor_Turbo08, HP_Valor_Turbo09, HP_Valor_Turbo10, HP_Valor_Turbo11, HP_Valor_Turbo11, HP_Valor_Turbo12, HP_Valor_Turbo13, 
+		</HardPoints>
+
+		<Tactical_Health>9500</Tactical_Health>
+		<Armor_Type>ArmourS_Capital</Armor_Type>
+		<Shield_Points>8500</Shield_Points>
+		<Shield_Refresh_Rate>21.5</Shield_Refresh_Rate>
+		<Shield_Armor_Type>ShieldS_Capital</Shield_Armor_Type>
+		<Target_Bones>COLLISON</Target_Bones>
+
+
+		<No_Colorization_Color/>
+		<Scale_Factor>0.5</Scale_Factor>
+		<Select_Box_Scale>2400</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-50</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+	
+		<Max_Speed>2.1</Max_Speed>
+		<Max_Thrust>0.2</Max_Thrust>
+		<OverrideAcceleration>0.055</OverrideAcceleration>
+		<OverrideDeceleration>0.11</OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.165</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.3</Stopped_Rate_Of_Turn>
+
+		<AI_Combat_Power>3307</AI_Combat_Power>
+		<Property_Flags> Boardable </Property_Flags>
+		<Build_Cost_Credits>7500</Build_Cost_Credits>
+		<Build_Time_Seconds>132</Build_Time_Seconds>
+		<Maintenance_Cost>79</Maintenance_Cost>
+		<Population_Value>37</Population_Value>
+
+		<Targeting_Max_Attack_Distance>2600.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFrigate</Targeting_Priority_Set>
+
+		
+		
+		<Starting_Spawned_Units_Tech_0>Aurek_Starfighter_Squadron_Double, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Torrent_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Nimbus_V_Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>		
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_gt_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
+
+		
+		<Reserve_Spawned_Units_Tech_0>Aurek_Starfighter_Squadron_Double, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Torrent_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_GT_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
+
+		
+	</SpaceUnit>
+
 	<SpaceUnit Name="Modernized_Procurator">
 		<Text_ID>TEXT_UNIT_MODERNIZED_PROCURATOR</Text_ID>
 		<Encyclopedia_Unit_Class>Ship Crews Cost: 940</Encyclopedia_Unit_Class>

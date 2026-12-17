@@ -413,30 +413,6 @@ TEXT_STATBLOCK_BELBULLAB24_SQUADRON_HALF,Squadron: 6x Belbullab-24
 TEXT_STATBLOCK_BELBULLAB24_WEAP1,1x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_BELBULLAB24_WEAP2,1x Proton Rocket (AC): 1 / 25.0s / 3.0km
 TEXT_STATBLOCK_BELBULLAB24_WEAP3,1x Concussion Bomb (AC): 1 / 30.0s / 0.8km
-TEXT_STATBLOCK_PORAX_BASE,Health: 15 | Shields: 8
-TEXT_STATBLOCK_PORAX_FIGHTER_MOVE,Speed: 6.95 | Maneuverability: 4.0
-TEXT_STATBLOCK_PORAX_WEAP1,1 Heavy Fighter Laser Cannon: 4 / 2.0s
-TEXT_STATBLOCK_PORAX_WEAP3,Concussion Bomb: 1 / 37.5s
-TEXT_STATBLOCK_PORAX_WEAP2,Proton Rocket: 1 / 37.5s
-TEXT_STATBLOCK_PORAX_WEAP4,Fighter Ion Cannon: 2 / 2.0s
-TEXT_STATBLOCK_PORAX_WEAP5,Fighter Assault Concussion Missile Launcher: 1 / 37.5s
-TEXT_STATBLOCK_PORAX_BOMBER_MOVE,Speed: 6.45 | Maneuverability: 3.6
-TEXT_STATBLOCK_PORAX_XANADU_MOVE,Speed: 7.0 | Maneuverability: 4.5
-TEXT_STATBLOCK_PORAX_SQUADRON,Squadron: 12x Porax-38 Fighter
-TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Fighter
-TEXT_STATBLOCK_PORAX_SQUADRON_HALF,Squadron: 6x Porax-38 Fighter
-TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON,Squadron: 12x Porax-38 Bomber
-TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Bomber
-TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF,Squadron: 6x Porax-38 Bomber
-TEXT_STATBLOCK_PORAX_XANADU_SQUADRON,Squadron: 12x Porax-38 Elite
-TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE, 24x Porax-38 Elite
-TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF, 6x Porax-38 Elite
-TEXT_UNIT_PORAX,Porax-38 Fighter
-TEXT_UNIT_PORAX_BOMBER,Porax-38 Bomber
-TEXT_UNIT_PORAX_XANADU,Porax-38 Elite
-TEXT_TOOLTIP_PORAX,The standard fighter of the Utapauan Security Force and the source of many bootleg fighters. The Porax sported average speed and weaponry but an impressive hull and shield generator. This unit is best used to intercept enemy fighters and bombers.
-TEXT_TOOLTIP_PORAX_BOMBER,A makeshift but surprisingly effective conversion of the Utapauan Porax-38 which saw bomber-grade munitions attached to its wings. Keeping the standard laser cannons of the Porax-38, it sacrifices some of its flight performance as a result of the added mass from the munitions. This unit is best used to attack enemy capital ships.
-TEXT_TOOLTIP_PORAX_XANADU,Description: An elite configuration of the Porax Fighter similar to rare elite Rogue-class fighters used by bounty hunters during the Clone Wars. This model utilized a superior engine to the original, granting it superior shielding, firepower and speed to the original. This model can be used to comfortably engage any target.
 TEXT_STATBLOCK_BENJO_BASE,Health: 300 | Unshielded
 TEXT_STATBLOCK_BTLA2_YWING_BASE,Health: 18 | Shields: 8
 TEXT_STATBLOCK_BTLA2_YWING_MOVE,Speed: 4.26 | Maneuverability: 3.15
@@ -534,6 +510,24 @@ TEXT_STATBLOCK_NTB_630_SQUADRON_HALF,Squadron: 6x NTB-630
 TEXT_STATBLOCK_NTB_630_WEAP1,1x Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_NTB_630_WEAP2,1x Proton Rocket (AC): 1 / 12.5s / 3.0km
 TEXT_STATBLOCK_NTB_630_WEAP3,1x Concussion Bomb (AC): 1 / 15.0s / 0.8km
+TEXT_STATBLOCK_PORAX_BASE,Health: 15 | Shields: 8
+TEXT_STATBLOCK_PORAX_BOMBER_MOVE,Speed: 6.45 | Maneuverability: 3.6
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON,Squadron: 12x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_BOMBER_SQUADRON_HALF,Squadron: 6x Porax-38 Bomber
+TEXT_STATBLOCK_PORAX_FIGHTER_MOVE,Speed: 6.95 | Maneuverability: 4.0
+TEXT_STATBLOCK_PORAX_SQUADRON,Squadron: 12x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_SQUADRON_HALF,Squadron: 6x Porax-38 Fighter
+TEXT_STATBLOCK_PORAX_WEAP1,1 Heavy Fighter Laser Cannon: 4 / 2.0s
+TEXT_STATBLOCK_PORAX_WEAP2,Proton Rocket: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_WEAP3,Concussion Bomb: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_WEAP4,Fighter Ion Cannon: 2 / 2.0s
+TEXT_STATBLOCK_PORAX_WEAP5,Fighter Assault Concussion Missile Launcher: 1 / 37.5s
+TEXT_STATBLOCK_PORAX_XANADU_MOVE,Speed: 7.0 | Maneuverability: 4.5
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON,Squadron: 12x Porax-38 Elite
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE, 24x Porax-38 Elite
+TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF, 6x Porax-38 Elite
 TEXT_STATBLOCK_PRAETORIAN_ESCORT_BASE,Health: 140 | Shields: 60
 TEXT_STATBLOCK_REPUBLIC_Z95_BASE,Health: 15 | Shields: 4
 TEXT_STATBLOCK_REPUBLIC_Z95_ESCORT_BASE,Health: 130 | Shields: 50
@@ -1741,6 +1735,9 @@ TEXT_TOOLTIP_PAC_WEAP1,2x Light AI Blaster Cannons: 4 / 1.5s / 240m
 TEXT_TOOLTIP_PIRA_LEEMAD,The chief administrator of the Lant Mining Corporation's operations in the Brak Sector. Despite having their own corporate security force, Lant Mining operations came under increasing pressure from rebel and pirate activity, spurring on closer cooperation with the Imperial authorities in the Brak Sector. 
 TEXT_TOOLTIP_POLLUX,Pollux was one half of the Dioskouroi, a pair of elite shapeshifting operatives in the service of High Admiral Tharkus. Able to assume the appearance of others, Pollux used his unusual abilities to infiltrate enemy ranks, gather intelligence, and carry out covert assignments alongside his partner, Kastor.
 TEXT_TOOLTIP_POLLUX_HAX,Pollux Hax was among the Emperor Palpatine's closest advisers and the longtime head of the Imperial Propaganda Dissemination Division of COMPNOR. As an ardent advocate of the New Order, Hax spent his entire career spreading propaganda in favor of the Emperor and his ideology. His expertise in information control and political indoctrination aided the suppression of dissent across the galaxy.
+TEXT_TOOLTIP_PORAX,The standard fighter of the Utapauan Security Force and the source of many bootleg fighters. The Porax sported average speed and weaponry but an impressive hull and shield generator. This unit is best used to intercept enemy fighters and bombers.
+TEXT_TOOLTIP_PORAX_BOMBER,A makeshift but surprisingly effective conversion of the Utapauan Porax-38 which saw bomber-grade munitions attached to its wings. Keeping the standard laser cannons of the Porax-38, it sacrifices some of its flight performance as a result of the added mass from the munitions. This unit is best used to attack enemy capital ships.
+TEXT_TOOLTIP_PORAX_XANADU,An elite configuration of the Porax Fighter similar to rare elite Rogue-class fighters used by bounty hunters during the Clone Wars. This model utilized a superior engine to the original, granting it superior shielding, firepower and speed to the original. This model can be used to comfortably engage any target.
 TEXT_TOOLTIP_PRAETOR_I,A large battleship produced before the Clone Wars to be flaunted by wealthy sectors and planets. While the vessels originally had hamstrung hyperdrives due to regulations, wartime conditions saw them upgraded out of necessity as task force leaders and response units. 
 TEXT_TOOLTIP_PRAETOR_I_HULL,Hull: 32940 (Capital)
 TEXT_TOOLTIP_PRAETOR_I_MOVE,Speed: 2.45 | Accel: 0.1 | Turn: 0.175
@@ -2131,6 +2128,17 @@ TEXT_TOOLTIP_UTAT_WEAP3,4x AI Blaster Cannons: 5 / 2.5s / 320m
 TEXT_TOOLTIP_V_WING_ELITE_GUARD,A particularly rare variant of the V-Wing Interceptor, boasting upgraded shields and carrying missiles, with high-grade components and aggressively tuned systems to keep them as nimble as the stock model. These expensive fighters were mainly assigned to escort details of important Senators or even the Chancellor. After the V-Wing was retired from frontline service in favor of the TIE series, these rare craft were coveted by collectors and sometimes used by moffs, advisors and warlords as escort fighters as a status symbol.
 TEXT_TOOLTIP_V_WING_ESK,V-Wing variant equipped with ion cannons to operate as a fast pursuit craft. Would often see use by groups in need of a fast interceptor with the ability to stun small ships attempting to escape.
 TEXT_TOOLTIP_V_WING_MISSILE,A modified version of the V-Wing championed by starfighter tacticians such as Adar Tallon featuring external missile hardpoints that provide a stronger alpha-strike capability without compromising the interceptor's performance. Saw limited use in the Clone Wars and beyond as the V-Wing was phased out of mainline service, but fighters in this configuration are still dangerous enemies to more modern fighters.
+TEXT_TOOLTIP_VALOR,An ancient Republic warship with origins in the Great Galactic War. Remained in use for millennia well past the Ruusan Reformations, with a noteworthy appearance during the Mandalorian Excision of 738 BBY. Those few that survived served as landing ships and carriers for governments in the fringes of the Galaxy. Carries a respectable fighter complement but is very underpowered for its size and is best kept out of combat with other capital ships. 
+TEXT_TOOLTIP_VALOR_HULL,9500 (Capital)
+TEXT_TOOLTIP_VALOR_MOVE,Speed: 2.1 | Accel: 0.2 | Turn: 0.35
+TEXT_TOOLTIP_VALOR_SHIELD,8500 (21.25/r) 
+TEXT_TOOLTIP_VALOR_SQUADRON,Fighters: 4 / 12 | Bombers: 3 / 9
+TEXT_TOOLTIP_VALOR_WEAP1,4x Dual Heavy Turbolaser: 2 / 3.33s / 7.2km
+TEXT_TOOLTIP_VALOR_WEAP2,1x Dual Heavy  Turbolaser: 2 / 5.0s / 7.2km
+TEXT_TOOLTIP_VALOR_WEAP3,2x Triple Light Turbolaser: 2 / 3.33s / 2.5km
+TEXT_TOOLTIP_VALOR_WEAP4,4x Light Turbolasers: 2 / 2.0s / 2.5km
+TEXT_TOOLTIP_VALOR_WEAP5,8x Light Quad Laser Cannons: 2 / 0.66s / 1.5km
+TEXT_TOOLTIP_VALOR_WEAP6,2x Mass Drivers: 2 / 1.0s / 3.5km
 TEXT_TOOLTIP_VASKOR,Captain Vaskor was an Imperial naval officer who commanded a modified Victory II-class Star Destroyer equipped with an improved hyperdrive during the fragmentation of the Empire after Endor. A trusted officer within High Admiral Tharkus's forces, Vaskor and his vessel served throughout the campaign to secure the Heart of the Jedi and restore Imperial dominance over the galaxy.
 TEXT_TOOLTIP_VASKOR_SQUADRON,Fighters: 2 / 2 
 TEXT_TOOLTIP_VCX820,The VCX-820 was a heavy yet fast flying-guns platform that was designed to military specifications. As such it could easily guard convoys of otherwise defenseless bulk freighters and commerce craft. Well suited to engaging any enemy target.
@@ -2415,6 +2423,9 @@ TEXT_UNIT_PHASE_TWO_PLATOON,Republic Surplus Trooper Platoon
 TEXT_UNIT_PHASE_TWO_RIFLEMAN,Republic Surplus Trooper Rifleman 
 TEXT_UNIT_PHASE_TWO_RIFLEMAN_GRENADIER,Republic Surplus Trooper Rifleman Grenadier 
 TEXT_UNIT_PHASE_TWO_SQUAD,Republic Surplus Trooper Squad
+TEXT_UNIT_PORAX,Porax-38 Fighter
+TEXT_UNIT_PORAX_BOMBER,Porax-38 Bomber
+TEXT_UNIT_PORAX_XANADU,Porax-38 Elite
 TEXT_UNIT_PRAETOR_I,Praetor-I Battlecruiser
 TEXT_UNIT_PROCURATOR,Procurator Battlecruiser
 TEXT_UNIT_PROCURATOR_UPGRADE,Modernize Procurator
