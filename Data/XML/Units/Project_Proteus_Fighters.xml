@@ -18670,7 +18670,7 @@
 	</Container>
 
 	<Squadron Name="Porax_Xanadu_Squadron_Half">
-		<Variant_Of_Existing_Type>Porax_Xanadu_Squadron_Half</Variant_Of_Existing_Type>
+		<Variant_Of_Existing_Type>Porax_Squadron_Half</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_PORAX_XANADU_SQUADRON_HALF</Text_ID>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_PORAX_XANADU
