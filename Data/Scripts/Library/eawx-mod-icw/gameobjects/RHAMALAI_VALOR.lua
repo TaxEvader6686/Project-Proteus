@@ -8,7 +8,7 @@ return {
 			DEFAULT = {Initial = 1, Reserve = 2},
 		},
 		["AUREK_STARFIGHTER_SQUADRON_DOUBLE"] = {
-			Default = {Initial = 1, Reserve = 2},
+			DEFAULT = {Initial = 1, Reserve = 2},
 		},
 		["HEAVY_BOMBER"] = {
 			DEFAULT = {Initial = 1, Reserve = 3}

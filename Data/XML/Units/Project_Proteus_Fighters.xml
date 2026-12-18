@@ -17943,7 +17943,7 @@
 		</Unit_Abilities_Data>
 	</SpaceUnit>
 
-	<SpaceUnit name="Porax_Xanadu">
+	<SpaceUnit Name="Porax_Xanadu">
 	<Variant_Of_Existing_Type>Porax_Fighter</Variant_Of_Existing_Type>
 	<Text_ID>TEXT_UNIT_PORAX_XANADU</Text_ID>
 	<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
@@ -18193,7 +18193,7 @@
 		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
 		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
 		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
-		<Squadron_Units>Porax, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
 		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
@@ -18478,7 +18478,7 @@
 		<Create_Team_Type>Porax_Bomber_Squadron_Container</Create_Team_Type>
 		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
 		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
-		<Squadron_Units>Porax_Bomber, Porax__Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
 	</Squadron>
 
 	<Container Name="Porax_Bomber_Squadron_Container">
@@ -18602,7 +18602,7 @@
 		<Create_Team_Type>Porax_Xanadu_Squadron_Container</Create_Team_Type>
 		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
 		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
-		<Squadron_Units>Porax_Xanadu, Porax__Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
+		<Squadron_Units>Porax_Xanadu, Porax_Xanadu, Porax_Xanadu, Porax_Xanadu</Squadron_Units>
 	</Squadron>
 
 	<Container Name="Porax_Xanadu_Squadron_Container">
@@ -18886,7 +18886,7 @@
 
 	</SpaceUnit>
 
-	<Squadron name="Razor_Fighter_Squadron">
+	<Squadron Name="Razor_Fighter_Squadron">
 		<Text_ID>TEXT_UNIT_RAZOR_FIGHTER_SQUADRON</Text_ID>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>

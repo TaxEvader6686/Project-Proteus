@@ -1107,6 +1107,17 @@ TEXT_TOOLTIP_CONSULAR_REFIT,A common armed configuration for the Consular cruise
 TEXT_TOOLTIP_CONSULAR_REFIT_WEAP1,4x Light Turbolasers: 1 / 5.0s / 5.0km
 TEXT_TOOLTIP_CONSULAR_REFIT_WEAP2,1x Assault Concussion Missile: 2 / 10.0s / 7.0km
 TEXT_TOOLTIP_CONSULAR_SHIELD,Shields: 400 / [8/R] (Corvette)
+TEXT_TOOLTIP_CORELLIAN_DESTROYER,An obscure alternative to Kuat's iconic Imperial-class Star Destroyers produced by Corellian Engineering Corporation early in the Galactic Civil War. While lacking in armor and shielding, the design was one of the fastest capital ships of her time and was able to comfortably engage similarly sized vessels. 
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_HULL,Hull: 6500 (Capital)
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_MOVE,Speed: 5.0 | Acceleration: 0.25 | Turn: 0.3 
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_SHIELD,Shields: 7000 / [52.5/R] (Capital)
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_SQUADRON,Fighters: 1 / 2
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP1,6x Medium Dual Turbolasers: 2 / 2.0s / 6.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP2,6x Light Quad Turbolasers: 2 / 2.0s / 5.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP3,2x Heavy Ion Cannons: 2 / 1.0s / 7.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP4,2x Light Quad Laser Cannons 2 / 0.5s / 2.5km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP5,2x Proton Torpedo Tube 6 / 18.0s / 5.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP6,2x AF Concussion Missile Tubes 1 / 2.0s / 4.1km
 TEXT_TOOLTIP_CORONA_RESEARCH_KUAT,Research the Corona Frigate. Replaces the Nebulon B and Nebulon B Tender with the Corona Frigate and Tender.
 TEXT_TOOLTIP_CORONA_RESEARCH_THARKUS,Replaces our Nebulon B Tender with the faster and more modern Corona Tender.
 TEXT_TOOLTIP_CORONA_TENDER,Fleet Tender: 50 / 1.0s / 1.4km
@@ -2129,9 +2140,9 @@ TEXT_TOOLTIP_V_WING_ELITE_GUARD,A particularly rare variant of the V-Wing Interc
 TEXT_TOOLTIP_V_WING_ESK,V-Wing variant equipped with ion cannons to operate as a fast pursuit craft. Would often see use by groups in need of a fast interceptor with the ability to stun small ships attempting to escape.
 TEXT_TOOLTIP_V_WING_MISSILE,A modified version of the V-Wing championed by starfighter tacticians such as Adar Tallon featuring external missile hardpoints that provide a stronger alpha-strike capability without compromising the interceptor's performance. Saw limited use in the Clone Wars and beyond as the V-Wing was phased out of mainline service, but fighters in this configuration are still dangerous enemies to more modern fighters.
 TEXT_TOOLTIP_VALOR,An ancient Republic warship with origins in the Great Galactic War. Remained in use for millennia well past the Ruusan Reformations, with a noteworthy appearance during the Mandalorian Excision of 738 BBY. Those few that survived served as landing ships and carriers for governments in the fringes of the Galaxy. Carries a respectable fighter complement but is very underpowered for its size and is best kept out of combat with other capital ships. 
-TEXT_TOOLTIP_VALOR_HULL,9500 (Capital)
+TEXT_TOOLTIP_VALOR_HULL,Hull: 9500 (Capital)
 TEXT_TOOLTIP_VALOR_MOVE,Speed: 2.1 | Accel: 0.2 | Turn: 0.35
-TEXT_TOOLTIP_VALOR_SHIELD,8500 (21.25/r) 
+TEXT_TOOLTIP_VALOR_SHIELD,Shield: 8500 (21.25/R) 
 TEXT_TOOLTIP_VALOR_SQUADRON,Fighters: 4 / 12 | Bombers: 3 / 9
 TEXT_TOOLTIP_VALOR_WEAP1,4x Dual Heavy Turbolaser: 2 / 3.33s / 7.2km
 TEXT_TOOLTIP_VALOR_WEAP2,1x Dual Heavy  Turbolaser: 2 / 5.0s / 7.2km
@@ -2301,6 +2312,7 @@ TEXT_UNIT_CONQUEROR,Conqueror Star Destroyer
 TEXT_UNIT_CONQUEROR_RESEARCH,Revive the Conqueror Project
 TEXT_UNIT_CONSULAR,Consular Transport Cruiser
 TEXT_UNIT_CONSULAR_REFIT,Consular Armed Cruiser
+TEXT_UNIT_CORELLIAN_DESTROYER,CD-500 Reliant-class Destroyer
 TEXT_UNIT_CORONA_TENDER,Corona Tender
 TEXT_UNIT_CORONA_TENDER_RESEARCH,Corona Tender Research
 TEXT_UNIT_COYOTE_BOMBER,Coyote Advanced Droid Bomber
@@ -2573,6 +2585,7 @@ TEXT_UNIT_UT_AT,UT-AT
 TEXT_UNIT_V_WING_ESK,V-Wing "Esk"
 TEXT_UNIT_V_WING_FIGHTER_ELITE_GUARD,Elite Guard V-wing
 TEXT_UNIT_V_WING_FIGHTER_MISSILE,Missile V-wing
+TEXT_UNIT_VALOR,Valor-class Assault Ship
 TEXT_UNIT_VCX820,VCX-820 Escort Freighter
 TEXT_UNIT_VECTOR,Vector Star Destroyer
 TEXT_UNIT_VENATOR_8X,Venator Star Destroyer Refit
