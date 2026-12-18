@@ -826,7 +826,7 @@ TEXT_TOOLTIP_ALTOR_CARRIER_TENDER,Huge Fighter Tender: 1 / 1.0s / 18.2km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP1,22x Heavy Dual Turbolasers: 1 / 5.0s / 7.9km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP2,2x Heavy Turbolasers: 2 / 5.0s / 7.9km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP3,5x Medium Quad Laser Cannons: 2 / 2.5s / 4.9km
-TEXT_TOOLTIP_ARDEN_LYN,An ancient female force-sensitive and martial artist, she was trapped in suspended animation for over 24.000 years before being awakened by the Empire. Lyn entered Palpatine's service under the promise that he would resurrect her dead lover Xendor, but she eventually realized he was deceiving her and joined Grand Admiral Zaarin in his coup against the Emperor. 
+TEXT_TOOLTIP_ARDEN_LYN,An ancient female force-sensitive and martial artist, she was trapped in suspended animation for over 24.000 years before being awakened by the Empire. Lyn entered Palpatine's service under the promise that he would resurrect her dead lover Xendor, but she eventually realized he was deceiving her and joined Grand Admiral Zaarin in his coup against the Emperor.
 TEXT_TOOLTIP_ARDEN_LYN_HEALTH,Health: 235 [2%/5s] (Hero)
 TEXT_TOOLTIP_ARDEN_LYN_MOVE,Speed 1.45
 TEXT_TOOLTIP_ARDEN_LYN_WEAP1,1x Power Arm: 1 / 0.2s / 1m
