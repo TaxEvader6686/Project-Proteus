@@ -381,7 +381,7 @@ return {
 			Planets = {"RZ7"},
 			LeaderTable= {["ENNIX_DEVIAN_TEAM"] = {"ENNIX_DEVIAN"}},
 			LeaderEndingNames = {"Emperor Devian"},
-			HeroList = {"Ennix_Devian_Team", "Ulcane_Dissension", "Kiara_Schmong", "Ree_Shala_Team", "T11", "Mahkkar"},
+			HeroList = {"Ennix_Devian_Team", "Ulcane_Dissension", "Kiara_Schmong", "Ree_Shala_Team", "T11", "Mahkkar", "Arden_Lyn_Team"},
 			UnlockList = {
 				-- Space 
 				"Imperial_Boarding_Shuttle", "Delta_JV7_Group", "IPV1_Zeta", "Quasar_Tender", "Carrack_Cruiser_Zeta", "Strike_Cruiser", "Quasar", "Crusader_Gunship_Pirate", "Proteus_Kaloth",
@@ -1610,6 +1610,25 @@ return {
 			CustomRewardTable = true,
 			CustomFieldBasePad = "Field_Base_Pad_Praji",		
 		},
+	--	["RHAMALAI"] = {
+		--	FriendlyName = "Rhamalai Command",
+	--		Planets = {"SKYE"},
+		--	LeaderTable = {["YRROS_TEAM"] = {"YRROS_SA5"}},
+	--		LeaderEndingNames = {"Emperor Fel"},
+	--		HeroList = {"Yrros_Team", "Vedder_Team"},
+	--		UnlockList = {
+				-- Space 
+
+				-- Ground
+
+
+
+--			},
+	--		FactionOverride = "Rebel",
+	--		IntroText = "TEXT_CONQUEST_PROTEUS_RHAMALAI",
+--			IntroHolo = "Imperial_Army_Officer_Loop",
+--		},
+	
 		["RENDILI"] = {
 			FriendlyName = "Imperial Rendili",
 			Planets = {"RENDILI"},

@@ -7960,7 +7960,7 @@
 		<Required_Planets/>
 		
 		<Tactical_Health>1925</Tactical_Health>
-		<Population_Value>8</Population_Value>
+		<Population_Value>11</Population_Value>
 		<Build_Cost_Credits>2000</Build_Cost_Credits>
 
 		<Lua_Script>GenericGameObject</Lua_Script>
