@@ -1006,6 +1006,8 @@ return {
 ["BETA_TORPEDO_BOAT_GROUP"] = true,
 ["GOZANTI_CRUISER_RAIDER_GROUP"] = true,
 ["TRIMARK_VII_GROUP"] = true,
+["RHAMALAI_VALOR"] = true,
+["CORELLIAN_DESTROYER"] = true,
 -- Project Proteus Dev Heroes
 ["TAXEVADER_SYNTAX_ERROR"] = true,
 ["TAXEVADER_DREAM_OF_A_QUIET_LIFE"] = true,
