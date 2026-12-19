@@ -5645,16 +5645,6 @@
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Gravity_Well_Death</Death_Explosion_SFXEvent>
 	</HardPoint>
 
-	<HardPoint Name="HP_HeavyStrike_Engines">
-		<Attachment_Bone>HANGAR</Attachment_Bone>
-		<Damage_Particles>HANGAR</Damage_Particles>
-		<Collision_Mesh>Hangar</Collision_Mesh>
-		<Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
-		<Health>244.44</Health>
-		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>  <!-- STUBBED PLACEHOLDER -->
-		<Death_Explosion_SFXEvent>Unit_Hardpoint_Gravity_Well_Death</Death_Explosion_SFXEvent> <!-- STUBBED PLACEHOLDER -->
-	</HardPoint>
-
 		 <HardPoint Name="HP_HeavyStrike_Engines">
 		<Type> HARD_POINT_ENGINE </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -5756,10 +5746,10 @@
 
 		<Attachment_Bone>TURBO_02</Attachment_Bone>
 		<Collision_Mesh>TURBO_02</Collision_Mesh>
-		<Damage_Particles>TURBO_02</Damage_Particles>
+		<Damage_Particles></Damage_Particles>
 
 		<Fire_Bone_A>TURBO_02</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_02</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>190.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Quad_Light</Fire_Projectile_Type>
@@ -5797,7 +5787,7 @@
 		<Damage_Particles>TURBO_03</Damage_Particles>
 
 		<Fire_Bone_A>TURBO_03</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_03</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>190.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Quad_Light</Fire_Projectile_Type>
@@ -5834,7 +5824,7 @@
 		<Damage_Particles>ION_00</Damage_Particles>
 
 		<Fire_Bone_A>ION_00</Fire_Bone_A>
-		<Fire_Bone_B>ION_00</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>165.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Dual_Medium</Fire_Projectile_Type>
@@ -5871,7 +5861,7 @@
 		<Damage_Particles>ION_01</Damage_Particles>
 
 		<Fire_Bone_A>ION_01</Fire_Bone_A>
-		<Fire_Bone_B>ION_01</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>165.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Dual_Medium</Fire_Projectile_Type>
@@ -5936,10 +5926,10 @@
 
 		<Attachment_Bone>TURBO_00</Attachment_Bone>
 		<Collision_Mesh>TURBO_00</Collision_Mesh>
-		<Damage_Particles>TURBO_00</Damage_Particles>
+		<Damage_Particles></Damage_Particles>
 
 		<Fire_Bone_A>TURBO_00</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_00</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>190.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Quad_Light</Fire_Projectile_Type>
@@ -6113,13 +6103,8 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<HardPoint Name="HP_HeavyStrike_Ion03">
-		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
-		<Is_Targetable>Yes</Is_Targetable>
-		<Is_Destroyable>Yes</Is_Destroyable>
-		<Tooltip_Text>TEXT_WEAPON_IONCANNON_LIGHT</Tooltip_Text>
-		<Health>244.4</Health> 
-		<HardPoint Name="HP_HeavyStrike_Ion01">
+
+	<HardPoint Name="HP_HeavyStrike_Ion01">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -7096,6 +7081,6 @@
 		<Fire_Range_Distance>2000.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
 		<Full_Salvo_Weapon_Delay_Multiplier>.25</Full_Salvo_Weapon_Delay_Multiplier>
-    </HardPoint>
+	</HardPoint>
 
 </HardPoints>
