@@ -2169,7 +2169,7 @@
    	</HardPoint>
 
    	<HardPoint Name="HP_Mini_Carrack_Weapon_03">
-		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>
 

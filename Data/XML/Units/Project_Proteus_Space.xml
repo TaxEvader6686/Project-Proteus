@@ -2681,7 +2681,6 @@
 		<Targeting_Priority_Set>AntiBomber</Targeting_Priority_Set>
 		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
 
-		<MovementClass>Space</MovementClass>
 		<Space_Layer> Corvette </Space_Layer>
 		<Layer_Z_Adjust>-180.0</Layer_Z_Adjust>
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
@@ -2917,7 +2916,7 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Planets/>
 		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
 		AI_Category_Dummy | Non_Capital_Category_Dummy
 		</Required_Special_Structures>
 		<Lua_Script>GenericGameObject</Lua_Script>
@@ -3476,7 +3475,7 @@
 		<Space_Override_Population_Value/>
 
 		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
-		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, LURE, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, LURE, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
 
 		<HardPoints> 
 		HP_SHC_SF_Turbo_01,
@@ -6623,7 +6622,7 @@
 		</Encyclopedia_Text>
 		
 		<Mass>0.999</Mass>
-		<Max_Speed>4,2</Max_Speed>
+		<Max_Speed>4.2</Max_Speed>
 		<Max_Thrust>1.5</Max_Thrust>
 		<OverrideAcceleration>0.175</OverrideAcceleration>
 		<OverrideDeceleration>0.35</OverrideDeceleration>
@@ -6659,8 +6658,6 @@
 		Hutt_Shipyard_Level_Two | Hutt_Shipyard_Level_Three | Hutt_Shipyard_Level_Four,
 		AI_Category_Dummy | Heavy_Frigate_Category_Dummy
 		</Required_Special_Structures>
-		
-		<Max_Speed>4.2</Max_Speed>
 		
 		<CategoryMask>Frigate | AntiCapital | AntiFrigate</CategoryMask>
 
@@ -7771,8 +7768,8 @@
 		<Build_Time_Seconds>35</Build_Time_Seconds>
 		<Slice_Cost_Credits/>
 		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four
-		AI_Category_Dummy | Heavy_Frigate_Category_Dummy,
+		Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Heavy_Frigate_Category_Dummy
 		</Required_Special_Structures>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
@@ -8466,7 +8463,6 @@
 		<Build_Time_Seconds>80</Build_Time_Seconds>
 
 		<Slice_Cost_Credits>400</Slice_Cost_Credits>
-		<Required_Special_Structures/>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Build_Initially_Locked>No</Build_Initially_Locked>
@@ -9094,7 +9090,6 @@
 		<Build_Cost_Credits>4500</Build_Cost_Credits>
 		<Build_Time_Seconds>56</Build_Time_Seconds>
 		<Slice_Cost_Credits/>
-		<Required_Special_Structures/>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Build_Initially_Locked>no</Build_Initially_Locked>
@@ -10414,8 +10409,8 @@
 		<Build_Time_Seconds>135</Build_Time_Seconds>
 		<Slice_Cost_Credits/>
 		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
-		AI_Category_Dummy | Capital_Category_Dummy
+		Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Dreadnought_Category_Dummy
 		</Required_Special_Structures>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
@@ -10462,11 +10457,6 @@
 		HP_Procurator_Proton06
 
 		</HardPoints>
-
-		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_Four,
-		AI_Category_Dummy | Dreadnought_Category_Dummy
-		</Required_Special_Structures>
 
 		<Required_Planets/>
 
@@ -10661,7 +10651,7 @@
 
 		<HardPoints>
 			HP_Procurator_Turbo01, HP_Procurator_Turbo02, HP_Procurator_Turbo03, HP_Procurator_Turbo04, HP_Procurator_Turbo05, HP_Procurator_Turbo06, HP_Procurator_Turbo07, HP_Procurator_Turbo08,
-			HP_Procurator_Turbo09, HP_Procurator_Turbo10, HP_Procurator_Turbo11, HP_Procurator_Turbo12, HP_Procurator_Turbo13, HP_Procurator_Turbo14, HP_Procurator_Turbo15, HP_Procurator_Turbo16, HP_Procurator_Turbo17 HP_Procurator_Turbo18, HP_Procurator_Turbo19, HP_Procurator_Turbo20, HP_Procurator_Turbo21, HP_Procurator_Turbo22,
+			HP_Procurator_Turbo09, HP_Procurator_Turbo10, HP_Procurator_Turbo11, HP_Procurator_Turbo12, HP_Procurator_Turbo13, HP_Procurator_Turbo14, HP_Procurator_Turbo15, HP_Procurator_Turbo16, HP_Procurator_Turbo17, HP_Procurator_Turbo18, HP_Procurator_Turbo19, HP_Procurator_Turbo20, HP_Procurator_Turbo21, HP_Procurator_Turbo22,
 			HP_Procurator_Proton01, HP_Procurator_Proton02, HP_Procurator_Proton03, HP_Procurator_Proton04, HP_Procurator_Proton05, HP_Procurator_Proton06, 
 			HP_Procurator_Hangar, HP_Procurator_Engine01, HP_Procurator_Engine02
 		</HardPoints>

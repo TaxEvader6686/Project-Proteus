@@ -210,7 +210,7 @@
 		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
-		<Build_Initially_Locked>no</Build_Initially_Locked>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 		<Tactical_Build_Cost_Multiplayer>450</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>11</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -255,7 +255,6 @@
 		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
 
 		<Hyperspace>yes</Hyperspace>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -371,7 +370,7 @@
 		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
-		<Build_Initially_Locked>no</Build_Initially_Locked>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 		<Tactical_Build_Cost_Multiplayer>450</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>11</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -431,7 +430,6 @@
 		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
 
 		<Hyperspace>yes</Hyperspace>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -559,7 +557,7 @@
 		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
-		<Build_Initially_Locked>no</Build_Initially_Locked>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 		<Tactical_Build_Cost_Multiplayer>450</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>11</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -596,7 +594,6 @@
 		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
 
 		<Hyperspace>yes</Hyperspace>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -3624,7 +3621,7 @@
 
 	<Container Name="TIE_Avenger_Bomber_Squadron_Double_Container">
 		<Variant_Of_Existing_Type>TIE_Avenger_Squadron_Double_Container</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_TIE_AVENGER_SQUADRON2</Text_ID>
+		<Text_ID>TEXT_TIE_AVENGER_BOMBER_SQUADRON2</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_TIE_AVENGER_BOMBER
@@ -3794,7 +3791,7 @@
 
 	<Container Name="TIE_gt_Torps_Squadron_Half_Container">
 		<Variant_Of_Existing_Type>TIE_gt_Squadron_Half_Container</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_TIE_GT_SQUADRON_HALF</Text_ID>
+		<Text_ID>TEXT_TIE_GT_TORPS_SQUADRON_HALF</Text_ID>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_TIE_GT_TORPS
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
@@ -4682,9 +4679,6 @@
 		<Build_Cost_Credits>30</Build_Cost_Credits>
 		<Build_Time_Seconds>5</Build_Time_Seconds>
 		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
-		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
-		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
-		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
 		<SFXEvent_Fire>Unit_X_Wing_Fire</SFXEvent_Fire>
 		<Custom_Footprint_Radius> 15.0 </Custom_Footprint_Radius>
 
@@ -6525,17 +6519,6 @@
 		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_Tie_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
 		<Remove_Upon_Death>true</Remove_Upon_Death>
 
-		<SFXEvent_Select> Unit_Select_Tie_Defender </SFXEvent_Select>
-		<SFXEvent_Move> Unit_Move_Tie_Defender </SFXEvent_Move>
-		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Tie_Defender</SFXEvent_Fleet_Move>
-		<SFXEvent_Attack> Unit_Attack_Tie_Defender </SFXEvent_Attack>
-		<SFXEvent_Guard> Unit_Guard_Tie_Defender </SFXEvent_Guard>
-		<SFXEvent_Move_Into_Asteroid_Field> Unit_Asteroids_Tie_Defender </SFXEvent_Move_Into_Asteroid_Field>
-		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Tie_Defender </SFXEvent_Move_Into_Nebula>
-		<SFXEvent_Enemy_Damaged_Health_Low_Warning/>
-		<SFXEvent_Enemy_Damaged_Health_Critical_Warning/>
-		<SFXEvent_Health_Low_Warning/>
-		<SFXEvent_Health_Critical_Warning/>
 
 		<SFXEvent_Select> Unit_Select_Pirate_Fighter </SFXEvent_Select>
 		<SFXEvent_Move> Unit_Move_Pirate_Fighter </SFXEvent_Move>
@@ -6613,11 +6596,11 @@
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_IXIYEN_FIGHTER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_STATBLOCK_IXIYEN_SQUADRON
-		TEXT_STATBLOCK_IXIYEN_BASE 
-		TEXT_STATBLOCK_IXIYEN_MOVE
-		TEXT_STATBLOCK_IXIYEN_WEAP1
-		TEXT_STATBLOCK_IXIYEN_WEAP2
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE 
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP2
 		</Encyclopedia_Text>
 		<Icon_Name>I_BUTTON_IXIYEN_FIGHTER_ONE.TGA</Icon_Name>
 
@@ -6698,15 +6681,15 @@
 
 	<Container Name="Ixiyen_Fighter_Squadron_Container">
 		<Text_ID>TEXT_IXIYEN_FIGHTER_SQUADRON</Text_ID>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTERHEAVY </Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_IXIYEN_FIGHTER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_STATBLOCK_IXIYEN_SQUADRON
-		TEXT_STATBLOCK_IXIYEN_BASE 
-		TEXT_STATBLOCK_IXIYEN_MOVE
-		TEXT_STATBLOCK_IXIYEN_WEAP1
-		TEXT_STATBLOCK_IXIYEN_WEAP2
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE 
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP2
 		</Encyclopedia_Text>
 		<Icon_Name>I_BUTTON_IXIYEN_FIGHTER_ONE.TGA</Icon_Name>
 
@@ -6770,11 +6753,11 @@
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_IXIYEN_FIGHTER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_STATBLOCK_IXIYEN_SQUADRON_DOUBLE
-		TEXT_STATBLOCK_IXIYEN_BASE 
-		TEXT_STATBLOCK_IXIYEN_MOVE
-		TEXT_STATBLOCK_IXIYEN_WEAP1
-		TEXT_STATBLOCK_IXIYEN_WEAP2
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE 
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP2
 		</Encyclopedia_Text>
 		<Icon_Name> I_BUTTON_IXIYEN_FIGHTER_TWO.TGA </Icon_Name>
 
@@ -6873,7 +6856,7 @@
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_IXIYEN_FIGHTER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_STATBLOCK_IXIYEN_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_DOUBLE
 		TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE 
 		TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE
 		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1
@@ -7033,7 +7016,7 @@
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_IXIYEN_FIGHTER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_HALF
 		TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE 
 		TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE
 		TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1
@@ -7622,7 +7605,6 @@
 		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
 		
 		<Death_Explosions>Tiny_Explosion_Space</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Y_Wing_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
 
@@ -8289,7 +8271,6 @@
 		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
 		
 		<Death_Explosions>Tiny_Explosion_Space</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Y_Wing_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
 		
@@ -8377,7 +8358,7 @@
 		TEXT_STATBLOCK_YV929_WEAP4
 		</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNBOAT </Encyclopedia_Unit_Class>
-		<Icon_Name>I_BUTTON_YV929_FIGHTER.TGA</Icon_Name>
+		<Icon_Name>I_BUTTON_YV929_FIGHTER_ONE.TGA</Icon_Name>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
@@ -9779,6 +9760,7 @@
 		<Squadron_Offsets>20.0,0.0,15.0</Squadron_Offsets>
 		<Squadron_Offsets>20.0,0.0,5.0</Squadron_Offsets>
 		<Squadron_Offsets>20.0,0.0,-5.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,0.0,-15.0</Squadron_Offsets>		
 		<Squadron_Offsets>-20.0,30.0,15.0</Squadron_Offsets>
 		<Squadron_Offsets>-20.0,30.0,5.0</Squadron_Offsets>
 		<Squadron_Offsets>-20.0,30.0,-5.0</Squadron_Offsets>
@@ -10048,8 +10030,8 @@
 		<Icon_Name>i_button_belbullab23_two.tga</Icon_Name>
 
 		<!-- Same as unit -->
-		<Max_Speed>7.05</Max_Speed>
-		<Min_Speed>1.79</Min_Speed>
+		<Max_Speed>6.8</Max_Speed>
+		<Min_Speed>1.81</Min_Speed>
 	</Container>
 
 	<Squadron Name="Belbullab23_Squadron_Half">
@@ -10060,8 +10042,8 @@
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
 		TEXT_STATBLOCK_BELBULLAB23_SQUADRON_HALF
 		TEXT_STATBLOCK_BELBULLAB22_BASE 
-		TEXT_STATBLOCK_BELBULLAB22_MOVE
-		TEXT_STATBLOCK_BELBULLAB22_WEAP1
+		TEXT_STATBLOCK_BELBULLAB23_MOVE
+		TEXT_STATBLOCK_BELBULLAB23_WEAP1
 		</Encyclopedia_Text>
 		<Icon_Name>i_button_belbullab23_half.tga</Icon_Name>
 
@@ -10083,8 +10065,8 @@
 		<Icon_Name>i_button_belbullab23_half.tga</Icon_Name>
 
 		<!-- Same as unit -->
-		<Max_Speed>7.05</Max_Speed>
-		<Min_Speed>1.79</Min_Speed>
+		<Max_Speed>6.8</Max_Speed>
+		<Min_Speed>1.81</Min_Speed>
 	</Container>
 
 	<SpaceUnit Name="Belbullab24">
@@ -11134,7 +11116,6 @@
 		<Hyperspace_Speed>0</Hyperspace_Speed>
 		<MoveAttackWhileStopped>True</MoveAttackWhileStopped>
 
-		<Shield_Armor_Type/>
 		<Shield_Points>3</Shield_Points>
 		<Shield_Refresh_Rate>0.15</Shield_Refresh_Rate>
 		<Armor_Type> ArmourS_Fighter </Armor_Type>
@@ -12027,7 +12008,6 @@
 		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
 		
 		<Death_Explosions>Tiny_Explosion_Space</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Y_Wing_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
 		
@@ -12679,7 +12659,6 @@
 		<Space_FOW_Reveal_Range>600.0</Space_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>500.0</Targeting_Max_Attack_Distance>
 		<Death_Explosions>Tiny_Explosion_Space</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Y_Wing_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
 
@@ -12787,10 +12766,10 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures>Non_Capital_Category_Dummy</Required_Special_Structures>
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
-		<Create_Team_Type>VCX_820_Squadron_Container</Create_Team_Type>
-		<Squadron_Units>VCX_820, VCX_820, VCX_820, VCX_820</Squadron_Units>
-		<Squadron_Units>VCX_820, VCX_820, VCX_820, VCX_820</Squadron_Units>
-		<Squadron_Units>VCX_820, VCX_820, VCX_820, VCX_820</Squadron_Units>
+		<Create_Team_Type>Theta_Assault_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>Theta_Assault_Shuttle, Theta_Assault_Shuttle, Theta_Assault_Shuttle, Theta_Assault_Shuttle</Squadron_Units>
+		<Squadron_Units>Theta_Assault_Shuttle, Theta_Assault_Shuttle, Theta_Assault_Shuttle, Theta_Assault_Shuttle</Squadron_Units>
+		<Squadron_Units>Theta_Assault_Shuttle, Theta_Assault_Shuttle, Theta_Assault_Shuttle, Theta_Assault_Shuttle</Squadron_Units>
 		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
@@ -12858,7 +12837,7 @@
 		
 		<!-- Same as unit -->
 		<Max_Speed>6.67</Max_Speed>
-		<Min_Speed>1.2</Min_Speed>
+		<Min_Speed>1.71</Min_Speed>
 		
 		<MovementClass>Space</MovementClass>
 		
@@ -13035,7 +13014,7 @@
 		
 		<!-- Same as unit -->
 		<Max_Speed>6.67</Max_Speed>
-		<Min_Speed>1.20</Min_Speed>
+		<Min_Speed>1.71</Min_Speed>
 		
 		<MovementClass>Space</MovementClass>
 		
@@ -13102,7 +13081,7 @@
 	</Container>
 
 	<Squadron Name="Theta_Assault_Squadron_Half">
-		<Text_ID>TEXT_VCX820_SQUADRON_HALF</Text_ID>
+		<Text_ID>TEXT_THETA_ASSAULT_SHUTTLE_SQUADRON_HALF</Text_ID>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_THETA_ASSAULT_SHUTTLE
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
@@ -13203,7 +13182,7 @@
 		
 		<!-- Same as unit -->
 		<Max_Speed>6.67</Max_Speed>
-		<Min_Speed>1.20</Min_Speed>
+		<Min_Speed>1.71</Min_Speed>
 		
 		<MovementClass>Space</MovementClass>
 		
@@ -13696,7 +13675,7 @@
 		TEXT_TOOLTIP_V_WING_ELITE_GUARD 
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_V_WING_ELITE_GUARD_SQUADRON_HALF
-		TEXT_STATBLOCK_V_WING_BASE
+		TEXT_STATBLOCK_V_WING_ELITE_GUARD_BASE
 		TEXT_STATBLOCK_V_WING_MOVE 
 		TEXT_STATBLOCK_V_WING_WEAP1
 		TEXT_STATBLOCK_V_WING_ELITE_GUARD_WEAP2
@@ -17110,6 +17089,7 @@
 		TEXT_STATBLOCK_SITH_BOMBER_MOVE
 		TEXT_STATBLOCK_SITH_BOMBER_WEAP1
 		TEXT_STATBLOCK_SITH_BOMBER_WEAP2
+		TEXT_STATBLOCK_SITH_BOMBER_WEAP3		
 		</Encyclopedia_Text>
 		<Icon_Name>i_button_SITH_BOMBER_ONE.tga</Icon_Name>
 
@@ -17602,7 +17582,7 @@
 	</Container>
 
 	<SpaceUnit Name="Porax_Fighter">
-		<Text_ID>TEXT_UNIT_BELBULLAB22</Text_ID>
+		<Text_ID>TEXT_UNIT_PORAX</Text_ID>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FIGHTER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_PORAX
@@ -17777,6 +17757,7 @@
 	</SpaceUnit>
 
 	<SpaceUnit Name="Porax_Bomber">
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER</Text_ID>
 		<Variant_Of_Existing_Type>Porax_Fighter</Variant_Of_Existing_Type>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>
@@ -17788,9 +17769,9 @@
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3
 		</Encyclopedia_Text>
-		<Icon_Name>I_BUTTON_PORAX_BOMBER</Icon_Name>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER.tga</Icon_Name>
 		
-				<No_Colorization_Color/>
+		<No_Colorization_Color/>
 		<Scale_Factor>1</Scale_Factor>
 		<Select_Box_Scale>20</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-1</Select_Box_Z_Adjust>
@@ -17996,10 +17977,10 @@
 
 		<Max_Squad_Size>12</Max_Squad_Size>
 		<Create_Team_Type>Porax_Squadron_Container</Create_Team_Type>
-		<Squadron_Units>Porax, Porax, Porax</Squadron_Units>
-		<Squadron_Units>Porax, Porax, Porax</Squadron_Units>
-		<Squadron_Units>Porax, Porax, Porax</Squadron_Units>
-		<Squadron_Units>Porax, Porax, Porax</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
 		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>50.0,10.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>50.0,-10.0,0.0</Squadron_Offsets>
@@ -18047,7 +18028,7 @@
 
 		<!-- Same as unit -->
 		<Max_Speed>6.95</Max_Speed>
-		<Min_Speed>1.24</Min_Speed>
+		<Min_Speed>1.79</Min_Speed>
 
 		<MovementClass>Space</MovementClass>
 
@@ -18155,10 +18136,10 @@
 
 		<Max_Squad_Size> 24 </Max_Squad_Size>
 		<Create_Team_Type>Porax_Squadron_Double_Container</Create_Team_Type>
-		<Squadron_Units>Porax, Porax, Porax, Porax, Porax, Porax</Squadron_Units>
-		<Squadron_Units>Porax, Porax, Porax, Porax, Porax, Porax</Squadron_Units>
-		<Squadron_Units>Porax, Porax, Porax, Porax, Porax, Porax</Squadron_Units>
-		<Squadron_Units>Porax, Porax, Porax, Porax, Porax, Porax</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
 		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
@@ -18218,7 +18199,7 @@
 
 		<!-- Same as unit -->
 		<Max_Speed>6.95</Max_Speed>
-		<Min_Speed>1.24</Min_Speed>
+		<Min_Speed>1.79</Min_Speed>
 
 		<MovementClass>Space</MovementClass>
 
@@ -18337,8 +18318,8 @@
 
 		<Max_Squad_Size> 6 </Max_Squad_Size>
 		<Create_Team_Type>PORAX_Squadron_Half_Container</Create_Team_Type>
-		<Squadron_Units>PORAX, PORAX, PORAX</Squadron_Units>
-		<Squadron_Units>PORAX, PORAX, PORAX</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
+		<Squadron_Units>Porax_Fighter, Porax_Fighter, Porax_Fighter</Squadron_Units>
 		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>55.0,10.0,0.0</Squadron_Offsets>
 		<Squadron_Offsets>0.0,-30.0,0.0</Squadron_Offsets>
@@ -18378,8 +18359,8 @@
 		<Icon_Name>I_BUTTON_PORAX_HALF.tga</Icon_Name>
 
 		<!-- Same as unit -->
-		<Max_Speed>6.45</Max_Speed>
-		<Min_Speed>1.24</Min_Speed>
+		<Max_Speed>6.95</Max_Speed>
+		<Min_Speed>1.79</Min_Speed>
 
 		<MovementClass>Space</MovementClass>
 
@@ -18425,15 +18406,17 @@
 		</Unit_Abilities_Data>
 	</Container>
 
-		<Squadron Name="Porax_Bomber_Squadron">
+	<Squadron Name="Porax_Bomber_Squadron">
 		<Variant_Of_Existing_Type>Porax_Squadron</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Is_Bomber>Yes</Is_Bomber>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>		
 		<Encyclopedia_Text>
-		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_PORAX_BOMBER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_PORAX_SQUADRON
 		TEXT_STATBLOCK_PORAX_BASE
-		TEXT_STATBLOCK_PORAX_BOMBERK_MOVE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
 		TEXT_STATBLOCK_PORAX_WEAP1
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3
@@ -18443,18 +18426,20 @@
 		<Create_Team_Type>Porax_Bomber_Squadron_Container</Create_Team_Type>
 		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
 		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
-		<Squadron_Units>Porax_Bomber, Porax__Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
+		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
 	</Squadron>
 
 	<Container Name="Porax_Bomber_Squadron_Container">
+		<CategoryMask> Bomber | AntiCapital </CategoryMask>		
 		<Variant_Of_Existing_Type>Porax_Squadron_Container</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_UNIT_PORAX_SQUADRON</Text_ID>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>			
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_PORAX_BOMBER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_PORAX_SQUADRON
 		TEXT_STATBLOCK_PORAX_BASE
-		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
 		TEXT_STATBLOCK_PORAX_WEAP1
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3
@@ -18463,14 +18448,16 @@
 
 		<!-- Same as unit -->
 		<Max_Speed>6.45</Max_Speed>
-		<Min_Speed>2.85</Min_Speed>
+		<Min_Speed>3.6</Min_Speed>
 	</Container>
 
 	<Squadron Name="Porax_Bomber_Squadron_Double">
+		<Is_Bomber>Yes</Is_Bomber>		
 		<Variant_Of_Existing_Type>Porax_Squadron_Double</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>			
 		<Encyclopedia_Text>
-		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_PORAX_BOMBER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE
 		TEXT_STATBLOCK_PORAX_BASE
@@ -18479,7 +18466,7 @@
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3
 		</Encyclopedia_Text>
-		<Icon_Name>I_BUTTON_PORAX_BOMBER_TWO_TWO.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_TWO.tga</Icon_Name>
 
 		<Create_Team_Type>Porax_Bomber_Squadron_Double_Container</Create_Team_Type>
 		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
@@ -18491,53 +18478,59 @@
 	</Squadron>
 
 	<Container Name="Porax_Bomber_Squadron_Double_Container">
+		<CategoryMask> Bomber | AntiCapital </CategoryMask>		
 		<Variant_Of_Existing_Type>Porax_Squadron_Double_Container</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_UNIT_PORAX_SQUADRON2</Text_ID>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>			
 		<Encyclopedia_Text>
-		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_PORAX_BOMBER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_PORAX_SQUADRON_DOUBLE
 		TEXT_STATBLOCK_PORAX_BASE
-		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
 		TEXT_STATBLOCK_PORAX_WEAP1
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3
 		</Encyclopedia_Text>
-		<Icon_Name>I_BUTTON_PORAX_BOMBER_TWO_TWO.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_TWO.tga</Icon_Name>
 
 		<!-- Same as unit -->
 		<Max_Speed>6.45</Max_Speed>
-		<Min_Speed>2.85</Min_Speed>
+		<Min_Speed>3.6</Min_Speed>
 	</Container>
 
 	<Squadron Name="Porax_Bomber_Squadron_Half">
+		<Is_Bomber>Yes</Is_Bomber>		
 		<Variant_Of_Existing_Type>Porax_Squadron_Half</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>			
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_PORAX_BOMBER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_PORAX_SQUADRON_HALF
 		TEXT_STATBLOCK_PORAX_BASE
-		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
 		TEXT_STATBLOCK_PORAX_WEAP1
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3 
 		</Encyclopedia_Text>
-		<Icon_Name>I_BUTTON_PORAX_HALF.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_PORAX_BOMBER_HALF.tga</Icon_Name>
 
 		<Create_Team_Type>Porax_Bomber_Squadron_Half_Container</Create_Team_Type>
 		<Squadron_Units>Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber, Porax_Bomber</Squadron_Units>
 	</Squadron>
 
 	<Container Name="Porax_Bomber_Squadron_Half_Container">
+		<CategoryMask> Bomber | AntiCapital </CategoryMask>	
 		<Variant_Of_Existing_Type>Porax_Squadron_Half_Container</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_UNIT_PORAX_SQUADRON_HALF</Text_ID>
+		<Text_ID>TEXT_UNIT_PORAX_BOMBER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_BOMBER</Encyclopedia_Unit_Class>			
 		<Encyclopedia_Text>
-		TEXT_TOOLTIP_PORAX
+		TEXT_TOOLTIP_PORAX_BOMBER
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_STATBLOCK_PORAX_SQUADRON_HALF
 		TEXT_STATBLOCK_PORAX_BASE
-		TEXT_STATBLOCK_PORAX_MOVE
+		TEXT_STATBLOCK_PORAX_BOMBER_MOVE
 		TEXT_STATBLOCK_PORAX_WEAP1
 		TEXT_STATBLOCK_PORAX_WEAP2
 		TEXT_STATBLOCK_PORAX_WEAP3 
@@ -18546,7 +18539,7 @@
 
 		<!-- Same as unit -->
 		<Max_Speed>6.54</Max_Speed>
-		<Min_Speed>2.85</Min_Speed>
+		<Min_Speed>3.6</Min_Speed>
 	</Container>
 
 </Project_Proteus_Fighters>

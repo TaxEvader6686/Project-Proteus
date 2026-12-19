@@ -253,7 +253,7 @@ TEXT_HERO_KANTOS,Kantos
 TEXT_HERO_KASTOR,Kastor
 TEXT_HERO_KILE_HANNAD,Kile Hannad
 TEXT_HERO_KLEMP,Klemp
-TEXT_HERO_LEZNER,Director Lezner
+TEXT_HERO_LEZNER,Director Lenzer
 TEXT_HERO_MAHKKAR,Mahk'Kar
 TEXT_HERO_MALLAT,Zeven Mallat
 TEXT_HERO_MERILI,Merili
@@ -478,12 +478,12 @@ TEXT_STATBLOCK_HSSISSK_Z95_WEAP2,1x Fighter Flechette Slugthrower: 2 / 2.5s / 1.
 TEXT_STATBLOCK_IRAN_RYAD_TIE_DEFENDER_BASE,Health: 180 | Shields: 240
 TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE,Health: 20 | Shields: 20
 TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE,Speed: 6.46 | Maneuverability: 5.5
+TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE,Speed: 6.46 | Maneuverability: 5.5
+TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON,Squadron: 12x Ixiyen Fighter
+TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_DOUBLE,Squadron: 24x Ixiyen Fighter
 TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_HALF,Squadron: 6x Ixiyen Fighter
 TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1,2x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP2,1x Fighter Proton Torpedo: 1 / 60.0s / 1.4km
-TEXT_STATBLOCK_IXIYEN_MOVE,Speed: 6.46 | Maneuverability: 5.5
-TEXT_STATBLOCK_IXIYEN_SQUADRON,Squadron: 12x Ixiyen Fighter
-TEXT_STATBLOCK_IXIYEN_SQUADRON_DOUBLE,Squadron: 24x Ixiyen Fighter
 TEXT_STATBLOCK_KIHRAXZ_BASE,Health: 10 | Shields: 2
 TEXT_STATBLOCK_KIHRAXZ_MOVE,Speed: 7.5 | Maneuverability: 5.0
 TEXT_STATBLOCK_KIHRAXZ_WEAP1,1x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
@@ -785,6 +785,7 @@ TEXT_TOOLTIP_1L_TANK_AV_COMPANY,Company: 4x Imperial-class 1-L Assault Tank
 TEXT_TOOLTIP_1L_TANK_AV_WEAP1,1x AV Blaster Cannon: 1 / 1.0s / 400m
 TEXT_TOOLTIP_1L_TANK_AV_WEAP1,1x AV Blaster Cannon: 1 / 1.0s / 400m
 TEXT_TOOLTIP_A6_PROTOTYPE,A prototype of the A6 Juggernaut, it is rather well armed and armored than its predecessor, the A5 Juggernaut. Though stripped down version of the final product, it is still capable of handling large enemies on its own.
+TEXT_TOOLTIP_A6_PROTOTYPE_COMPANY,Company: 1x A6 Protoype Juggernaut
 TEXT_TOOLTIP_A6_PROTOTYPE_HEALTH,Health: 1300 (Heavy Vehicle)
 TEXT_TOOLTIP_A6_PROTOTYPE_INFANTRY_HEAL,1x Infantry Healing: 3 / 1.0s / 160m
 TEXT_TOOLTIP_A6_PROTOTYPE_WEAP1,1x Heavy AV Blaster Cannon: 3 / 2.0s / 480m

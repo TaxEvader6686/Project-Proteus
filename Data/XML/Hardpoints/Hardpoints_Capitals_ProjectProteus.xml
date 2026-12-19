@@ -1477,55 +1477,6 @@
 		<Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
 	</HardPoint>
 	
-<!-- Procurator -->
-
-	<HardPoint Name="HP_Procurator_Hangar">
-		<Type> HARD_POINT_FIGHTER_BAY </Type>
-		<Is_Targetable>Yes</Is_Targetable>
-		<Is_Destroyable>Yes</Is_Destroyable>
-		<Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
-		<Health>420.0</Health>
-
-		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>  <!-- STUBBED PLACEHOLDER -->
-		<Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED PLACEHOLDER -->
-
-		<Attachment_Bone>HANGAR</Attachment_Bone>
-		<Collision_Mesh>HANGAR</Collision_Mesh>
-		<Damage_Particles>HANGAR</Damage_Particles>
-	</HardPoint>
-
-	<HardPoint Name="HP_Procurator_Engine01">
-		<Type> HARD_POINT_ENGINE </Type>
-		<Is_Targetable>Yes</Is_Targetable>
-		<Is_Destroyable>Yes</Is_Destroyable>
-		<Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
-		<Health>420.0</Health>
-
-		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
-		<Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
-
-		<Model_To_Attach />
-		<Attachment_Bone>ENGINE01</Attachment_Bone> <!-- This is an attachment bone for the HUD reticle centering, even though no model is attached -->
-		<Collision_Mesh>ENGINE01</Collision_Mesh>
-		<Damage_Particles>ENGINE01</Damage_Particles>
-	</HardPoint>
-
-	<HardPoint Name="HP_Procurator_Engine02">
-		<Type> HARD_POINT_ENGINE </Type>
-		<Is_Targetable>Yes</Is_Targetable>
-		<Is_Destroyable>Yes</Is_Destroyable>
-		<Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
-		<Health>420.0</Health>
-
-		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
-		<Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
-
-		<Model_To_Attach />
-		<Attachment_Bone>ENGINE02</Attachment_Bone> <!-- This is an attachment bone for the HUD reticle centering, even though no model is attached -->
-		<Collision_Mesh>ENGINE02</Collision_Mesh>
-		<Damage_Particles>ENGINE02</Damage_Particles>
-	</HardPoint>
-	
 <!-- Praetor One -->
 	
 	<HardPoint Name="HP_Praetor_One_QHTL_01">
@@ -13094,7 +13045,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13126,7 +13077,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13158,7 +13109,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13190,7 +13141,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13222,7 +13173,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13254,7 +13205,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13286,7 +13237,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13318,7 +13269,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13350,7 +13301,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13382,7 +13333,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13414,7 +13365,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13446,7 +13397,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13478,7 +13429,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13510,7 +13461,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13542,7 +13493,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13574,7 +13525,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13606,7 +13557,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13638,7 +13589,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13670,7 +13621,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13702,7 +13653,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13734,7 +13685,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13766,7 +13717,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13798,7 +13749,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13830,7 +13781,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -13862,7 +13813,7 @@
         <Type> HARD_POINT_WEAPON_MISSILE </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Tooltip_Text>TEXT_WEAPON_A_MISSILE_TROUT</Tooltip_Text>
+        <Tooltip_Text>TEXT_WEAPON_A_MISSILETROUT</Tooltip_Text>
         <Health>655.0</Health>
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
@@ -14480,7 +14431,7 @@
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Sextuple_Light</Fire_Projectile_Type>
 		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
-		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>2</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>2550.0</Fire_Range_Distance>
@@ -14520,7 +14471,7 @@
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Sextuple_Light</Fire_Projectile_Type>
 		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
-		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>2</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>2550.0</Fire_Range_Distance>
@@ -14560,7 +14511,7 @@
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Sextuple_Light</Fire_Projectile_Type>
 		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
-		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>2</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>2550.0</Fire_Range_Distance>
@@ -14600,7 +14551,7 @@
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Sextuple_Light</Fire_Projectile_Type>
 		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
-		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>2</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>2550.0</Fire_Range_Distance>
