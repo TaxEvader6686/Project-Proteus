@@ -3,6 +3,2201 @@
 	
 <!-- Light Frigate -->
 
+	<SpaceUnit Name="Beta_Shuttle">
+		<Text_ID>TEXT_UNIT_BETA_SHUTTLE</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<Space_Model_Name>EV_Gamma_Assault_Shuttle.ALO</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>0.5</Scale_Factor>
+		<Select_Box_Scale>60</Select_Box_Scale>
+		<Select_Box_Z_Adjust>0.0</Select_Box_Z_Adjust>
+		<Size_Value>40</Size_Value>
+
+		<Mass>0.9995</Mass>
+		<Max_Speed>4.5</Max_Speed>
+		<Max_Thrust>1</Max_Thrust>
+		<OverrideAcceleration>0.1</OverrideAcceleration>
+		<OverrideDeceleration>0.6</OverrideDeceleration>
+		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>6.0</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>3</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>32</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+		<Shield_Points>145</Shield_Points>
+		<Shield_Refresh_Rate>3.375</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Gunship </Armor_Type>
+		<Tactical_Health>175</Tactical_Health>
+
+		<Energy_Capacity>2000</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>23</AI_Combat_Power>
+		<Damage>20</Damage>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+		<Override_Bounty_SP>0</Override_Bounty_SP>
+		<Maintenance_Cost>8</Maintenance_Cost>
+
+		<Ship_Class>Fighter</Ship_Class>
+		<CategoryMask> Gunship | AntiFighter | AntiCorvette </CategoryMask>
+		<Ranking_In_Category/>
+		<Property_Flags/>
+		<Formation_Priority>1</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Create_Team>Yes</Create_Team>
+		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
+		<Squadron_Capacity>5</Squadron_Capacity>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>55</Build_Cost_Credits>
+		<Build_Time_Seconds>12</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>500</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Score_Cost_Credits> 1200</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior>SELECTABLE</Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, FIGHTER_LOCOMOTOR, TARGETING, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, AMBIENT_SFX, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+			HP_GammaBeta_Turbo_02, HP_GammaBeta_Turbo_03, HP_GammaBeta_Laser_04, HP_GammaBeta_Laser_05, HP_GammaBeta_LightConc
+		</HardPoints>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Target_Bones>Target_00</Target_Bones>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Medium_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>EHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>EHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_Gunboat</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Gunboat</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Gunboat</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Gunboat</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Gunboat</SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Gunboat </SFXEvent_Move_Into_Nebula>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+		
+		<SFXEvent_Ambient_Moving> Unit_Decimator_Fly_By </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 7 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Decimator_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<Death_SFXEvent_Start_Die>Unit_A_Wing_Death_SFX</Death_SFXEvent_Start_Die>
+		
+		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
+		<Spin_Away_On_Death_Chance>1.0</Spin_Away_On_Death_Chance>
+		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
+		<Spin_Away_On_Death_Explosion>Large_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_A_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>400.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>900.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFighter</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass>Space</MovementClass>
+
+		<Max_Lift>3</Max_Lift>
+		<Begin_Turn_Towards_Distance>450.0</Begin_Turn_Towards_Distance>
+		<Strafe_Distance>1000.0</Strafe_Distance>
+		<FormationOrder>2</FormationOrder>
+		<Death_Clone/>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gamma_Shuttle_A">
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<Space_Model_Name>EV_Gamma_Assault_Shuttle.ALO</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>0.5</Scale_Factor>
+		<Select_Box_Scale>60</Select_Box_Scale>
+		<Select_Box_Z_Adjust>0.0</Select_Box_Z_Adjust>
+		<Size_Value>40</Size_Value>
+
+		<Mass>0.9995</Mass>
+		<Max_Speed>6.5</Max_Speed>
+		<Max_Thrust>1</Max_Thrust>
+		<OverrideAcceleration>0.1</OverrideAcceleration>
+		<OverrideDeceleration>0.6</OverrideDeceleration>
+		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>6.0</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>3</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>32</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+		<Shield_Points>150</Shield_Points>
+		<Shield_Refresh_Rate>3.375</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Gunship </Armor_Type>
+		<Tactical_Health>175</Tactical_Health>
+
+		<Energy_Capacity>2000</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>23</AI_Combat_Power>
+		<Damage>20</Damage>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+		<Override_Bounty_SP>0</Override_Bounty_SP>
+		<Maintenance_Cost>8</Maintenance_Cost>
+
+		<Ship_Class>Fighter</Ship_Class>
+		<CategoryMask> Gunship | AntiFighter | </CategoryMask>
+		<Ranking_In_Category/>
+		<Property_Flags/>
+		<Formation_Priority>1</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Create_Team>Yes</Create_Team>
+		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
+		<Squadron_Capacity>5</Squadron_Capacity>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>55</Build_Cost_Credits>
+		<Build_Time_Seconds>12</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>500</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Score_Cost_Credits> 1200</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior>SELECTABLE</Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, FIGHTER_LOCOMOTOR, TARGETING, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, AMBIENT_SFX, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+			HP_GammaBeta_Laser_00, HP_GammaBeta_Laser_01, HP_GammaBeta_Laser_02, HP_GammaBeta_Laser_03, HP_GammaBeta_LightConc, HP_GammaBeta_Ion
+		</HardPoints>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Target_Bones>Target_00</Target_Bones>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Medium_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>EHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>EHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_Gunboat</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Gunboat</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Gunboat</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Gunboat</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Gunboat</SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Gunboat </SFXEvent_Move_Into_Nebula>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+		
+		<SFXEvent_Ambient_Moving> Unit_Decimator_Fly_By </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 7 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Decimator_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<Death_SFXEvent_Start_Die>Unit_A_Wing_Death_SFX</Death_SFXEvent_Start_Die>
+		
+		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
+		<Spin_Away_On_Death_Chance>1.0</Spin_Away_On_Death_Chance>
+		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
+		<Spin_Away_On_Death_Explosion>Large_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_A_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>400.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>900.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFighter</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass>Space</MovementClass>
+
+		<Max_Lift>3</Max_Lift>
+		<Begin_Turn_Towards_Distance>450.0</Begin_Turn_Towards_Distance>
+		<Strafe_Distance>1000.0</Strafe_Distance>
+		<FormationOrder>2</FormationOrder>
+		<Death_Clone/>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gamma_Shuttle_B">
+		<Variant_Of_Existing_Type> Gamma_Shuttle_A </Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEB</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEB
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+
+		<HardPoints>
+		HP_GammaBeta_Turbo_00, HP_GammaBeta_Turbo_01, HP_GammaBeta_Turbo_02, HP_GammaBeta_Turbo_03, HP_GammaBeta_AssConc, HP_GammaBeta_Ion
+		</HardPoints>
+
+		<CategoryMask> Gunship | AntiCorvette | AntiFighter </CategoryMask>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gamma_Personnel_Carrier">
+		<Variant_Of_Existing_Type> Gamma_Shuttle_A </Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_GAMMAPERSONNELCARRIER</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SHIELD
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		</Encyclopedia_Text>
+
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+		<Shield_Points>175</Shield_Points>
+		<Shield_Refresh_Rate>4.00</Shield_Refresh_Rate>
+		<Max_Speed>7.5</Max_Speed>
+		<Max_Thrust>1</Max_Thrust>
+
+		<HardPoints>
+		HP_GammaBeta_Laser_00, HP_GammaBeta_Laser_01, HP_GammaBeta_Laser_02, HP_GammaBeta_Laser_03
+		</HardPoints>
+
+		<CategoryMask> Gunship | AntiFighter </CategoryMask>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Beta_Torpedo_Boat">
+		<Variant_Of_Existing_Type> Beta_Shuttle </Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_BETASHUTTLE_TORPEDO</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_betatorpedo.tga</Icon_Name>
+
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+		<Shield_Points>125</Shield_Points>
+		<Shield_Refresh_Rate>3.00</Shield_Refresh_Rate>
+		<Max_Speed>3.5</Max_Speed>
+		<Max_Thrust>1</Max_Thrust>
+
+		<HardPoints>
+		HP_GammaBeta_Turbo_02, HP_GammaBeta_Turbo_03, HP_GammaBeta_Laser_04, HP_GammaBeta_Laser_05, HP_GammaBeta_LightConc, HP_GammaBeta_Torp
+		</HardPoints>
+
+		<CategoryMask> Gunship | AntiCorvette | AntiFighter </CategoryMask>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Beta_Shuttle_Group">
+		<Variant_Of_Existing_Type> Beta_Shuttle </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_BETA_SHUTTLE_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 7</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_GROUP
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>420</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>880</Build_Cost_Credits>
+		<Build_Time_Seconds>14</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- SURVIVAL -->
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gamma_Shuttle_A_Group">
+		<Variant_Of_Existing_Type> Gamma_Shuttle_A </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 7</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLE_GROUP
+		TEXT_TOOLTIP_GAMMASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>420</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>880</Build_Cost_Credits>
+		<Build_Time_Seconds>14</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- SURVIVAL -->
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gamma_Shuttle_B_Group">
+		<Variant_Of_Existing_Type> Gamma_Shuttle_B </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEB_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 7</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEB
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLE_GROUP
+		TEXT_TOOLTIP_GAMMASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>420</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>880</Build_Cost_Credits>
+		<Build_Time_Seconds>14</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- SURVIVAL -->
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gamma_Personnel_Carrier_Group">
+		<Variant_Of_Existing_Type> Gamma_Personnel_Carrier </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GAMMASPERSONNELCARRIER_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 7</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEB
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_GROUP
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_SHIELD
+		TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>420</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>880</Build_Cost_Credits>
+		<Build_Time_Seconds>14</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- SURVIVAL -->
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<Squadron Name="Beta_Shuttle_Squadron">
+
+		<Text_ID>TEXT_UNIT_BETA_SHUTTLE_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_beta_shuttle.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>69</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>160</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 5 </Max_Squad_Size>
+		<Create_Team_Type>Beta_Shuttle_Squadron_Container</Create_Team_Type>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Hyperspace>Yes</Hyperspace>
+		<Squadron_Units>Beta_Shuttle, Beta_Shuttle, Beta_Shuttle</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Beta_Shuttle_Squadron_Container">
+		<Text_ID>TEXT_UNIT_BETASHUTTLE_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_BETASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_BETASHUTTLE_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>4.5</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFighter | AntiCorvette </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>5</Max_Squad_Size>
+        <Squadron_Offsets>50.0,5.0,-10.0</Squadron_Offsets>
+        <Squadron_Offsets>-5.0,50.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>5.0,-50.0,0.0</Squadron_Offsets>
+
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
+	<Squadron Name="Gamma_Shuttle_A_Squadron">
+
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLEA_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_gamma_shuttle_a.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>69</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>160</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 3 </Max_Squad_Size>
+		<Create_Team_Type>Gamma_Shuttle_A_Squadron_Container</Create_Team_Type>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Hyperspace>Yes</Hyperspace>
+		<Squadron_Units>Gamma_Shuttle_A, Gamma_Shuttle_A, Gamma_Shuttle_A</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Gamma_Shuttle_A_Squadron_Container">
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLEA_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.5</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFighter </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>5</Max_Squad_Size>
+        <Squadron_Offsets>50.0,5.0,-10.0</Squadron_Offsets>
+        <Squadron_Offsets>-5.0,50.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>5.0,-50.0,0.0</Squadron_Offsets>
+
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
+	<Squadron Name="Gamma_Shuttle_B_Squadron">
+
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEB_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEB 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLEB_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_beta_shuttle.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>69</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>160</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 3 </Max_Squad_Size>
+		<Create_Team_Type>Gamma_Shuttle_B_Squadron_Container</Create_Team_Type>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Hyperspace>Yes</Hyperspace>
+		<Squadron_Units>Gamma_Shuttle_B, Gamma_Shuttle_B, Gamma_Shuttle_B</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Gamma_Shuttle_B_Squadron_Container">
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEB_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEB 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLEB_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP2
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>6.5</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFighter | Anticorvette </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>5</Max_Squad_Size>
+        <Squadron_Offsets>50.0,5.0,-10.0</Squadron_Offsets>
+        <Squadron_Offsets>-5.0,50.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>5.0,-50.0,0.0</Squadron_Offsets>
+
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
+	<Squadron Name="Gamma_Personnel_Carrier_Squadron">
+
+		<Text_ID>TEXT_UNIT_GAMMAPERSONNELCARRIER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLEA_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_beta_shuttle.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>69</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>160</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 4 </Max_Squad_Size>
+		<Create_Team_Type>Gamma_Personnel_Carrier_Squadron_Container</Create_Team_Type>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>-20.0,0.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Hyperspace>Yes</Hyperspace>
+		<Squadron_Units>Gamma_Personnel_Carrier, Gamma_Personnel_Carrier, Gamma_Personnel_Carrier, Gamma_Personnel_Carrier</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Gamma_Personnel_Carrier_Squadron_Container">
+		<Text_ID>TEXT_UNIT_GAMMAAPERSONNELCARRIER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLEA_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL 
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD 
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>7.5</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFighter </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>4</Max_Squad_Size>
+        <Squadron_Offsets>50.0,5.0,-10.0</Squadron_Offsets>
+        <Squadron_Offsets>-5.0,50.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>5.0,-50.0,0.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
+	<SpaceUnit Name="Beta_Torpedo_Boat_Group">
+		<Variant_Of_Existing_Type> Beta_Torpedo_Boat </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_BETASHUTTLE_TORPEDO_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 7</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_GROUP
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>420</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>880</Build_Cost_Credits>
+		<Build_Time_Seconds>14</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- SURVIVAL -->
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<Squadron Name="Beta_Torpedo_Boat_Squadron">
+
+		<Text_ID>TEXT_UNIT_BETASHUTTLE_TORPEDO_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_betatorpedo.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>69</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>160</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 3 </Max_Squad_Size>
+		<Create_Team_Type>Beta_Torpedo_Boat_Squadron_Container</Create_Team_Type>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Hyperspace>Yes</Hyperspace>
+		<Squadron_Units>Beta_Torpedo_Boat, Beta_Torpedo_Boat, Beta_Torpedo_Boat</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Beta_Torpedo_Boat_Squadron_Container">
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_betatorpedo.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>3.5</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFighter </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>3</Max_Squad_Size>
+        <Squadron_Offsets>50.0,5.0,-10.0</Squadron_Offsets>
+        <Squadron_Offsets>-5.0,50.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>5.0,-50.0,0.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
+	<SpaceUnit Name="Gozanti_Cruiser_Raider">
+		<Variant_Of_Existing_Type>Template_Gozanti_Cruiser</Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GOZANTI_CRUISER_RAIDER</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GOZANTI_CRUISER_HULL
+		TEXT_TOOLTIP_GOZANTI_CRUISER_SHIELD
+		TEXT_TOOLTIP_GOZANTI_CRUISER_MOVE
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_gozanti_raider.tga</Icon_Name>
+		<Space_FOW_Reveal_Range>25000.0</Space_FOW_Reveal_Range>
+
+		<HardPoints>
+			HP_Gozanti_Raider_00, HP_Gozanti_Raider_01, HP_Gozanti_Raider_02, HP_Gozanti_Raider_03, HP_Gozanti_Raider_04, HP_Gozanti_Raider_05
+		</HardPoints>
+
+		<AI_Combat_Power>34</AI_Combat_Power>
+
+		<CategoryMask> Gunship | AntiCorvette </CategoryMask>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gozanti_Cruiser_Raider_Group">
+		<Variant_Of_Existing_Type>Template_Gozanti_Cruiser_Group</Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GOZANTI_CRUISER_RAIDER_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 9</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_GROUP
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON
+		TEXT_TOOLTIP_GOZANTI_CRUISER_HULL
+		TEXT_TOOLTIP_GOZANTI_CRUISER_SHIELD
+		TEXT_TOOLTIP_GOZANTI_CRUISER_MOVE 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_gozanti_raider.tga</Icon_Name>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<AI_Combat_Power>540</AI_Combat_Power>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>1150</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+<!--		<Required_Special_Structures>
+		Pirate_Base,
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>-->
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		Pirate_Base,
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+
+		<!-- Survival -->
+		<Tactical_Build_Cost_Multiplayer>2300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+<!--Not sure why this was here, NightDragon-->
+<!--	<SpaceUnit Name="Gozanti_Cruiser_Raider_Proteus">
+		<Variant_Of_Existing_Type>Template_Gozanti_Cruiser_Group</Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GOZANTI_CRUISER_RAIDER_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 9</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_GROUP
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON
+		TEXT_TOOLTIP_GOZANTI_CRUISER_HULL
+		TEXT_TOOLTIP_GOZANTI_CRUISER_SHIELD
+		TEXT_TOOLTIP_GOZANTI_CRUISER_MOVE 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_gozanti_raider.tga</Icon_Name>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<AI_Combat_Power>540</AI_Combat_Power>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>1150</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+	</SpaceUnit>-->
+
+	<Squadron Name="Gozanti_Cruiser_Raider_Squadron">
+		<Variant_Of_Existing_Type>Template_Gozanti_Cruiser_Squadron</Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GOZANTI_CRUISER_RAIDER_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON
+		TEXT_TOOLTIP_GOZANTI_CRUISER_HULL
+		TEXT_TOOLTIP_GOZANTI_CRUISER_SHIELD
+		TEXT_TOOLTIP_GOZANTI_CRUISER_MOVE 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_gozanti_raider.tga</Icon_Name>
+
+		<Affiliation/>
+
+		<AI_Combat_Power>102</AI_Combat_Power>
+
+		<Max_Squad_Size> 3 </Max_Squad_Size>
+		<Create_Team_Type>Gozanti_Cruiser_Raider_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>Gozanti_Cruiser_Raider, Gozanti_Cruiser_Raider, Gozanti_Cruiser_Raider</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Gozanti_Cruiser_Raider_Squadron_Container">
+		<Variant_Of_Existing_Type>Gozanti_Cruiser_Squadron_Container</Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GOZANTI_CRUISER_RAIDER_SQUADRON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_SQUADRON
+		TEXT_TOOLTIP_GOZANTI_CRUISER_HULL
+		TEXT_TOOLTIP_GOZANTI_CRUISER_SHIELD
+		TEXT_TOOLTIP_GOZANTI_CRUISER_MOVE 
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP1
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP2
+		TEXT_TOOLTIP_GOZANTI_CRUISER_RAIDER_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_gozanti_raider.tga</Icon_Name>
+	</Container>
+
+	<SpaceUnit Name="Trimark_VII"> <!--Needs text and icons-->
+
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_vt49_decimator.tga</Icon_Name>
+
+		<Space_Model_Name>Tri_mark_VII.ALO</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>0.5</Scale_Factor>
+		<Select_Box_Scale>60</Select_Box_Scale>
+		<Select_Box_Z_Adjust>0.0</Select_Box_Z_Adjust>
+		<Size_Value>20</Size_Value>
+
+		<Mass>0.9995</Mass>
+		<Max_Speed>7.5</Max_Speed>
+		<Max_Thrust>1</Max_Thrust>
+		<OverrideAcceleration>0.1</OverrideAcceleration>
+		<OverrideDeceleration>0.6</OverrideDeceleration>
+		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>6.0</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>3</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>32</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+		<Shield_Points>150</Shield_Points>
+		<Shield_Refresh_Rate>3.375</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Gunship </Armor_Type>
+		<Tactical_Health>230</Tactical_Health>
+
+		<Energy_Capacity>2000</Energy_Capacity>
+		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>23</AI_Combat_Power>
+		<Damage>20</Damage>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+		<Override_Bounty_SP>0</Override_Bounty_SP>
+		<Maintenance_Cost>8</Maintenance_Cost>
+
+		<Ship_Class>Fighter</Ship_Class>
+		<CategoryMask> Gunship | AntiFighter | </CategoryMask>
+		<Ranking_In_Category/>
+		<Property_Flags/>
+		<Formation_Priority>1</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Create_Team>Yes</Create_Team>
+		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
+		<Squadron_Capacity>5</Squadron_Capacity>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>55</Build_Cost_Credits>
+		<Build_Time_Seconds>12</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures>AI_Category_Dummy | Non_Capital_Category_Dummy</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>500</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Score_Cost_Credits> 1200</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior>SELECTABLE</Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, FIGHTER_LOCOMOTOR, TARGETING, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, AMBIENT_SFX, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+			HP_TriMark_AssConc, HP_TriMark_Laser_00, HP_TriMark_Laser_01
+		</HardPoints>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Target_Bones>COLLISON</Target_Bones>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Medium_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>EHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>EHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_Gunboat</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Gunboat</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Gunboat</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Gunboat</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Gunboat</SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Gunboat </SFXEvent_Move_Into_Nebula>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Gunboat </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Gunboat</SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+		
+		<SFXEvent_Ambient_Moving> Unit_Decimator_Fly_By </SFXEvent_Ambient_Moving>
+		<SFXEvent_Ambient_Moving_Min_Delay_Seconds> 5 </SFXEvent_Ambient_Moving_Min_Delay_Seconds>
+		<SFXEvent_Ambient_Moving_Max_Delay_Seconds> 7 </SFXEvent_Ambient_Moving_Max_Delay_Seconds>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Decimator_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<Death_SFXEvent_Start_Die>Unit_A_Wing_Death_SFX</Death_SFXEvent_Start_Die>
+		
+		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
+		<Spin_Away_On_Death_Chance>1.0</Spin_Away_On_Death_Chance>
+		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
+		<Spin_Away_On_Death_Explosion>Large_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_A_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>400.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>900.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFighter</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass>Space</MovementClass>
+
+		<Max_Lift>3</Max_Lift>
+		<Begin_Turn_Towards_Distance>450.0</Begin_Turn_Towards_Distance>
+		<Strafe_Distance>1000.0</Strafe_Distance>
+		<FormationOrder>2</FormationOrder>
+		<Death_Clone/>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Trimark_VII_Group">
+		<Variant_Of_Existing_Type> Trimark_VII </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 7</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_GAMMASHUTTLEA
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_GAMMASHUTTLE_GROUP
+		TEXT_TOOLTIP_GAMMASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_GAMMASHUTTLE_SHIELD
+		TEXT_TOOLTIP_GAMMASHUTTLE_MOVE 
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP1
+		TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>420</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>880</Build_Cost_Credits>
+		<Build_Time_Seconds>14</Build_Time_Seconds>
+
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- SURVIVAL -->
+		<Tactical_Build_Cost_Multiplayer>750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<Squadron Name="Trimark_VII_Squadron">
+
+		<Text_ID>TEXT_UNIT_BETASHUTTLE_TORPEDO_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_betatorpedo.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>69</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>160</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 3 </Max_Squad_Size>
+		<Create_Team_Type>Trimark_VII_Squadron_Container</Create_Team_Type>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Tie_Fighter</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move/>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Hyperspace>Yes</Hyperspace>
+		<Squadron_Units>Trimark_VII, Trimark_VII, Trimark_VII</Squadron_Units>
+	</Squadron>
+
+	<Container Name="Trimark_VII_Squadron_Container">
+		<Text_ID>TEXT_UNIT_GAMMASHUTTLEA_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPLIGHT</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_BETASHUTTLE_SQUADRON
+		TEXT_TOOLTIP_BETASHUTTLE_HULL
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_SHIELD
+		TEXT_TOOLTIP_BETASHUTTLE_TORPEDO_MOVE 
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP1
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP2
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP3
+		TEXT_TOOLTIP_BETASHUTTLE_WEAP4
+		</Encyclopedia_Text>
+
+		<Icon_Name>i_button_betatorpedo.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>7.5</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFighter | AntiCorvette </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>3</Max_Squad_Size>
+        <Squadron_Offsets>50.0,5.0,-10.0</Squadron_Offsets>
+        <Squadron_Offsets>-5.0,50.0,0.0</Squadron_Offsets>
+        <Squadron_Offsets>5.0,-50.0,0.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>450.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
+	<!--Barloz Gunship-->
+	<SpaceUnit Name="Barloz_Gunship">
+		<Variant_Of_Existing_Type>Template_Gozanti_Cruiser</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_BARLOZ_GUNSHIP</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2
+		</Encyclopedia_Text>
+		<Icon_Name>I_button_shadowclaw.tga</Icon_Name>
+
+		<Space_Model_Name>NV_Shadowclaw.alo</Space_Model_Name>
+		<Scale_Factor>0.16</Scale_Factor>
+		<Select_Box_Scale>40</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-1</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+
+		<Mass>0.995</Mass>
+		<Max_Speed>3.5</Max_Speed>
+		<Max_Thrust>0.6</Max_Thrust>
+		<OverrideAcceleration> .1 </OverrideAcceleration>
+		<OverrideDeceleration> .2 </OverrideDeceleration>
+		<Max_Rate_Of_Turn>1.2</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.1</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>15</Bank_Turn_Angle>
+		<Create_Team>Yes</Create_Team>
+
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+		<Shield_Points>180</Shield_Points>
+		<Shield_Refresh_Rate>3.6</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Gunship </Armor_Type>
+		<Tactical_Health>330</Tactical_Health>
+
+		<AI_Combat_Power>31</AI_Combat_Power>
+
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SELECTABLE, FIGHTER_LOCOMOTOR, TARGETING, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, AMBIENT_SFX, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+			HP_Barloz_Gunship_01, 
+			HP_Barloz_Gunship_02, 
+			HP_Barloz_Gunship_03, 
+			HP_Barloz_Gunship_04
+		</HardPoints>
+		
+		<CategoryMask> Gunship | AntiFrigate </CategoryMask>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+		<Begin_Turn_Towards_Distance>400.0</Begin_Turn_Towards_Distance>
+
+		<Targeting_Max_Attack_Distance>1400.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFrigate</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+	</SpaceUnit>
+
+	<SpaceUnit Name="Barloz_Gunship_Group">
+		<Variant_Of_Existing_Type> Barloz_Gunship </Variant_Of_Existing_Type>
+
+		<Text_ID>TEXT_UNIT_BARLOZ_GUNSHIP_GROUP</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 8</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_GROUP
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SQUADRON
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2
+		</Encyclopedia_Text>
+
+		<AI_Combat_Power>474</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Victory_Relevant>Yes</Victory_Relevant>
+		<Create_Team>No</Create_Team>
+
+		<Build_Cost_Credits>900</Build_Cost_Credits>
+		<Build_Time_Seconds>16</Build_Time_Seconds>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Tech_Level>0</Tech_Level>
+		<GUI_Row> 1 </GUI_Row>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Expensive_Bribe_Cost>0</Expensive_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>5</Population_Value>
+		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>SIMPLE_SPACE_LOCOMOTOR, HIDE_WHEN_FOGGED, DAMAGE_TRACKING</SpaceBehavior>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Space_Layer>Corvette</Space_Layer>
+		<Layer_Z_Adjust>0.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>true</Has_Space_Evaluator>
+
+		<!-- Survival -->
+		<Tactical_Build_Cost_Multiplayer>1960</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Upgrades</Tactical_Production_Queue>
+	</SpaceUnit>
+
+	<Squadron Name="Barloz_Gunship_Squadron">
+
+		<Text_ID>TEXT_UNIT_BARLOZ_GUNSHIP_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPHEAVY</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SQUADRON
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2
+		</Encyclopedia_Text>
+		<Icon_Name>I_button_shadowclaw.tga</Icon_Name>
+
+		<Damage>25</Damage>
+		<AI_Combat_Power>93</AI_Combat_Power>
+
+		<Property_Flags> SmallShip </Property_Flags>
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>1</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>Yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+
+		<Tech_Level>99</Tech_Level>
+		<Required_Timeline/>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+
+		<Affiliation/>
+		<Political_Control>0</Political_Control>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>195</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 420</Score_Cost_Credits>
+		<Population_Value>0</Population_Value>
+
+		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
+
+		<Lua_Script/>
+
+		<Max_Squad_Size> 3 </Max_Squad_Size>
+		<Create_Team_Type>Barloz_Gunship_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>Barloz_Gunship, Barloz_Gunship, Barloz_Gunship</Squadron_Units>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gunboat</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gunboat</SFXEvent_Fleet_Move>
+
+		<Is_Visible_On_Radar>no</Is_Visible_On_Radar>
+
+		<Squadron_Formation_Error_Tolerance>100.0</Squadron_Formation_Error_Tolerance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1200.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>500.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+	</Squadron>
+
+	<Container Name="Barloz_Gunship_Squadron_Container">
+		<Text_ID>TEXT_UNIT_BARLOZ_GUNSHIP_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_GUNSHIPHEAVY</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SQUADRON
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_HULL 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_SHIELD 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_MOVE 
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP1
+		TEXT_TOOLTIP_BARLOZ_GUNSHIP_WEAP2
+		</Encyclopedia_Text>
+		<Icon_Name>I_button_shadowclaw.tga</Icon_Name>
+
+		<!-- Same as unit -->
+		<Max_Speed>3.25</Max_Speed>
+		<Min_Speed>1.0</Min_Speed>
+
+		<Population_Value>1</Population_Value>
+
+		<MovementClass>Space</MovementClass>
+
+		<CategoryMask> Gunship | AntiFrigate </CategoryMask>
+		<Show_Name>no</Show_Name>
+
+		<Formation_Priority>1</Formation_Priority>
+		<FormationOrder>3</FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+
+		<Behavior>TEAM, SELECTABLE, UNIT_AI, TEAM_LOCOMOTOR, TARGETING</Behavior>
+		<SpaceBehavior> REVEAL</SpaceBehavior>
+
+		<SFXEvent_Select>Null</SFXEvent_Select>
+
+		<Max_Squad_Size>3</Max_Squad_Size>
+		<Squadron_Offsets>60.0,0.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,40.0,0.0</Squadron_Offsets>
+		<Squadron_Offsets>20.0,-40.0,0.0</Squadron_Offsets>
+
+		<Is_Visible_On_Radar>yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name></Radar_Icon_Name>
+		<Radar_Icon_Size>0.015  0.015</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>1000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Squadron_Formation_Error_Tolerance>30</Squadron_Formation_Error_Tolerance>
+
+		<Targeting_Max_Attack_Distance>1400.0</Targeting_Max_Attack_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>1800.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>800.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1200.0</Autonomous_Move_Extension_Vs_Attacker>
+
+	</Container>
+
     <SpaceUnit Name="Consular">
 		<Text_ID>TEXT_UNIT_CONSULAR</Text_ID>
 		<Encyclopedia_Unit_Class>Ship Crews Cost: 10</Encyclopedia_Unit_Class>
@@ -486,7 +2681,6 @@
 		<Targeting_Priority_Set>AntiBomber</Targeting_Priority_Set>
 		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
 
-		<MovementClass>Space</MovementClass>
 		<Space_Layer> Corvette </Space_Layer>
 		<Layer_Z_Adjust>-180.0</Layer_Z_Adjust>
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
@@ -547,6 +2741,108 @@
 			</Laser_Defense_Ability>
 		</Abilities>
   	</SpaceUnit>
+
+	<!--Super Transport VI Tender-->
+	<SpaceUnit Name="Super_Transport_VI_Tender">
+		<Variant_Of_Existing_Type>Template_Super_Transport_VI</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_SUPER_TRANSPORT_VI_TENDER</Text_ID>
+		<Encyclopedia_Text> 
+		TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_HULL
+		TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_SHIELD
+		TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_MOVE
+		TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_WEAP1 
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_SUPER_TRANSPORT_VI_TENDER_TENDER
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_SUPERTRANSPORT_VI_TENDER.TGA</Icon_Name>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron_Half, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron_Half, 2</Reserve_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron_Half, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron_Half, 2</Reserve_Spawned_Units_Tech_0>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<HardPoints>HP_Super_Transport_VI_Tender_01, HP_Super_Transport_VI_Tender_02, HP_Super_Transport_VI_Engines</HardPoints>
+
+		<AI_Combat_Power>149</AI_Combat_Power>
+		<Build_Cost_Credits>400</Build_Cost_Credits>
+		<Build_Time_Seconds>4</Build_Time_Seconds>
+		<Maintenance_Cost>4</Maintenance_Cost>
+		<Population_Value>1</Population_Value>
+
+		<CategoryMask> Corvette | AntiFighter </CategoryMask>
+		<Property_Flags> HealsVehicles </Property_Flags>
+
+		<Targeting_Max_Attack_Distance>2400.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFighter</Targeting_Priority_Set>
+
+		<Tactical_Health>600</Tactical_Health>
+		<Armor_Type>ArmourS_Corvette</Armor_Type>
+		<Shield_Points>400</Shield_Points>
+		<Shield_Refresh_Rate>9</Shield_Refresh_Rate>
+		<Shield_Armor_Type>ShieldS_Gunship</Shield_Armor_Type>
+
+		<Max_Speed>2.45</Max_Speed>
+		<Max_Rate_Of_Turn>0.35</Max_Rate_Of_Turn>
+		<OverrideAcceleration>0.1</OverrideAcceleration>
+		<Min_Speed>0</Min_Speed>
+
+<!--		<Unit_Abilities_Data SubObjectList="Yes">
+			  <Unit_Ability>
+				<Type>HARMONIC_BOMB</Type>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Spawned_Object_Type>Proj_Fleet_Tender_Fighter_Heal</Spawned_Object_Type>
+				<Bomb_Countdown_Seconds>0.0</Bomb_Countdown_Seconds>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Force_Area_Heal</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_FLEET_TENDER_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_FLEET_TENDER_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_repair_vehicle.tga</Alternate_Icon_Name>
+				<Supports_Autofire>True</Supports_Autofire>
+			  </Unit_Ability>
+		</Unit_Abilities_Data>-->
+		<Abilities SubObjectList="Yes">
+			<Force_Healing_Ability Name="Super_Transport_VI_Fleet_Tender">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Heal_Range>650.0</Heal_Range>
+				<Heal_Amount> 50.0 </Heal_Amount>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>Yes</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Space_Repair_Radius_Overlay</Heal_Range_Blob_Material>
+				<!-- We can heal the following unit types: -->
+				<Applicable_Unit_Categories>Gunship, Corvette, Frigate, Capital, SuperCapital, SpaceHero, Transport</Applicable_Unit_Categories>
+				<Applicable_Unit_Types/>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Shield_Sparks_Medium</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_TURRET, TURRET_00, B_TURRET_BASE</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2/>
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.2, 1.2, 2.0</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+				<!--<Lightning_Effect_Name>Repair_Facility_Effect</Lightning_Effect_Name>-->
+			</Force_Healing_Ability>
+		</Abilities>
+	</SpaceUnit>
 
 	<SpaceUnit Name="CR90B_Gunboat">
 		<Variant_Of_Existing_Type>Template_CR90</Variant_Of_Existing_Type>
@@ -620,7 +2916,7 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Planets/>
 		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
 		AI_Category_Dummy | Non_Capital_Category_Dummy
 		</Required_Special_Structures>
 		<Lua_Script>GenericGameObject</Lua_Script>
@@ -759,6 +3055,566 @@
 		</Required_Special_Structures>
 		<Lua_Script>GenericGameObject</Lua_Script>
 
+	</SpaceUnit>
+
+	<!--Crusader Turbolaser Variant-->
+	<SpaceUnit Name="Crusader_Gunboat">
+		<Variant_Of_Existing_Type>Template_Crusader_Gunship</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_CRUSADER_GUNBOAT</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 19</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_CRUSADER_GUNBOAT
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_CRUSADER_GUNSHIP_HULL
+		TEXT_TOOLTIP_CRUSADER_GUNSHIP_SHIELD
+		TEXT_TOOLTIP_CRUSADER_GUNSHIP_MOVE
+		TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP1
+		TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP2
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_CRUSADER_GUNBOAT.TGA</Icon_Name>
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Tech_Level>0</Tech_Level>
+		<Required_Special_Structures> 
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four, 
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+
+		<Shield_Armor_Type>ShieldS_Corvette</Shield_Armor_Type>
+		<Shield_Points>600</Shield_Points>
+		<Shield_Refresh_Rate>10.5</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Corvette </Armor_Type>
+		<Tactical_Health>700</Tactical_Health>
+
+		<AI_Combat_Power>230</AI_Combat_Power>
+		<Build_Cost_Credits>520</Build_Cost_Credits>
+		<Build_Time_Seconds>9</Build_Time_Seconds>
+		<Maintenance_Cost>5</Maintenance_Cost>
+		<Population_Value>2</Population_Value>
+
+		<CategoryMask> Corvette | AntiCorvette </CategoryMask>
+
+		<Surface_Bombardment_Capable>Yes</Surface_Bombardment_Capable>
+
+		<HardPoints>
+			HP_Crusader_Gunboat_01, HP_Crusader_Gunboat_02, HP_Crusader_Gunboat_03, HP_Crusader_Gunboat_04, HP_Crusader_Gunboat_05, HP_Crusader_Gunboat_06, HP_Crusader_Gunboat_07
+		</HardPoints>
+		
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Targeting_Max_Attack_Distance>2400.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiCorvette</Targeting_Priority_Set>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>POWER_TO_WEAPONS</Type>
+
+				<Mod_Multiplier>SPEED_MULTIPLIER,		0.5f</Mod_Multiplier>
+				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	-3</Mod_Multiplier>
+				<Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1f</Mod_Multiplier>
+				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	0.5f</Mod_Multiplier>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>10</Expiration_Seconds>
+
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Barrage_Corvette</SFXEvent_GUI_Unit_Ability_Activated>
+				<SFXEvent_GUI_Unit_Ability_Deactivated/>
+
+			</Unit_Ability>
+
+		</Unit_Abilities_Data>
+		<Abilities SubObjectList="Yes">
+			<Laser_Defense_Ability Name="Crusader_Laser_Defense">
+				<!-- Empty so it doesn't inherit -->
+			</Laser_Defense_Ability>
+		</Abilities>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Derriphan">
+		<Text_ID>TEXT_UNIT_DERRIPHAN</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 24</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_DERRIPHAN
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_DERRIPHAN_HULL
+		TEXT_TOOLTIP_DERRIPHAN_SHIELD
+		TEXT_TOOLTIP_DERRIPHAN_MOVE
+		TEXT_TOOLTIP_DERRIPHAN_SQUADRON
+		TEXT_TOOLTIP_DERRIPHAN_WEAP1		
+		TEXT_TOOLTIP_DERRIPHAN_WEAP2
+		TEXT_TOOLTIP_DERRIPHAN_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_DERRIPHAN_PD
+		TEXT_TOOLTIP_BONUS_SITH_ALCHEMY_HULL
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_derriphan.tga</Icon_Name>
+		<Space_Model_Name>Derriphan.ALO</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Select_Box_Scale>200</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+		<GUI_Bracket_Size>0</GUI_Bracket_Size>
+
+		<Custom_Hard_XExtent> 1.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 1.0 </Custom_Hard_YExtent>
+
+		<Mass>0.9995</Mass>
+		<Max_Speed>3.5</Max_Speed>
+		<Max_Thrust>1.3</Max_Thrust>
+		<OverrideAcceleration> .1 </OverrideAcceleration>
+		<OverrideDeceleration> .2 </OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.5</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.5</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>20</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_Corvette</Shield_Armor_Type>
+		<Shield_Points>0</Shield_Points>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Frigate </Armor_Type>
+		<Tactical_Health>1120</Tactical_Health>
+
+		<Energy_Capacity>3000</Energy_Capacity>
+		<Energy_Refresh_Rate>500</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>292</AI_Combat_Power>
+		<Autoresolve_Health>1120</Autoresolve_Health>
+		<Damage>30</Damage>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Maintenance_Cost>9</Maintenance_Cost>
+
+		<Ship_Class>corvette</Ship_Class>
+		<CategoryMask> Corvette | AntiCapital | AntiBomber </CategoryMask>
+		<Property_Flags> DoKite </Property_Flags>
+		<Formation_Priority>3</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+		<Squadron_Capacity>10</Squadron_Capacity>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>710</Build_Cost_Credits>
+		<Build_Time_Seconds>15</Build_Time_Seconds>
+		<Slice_Cost_Credits>400</Slice_Cost_Credits>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 2250</Score_Cost_Credits>
+		<Population_Value>3</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints> 
+		HP_Derriphan_Assault_01,
+		HP_Derriphan_Laser_01,
+		HP_Derriphan_Rapid_01,
+		HP_Derriphan_Rapid_02,
+		HP_Derriphan_Rapid_03,
+		HP_Derriphan_Engines_00
+		</HardPoints>
+
+		<Land_Damage_Thresholds>1, 0.8, 0.5</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null, null, null</Land_Damage_SFX>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+		
+		<Starting_Spawned_Units_Tech_0>Sith_Interceptor_Squadron_Half, 1</Starting_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>15</Spawned_Squadron_Delay_Seconds>
+		<Reserve_Spawned_Units_Tech_0>Sith_Interceptor_Squadron_Half, 1</Reserve_Spawned_Units_Tech_0>
+
+		<Target_Bones> Target_00 </Target_Bones>
+		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Vengeance_Frigate</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>RHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>RHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_Vengeance_Frigate</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Vengeance_Frigate</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Vengeance_Frigate</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Vengeance_Frigate</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Vengeance_Frigate</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Vengeance_Frigate </SFXEvent_Move_Into_Nebula>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_TORP_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_ION_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_HP_SHIELDS_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_ENGINES_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_Bay_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_HP_Bay_Corvette </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Vengeance_Frigate </SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, Unit_Lost_Laser_Vengeance_Frigate </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, Unit_Lost_Shields_Vengeance_Frigate </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, Unit_Lost_Engines_Vengeance_Frigate </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+
+		<SFXEvent_Engine_Idle_Loop> Unit_Nebulon_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_Nebulon_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Nebulon_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<SFXEvent_Damaged_By_Asteroid> SFX_Asteroid_Detonation </SFXEvent_Damaged_By_Asteroid>
+		<Death_SFXEvent_Start_Die>Unit_Cruiser_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>25000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1000.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>3400.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>Corvette</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass> Space </MovementClass>
+		<Space_Layer> Corvette </Space_Layer>
+		<Layer_Z_Adjust>-190.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+
+		<Transport_Capacity>8</Transport_Capacity>
+		<Number_per_Squadron>1</Number_per_Squadron>
+		<Death_Clone>Damage_Normal, Derriphan_Death_Clone</Death_Clone>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>POWER_TO_WEAPONS</Type>
+
+				<Mod_Multiplier>SPEED_MULTIPLIER,		0.5f</Mod_Multiplier>
+				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	-3</Mod_Multiplier>
+				<Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1f</Mod_Multiplier>
+				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	0.5f</Mod_Multiplier>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>20</Expiration_Seconds>
+
+				<SFXEvent_GUI_Unit_Ability_Activated></SFXEvent_GUI_Unit_Ability_Activated>
+				<SFXEvent_GUI_Unit_Ability_Deactivated/>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
+		<Abilities SubObjectList="Yes">
+			<Absorb_Blaster_Ability Name="Sith_Alchemy_Absorb_Blaster">
+				<Activation_Style>Take_Damage</Activation_Style>
+				<Absorb_Chance>0.1</Absorb_Chance>
+				<!-- Absorb Percentage and Amount work together in the following way: -->
+				<!-- Actual Amount healed = (Projectile Damage * Absorb Percentage) + Absorb Amount -->
+				<!-- Either value can be zero, but at least one should be non-zero. -->
+				<Damage_Absorb_Percentage>0.01</Damage_Absorb_Percentage>
+				<Damage_Absorb_Amount>0.01</Damage_Absorb_Amount>
+				<!-- We can absorb shots from the following units types (but no missiles or grenades): -->
+				<Applicable_Unit_Categories> Fighter | Bomber </Applicable_Unit_Categories>
+				<SFXEvent_Activate>Unit_Force_Absorb</SFXEvent_Activate>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>0.5, 0.1, 0.1</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2></Owner_Light_Effect_Color2>
+				<Owner_Light_Effect_Duration>1</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count></Owner_Light_Effect_Pulse_Count>
+			</Absorb_Blaster_Ability>
+			<Laser_Defense_Ability Name="Derriphan_Laser_Defense">
+				<Activation_Style> Space_Automatic </Activation_Style>
+				<Defense_Duration_In_Secs> 4800.0 </Defense_Duration_In_Secs>
+				<Laser_Color>255, 134, 134, 255</Laser_Color>
+				<Bone_Names>Root</Bone_Names>
+				<Projectile_Types_Targeted>ROCKET, MISSILE</Projectile_Types_Targeted>
+				 <Protection_Radius>625.0</Protection_Radius>
+				<Laser_Beam_Frames>2</Laser_Beam_Frames>
+				<Laser_Beam_Width>4</Laser_Beam_Width>
+				<Projectile_Dist_Travelled>100</Projectile_Dist_Travelled>
+				<Lightning_Effect_Name>Force_Lightning</Lightning_Effect_Name>
+				<Laser_Beam_Texture>tractor_beam00.tga</Laser_Beam_Texture>
+				<Recharge_Time_In_Secs>1.3</Recharge_Time_In_Secs>
+				<Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
+				<Zap_SFXEvent>Unit_Point_Laser_Fire</Zap_SFXEvent>
+			</Laser_Defense_Ability>
+		</Abilities>
+
+	</SpaceUnit>
+
+	<SpaceUnit Name="Sith_Heavy_Carrier">
+		<Text_ID>TEXT_UNIT_SHC</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 39</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_SHC
+		TEXT_TOOLTIP_SHC_HULL
+		TEXT_TOOLTIP_SHC_SHIELD
+		TEXT_TOOLTIP_SHC_MOVE
+		TEXT_TOOLTIP_SHC_SQUADRON
+		TEXT_TOOLTIP_SHC_WEAP1
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_BONUS_SITH_ALCHEMY_HULL
+		TTEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_SITH_HEAVY_CARRIER.tga</Icon_Name>
+		<Space_Model_Name>Sith_Heavy_Carrier.ALO</Space_Model_Name>
+
+		<No_Colorization_Color/>
+		<Scale_Factor>1.0</Scale_Factor>
+		<Select_Box_Scale>350</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+
+		<Custom_Hard_XExtent> 1.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 1.0 </Custom_Hard_YExtent>
+
+		<Mass>0.9995</Mass>
+		<Max_Speed>3.5</Max_Speed>
+		<Max_Thrust>1.3</Max_Thrust>
+		<OverrideAcceleration> .1 </OverrideAcceleration>
+		<OverrideDeceleration> .2 </OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.4</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.4</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>20</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_Corvette</Shield_Armor_Type>
+		<Shield_Points>950</Shield_Points>
+		<Shield_Refresh_Rate>7.125</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Frigate </Armor_Type>
+		<Tactical_Health>1280</Tactical_Health>
+
+		<Energy_Capacity>3000</Energy_Capacity>
+		<Energy_Refresh_Rate>500</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>472</AI_Combat_Power>
+		<Autoresolve_Health>960</Autoresolve_Health>
+		<Damage>30</Damage>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Political_Control>0</Political_Control>
+
+		<Maintenance_Cost>12</Maintenance_Cost>
+
+		<Ship_Class>frigate</Ship_Class>
+
+		<CategoryMask> Frigate | AntiFrigate </CategoryMask>
+		<Property_Flags> Carrier </Property_Flags>
+		<Formation_Priority>3</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+		<Squadron_Capacity>10</Squadron_Capacity>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+
+		<GUI_Row> 1 </GUI_Row>
+
+		<Build_Cost_Credits>1050</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+
+		<Slice_Cost_Credits>400</Slice_Cost_Credits>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_One | Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Non_Capital_Category_Dummy
+		</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 2250</Score_Cost_Credits>
+		<Population_Value>4</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, LURE, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints> 
+		HP_SHC_SF_Turbo_01,
+		HP_SHC_SF_Turbo_02,
+		HP_SHC_SF_Turbo_03,
+		HP_SHC_SF_Turbo_04,
+		HP_SHC_SF_Turbo_05,
+		HP_SHC_SF_Turbo_06,
+		HP_SHC_Engines_00,
+		HP_SHC_Hangar_00
+		</HardPoints>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+		
+		<Starting_Spawned_Units_Tech_0>Sith_Interceptor_Squadron_Half, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Sith_Bomber_Squadron_Half, 1</Starting_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>15</Spawned_Squadron_Delay_Seconds>
+		<Reserve_Spawned_Units_Tech_0>Sith_Interceptor_Squadron_Half, 2</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Sith_Bomber_Squadron_Half, 1</Reserve_Spawned_Units_Tech_0>
+
+		<Target_Bones> Root </Target_Bones>
+		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_SHC</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>RHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>RHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_SHC</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_SHC</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_SHC</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_SHC</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_SHC</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_SHC </SFXEvent_Move_Into_Nebula>
+		<SFXEvent_Move_Into_Asteroid_Field> Unit_Asteroids_SHC </SFXEvent_Move_Into_Asteroid_Field>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_Laser_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_HP_Missile_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_HP_Torp_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_HP_Ion_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_Engines_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_HP_Bay_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_Grav_SHC </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, null </SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, Unit_Lost_Laser_SHC </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, Unit_Lost_Engines_SHC </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, Unit_Lost_Bay_SHC </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+
+		<SFXEvent_Engine_Idle_Loop> Unit_Nebulon_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_Nebulon_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Nebulon_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<SFXEvent_Damaged_By_Asteroid> SFX_Asteroid_Detonation </SFXEvent_Damaged_By_Asteroid>
+		<Death_SFXEvent_Start_Die>Unit_Cruiser_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>25000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1000.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>3500.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiCapital</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass> Space </MovementClass>
+		<Space_Layer> Frigate </Space_Layer>
+		<Layer_Z_Adjust>-120.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+
+		<Transport_Capacity>8</Transport_Capacity>
+		<Number_per_Squadron>1</Number_per_Squadron>
+		<Death_Clone>Damage_Normal, Sith_Heavy_Carrier_Death_Clone</Death_Clone>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>WEAKEN_ENEMY</Type>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<!-- This is the radius within which we can "drop" the projectile (targeting radius) -->
+				<!-- The actual radius of ability is in projectile XML -->
+				<Effective_Radius> 10000.0 </Effective_Radius>
+				<Spawned_Object_Type>Microjump_Marker</Spawned_Object_Type>
+				<SFXEvent_Target_Ability>Unit_Jump_SHC</SFXEvent_Target_Ability>
+				<Alternate_Name_Text>TEXT_ABILITY_MICROJUMP</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_ABILITY_MICROJUMP_DESCRIPTION</Alternate_Description_Text>
+				<!-- <Alternate_Icon_Name>I_SA_FORCE_CONFUSE.TGA</Alternate_Icon_Name> --> <!-- new icon when it'll be somewhere else too? -->
+
+				<!-- Area effect decal size depends on "Antills_Weaken_Enemy_Effect" -->
+				<Area_Effect_Decal_Distance> 300 </Area_Effect_Decal_Distance>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
+		<Abilities SubObjectList="Yes">
+			<Absorb_Blaster_Ability Name="Sith_Alchemy_Absorb_Blaster">
+				<Activation_Style>Take_Damage</Activation_Style>
+				<Absorb_Chance>0.1</Absorb_Chance>
+				<!-- Absorb Percentage and Amount work together in the following way: -->
+				<!-- Actual Amount healed = (Projectile Damage * Absorb Percentage) + Absorb Amount -->
+				<!-- Either value can be zero, but at least one should be non-zero. -->
+				<Damage_Absorb_Percentage>0.01</Damage_Absorb_Percentage>
+				<Damage_Absorb_Amount>0.01</Damage_Absorb_Amount>
+				<!-- We can absorb shots from the following units types (but no missiles or grenades): -->
+				<Applicable_Unit_Categories> Fighter | Bomber </Applicable_Unit_Categories>
+				<SFXEvent_Activate>Unit_Force_Absorb</SFXEvent_Activate>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>0.5, 0.1, 0.1</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2></Owner_Light_Effect_Color2>
+				<Owner_Light_Effect_Duration>1</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count></Owner_Light_Effect_Pulse_Count>
+			</Absorb_Blaster_Ability>
+		</Abilities>
 	</SpaceUnit>
 	
 	<SpaceUnit Name="Diamond_Frigate">
@@ -4602,7 +7458,7 @@
 		</Encyclopedia_Text>
 		
 		<Mass>0.999</Mass>
-		<Max_Speed>4,2</Max_Speed>
+		<Max_Speed>4.2</Max_Speed>
 		<Max_Thrust>1.5</Max_Thrust>
 		<OverrideAcceleration>0.175</OverrideAcceleration>
 		<OverrideDeceleration>0.35</OverrideDeceleration>
@@ -4638,8 +7494,6 @@
 		Hutt_Shipyard_Level_Two | Hutt_Shipyard_Level_Three | Hutt_Shipyard_Level_Four,
 		AI_Category_Dummy | Heavy_Frigate_Category_Dummy
 		</Required_Special_Structures>
-		
-		<Max_Speed>4.2</Max_Speed>
 		
 		<CategoryMask>Frigate | AntiCapital | AntiFrigate</CategoryMask>
 
@@ -4837,6 +7691,231 @@
 				<Disable_Movement>Yes</Disable_Movement>
 				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Grav_Online_Interdictor</SFXEvent_GUI_Unit_Ability_Activated>
 				<SFXEvent_GUI_Unit_Ability_Deactivated>Unit_Grav_Offline_Interdictor</SFXEvent_GUI_Unit_Ability_Deactivated>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</SpaceUnit>
+
+	<!--Upscaled Utapauan DHC-->
+	<SpaceUnit Name="Utapau_DHC">
+
+		<Text_ID>TEXT_UNIT_DREADNAUGHT_UTAPAU</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 275</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text> 
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_HULL
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SHIELD
+		TEXT_TOOLTIP_DREADNAUGHT_MOVE
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_SQUADRON
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP1
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP2
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP3
+		TEXT_TOOLTIP_DREADNAUGHT_UTAPAU_WEAP4
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		TEXT_TOOLTIP_CAPABILITY_BOARDABLE
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_DREADNAUGHT_CARRIER_UTAPAU.TGA</Icon_Name>
+		<Space_Model_Name>Dreadnaught_Carrier.ALO</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>0.58</Scale_Factor> <!--696 Meters-->
+		<Select_Box_Scale>750</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+
+		<Custom_Hard_XExtent> 1.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 1.0 </Custom_Hard_YExtent>
+
+		<Mass>0.999</Mass>
+		<Max_Speed>3.85</Max_Speed>
+		<Max_Thrust>1.5</Max_Thrust>
+		<OverrideAcceleration>0.175</OverrideAcceleration>
+		<OverrideDeceleration>0.35</OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.375</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.75</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>5</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_Frigate</Shield_Armor_Type>
+		<Shield_Points>2400</Shield_Points>
+		<Shield_Refresh_Rate>24</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_HeavyFrigate </Armor_Type>
+		<Tactical_Health>2400</Tactical_Health>
+		<GUI_Bracket_Size>1</GUI_Bracket_Size>
+
+		<Energy_Capacity>3000</Energy_Capacity>
+		<Energy_Refresh_Rate>500</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>803</AI_Combat_Power>
+		<Damage>30</Damage>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Override_Bounty_SP>20</Override_Bounty_SP>
+		<Maintenance_Cost>27</Maintenance_Cost>
+
+		<Ship_Class>frigate</Ship_Class>
+		<CategoryMask> Frigate | AntiFrigate </CategoryMask>
+		<Ranking_In_Category/>
+		<Property_Flags>Boardable</Property_Flags>
+		<Formation_Priority>3</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+		<Squadron_Capacity>10</Squadron_Capacity>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Heavy_Frigate_Category_Dummy
+		</Required_Special_Structures>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Build_Cost_Credits>1950</Build_Cost_Credits>
+		<Build_Time_Seconds>22</Build_Time_Seconds>
+		<Slice_Cost_Credits>400</Slice_Cost_Credits>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits> 2250</Score_Cost_Credits>
+		<Population_Value>12</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior> DUMMY_STARSHIP, SELECTABLE </Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, LURE, SIMPLE_SPACE_LOCOMOTOR, TARGETING, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA</SpaceBehavior>
+
+		<HardPoints>
+			HP_Dreadnaught_Utapau_Weapon_01,
+			HP_Dreadnaught_Utapau_Weapon_02,
+			HP_Dreadnaught_Utapau_Weapon_03,
+			HP_Dreadnaught_Utapau_Weapon_04,
+			HP_Dreadnaught_Utapau_Weapon_05,
+			HP_Dreadnaught_Utapau_Weapon_06,
+			HP_Dreadnaught_Utapau_Weapon_07,
+			HP_Dreadnaught_Utapau_Engines,
+			HP_Dreadnaught_Utapau_Bay_01,
+			HP_Dreadnaught_Utapau_Bay_02
+		</HardPoints>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Target_Bones> Root </Target_Bones>
+		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>RHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Dreadnaught</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>RHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>RHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_Dreadnaught</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Dreadnaught</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Move_Dreadnaught</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Dreadnaught</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Move_Dreadnaught</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Nebula> Unit_Move_Dreadnaught </SFXEvent_Move_Into_Nebula>
+		<SFXEvent_Move_Into_Asteroid_Field> Unit_Move_Dreadnaught </SFXEvent_Move_Into_Asteroid_Field>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Dreadnaught </SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+
+		<SFXEvent_Engine_Idle_Loop> Unit_Assault_Frigate_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_Assault_Frigate_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Assault_Frigate_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<SFXEvent_Damaged_By_Asteroid> SFX_Asteroid_Detonation </SFXEvent_Damaged_By_Asteroid>
+		<Death_SFXEvent_Start_Die>Unit_Cruiser_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>25000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1000.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>2950.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFrigate</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass> Space </MovementClass>
+		<Space_Layer> Frigate </Space_Layer>
+		<Layer_Z_Adjust>-160.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+
+		<Transport_Capacity>8</Transport_Capacity>
+		<Number_per_Squadron>1</Number_per_Squadron>
+		<Death_Clone>Damage_Normal, Dreadnaught_Utapau_Death_Clone</Death_Clone>
+
+		<Starting_Spawned_Units_Tech_0>Starwing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Avenger_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+
+		<Reserve_Spawned_Units_Tech_0>Starwing_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Avenger_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>LURE</Type>
+				<Effective_Radius>1</Effective_Radius>
+				<Target_Types/>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Expiration_Seconds>20</Expiration_Seconds>
+				<Is_Pulsing>Yes</Is_Pulsing>
+				<Pulse_Frequency_Secs>0.5</Pulse_Frequency_Secs>
+				<Max_Number_Of_Pulses>40</Max_Number_Of_Pulses>
+				<Particle_Effect>Brace_Ability_Particle</Particle_Effect>
+				<Mod_Multiplier>SPEED_MULTIPLIER, 0.5f</Mod_Multiplier>
+				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 2.0f</Mod_Multiplier>
+				<Mod_Multiplier>TAKE_DAMAGE_MULTIPLIER, 0.75f</Mod_Multiplier>
+				<Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_BRACE_NAME</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_BRACE_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>i_sa_brace_onslaught.tga</Alternate_Icon_Name>
+				<Supports_Autofire>False</Supports_Autofire>
 			</Unit_Ability>
 		</Unit_Abilities_Data>
 	</SpaceUnit>
@@ -5442,6 +8521,239 @@
 		AI_Category_Dummy | Heavy_Frigate_Category_Dummy
 		</Required_Special_Structures>
 	</SpaceUnit>
+
+	<SpaceUnit Name="Heavy_Strike_Cruiser">
+		<Text_ID>TEXT_UNIT_HEAVY_STRIKE_CRUISER</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 75</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_HULL
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_SHIELD
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_MOVE
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_SQUADRON
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP1
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP2
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP3
+		TEXT_TOOLTIP_HEAVY_STRIKE_CRUISER_WEAP4
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		TEXT_TOOLTIP_CAPABILITY_BOARDABLE
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_HEAVYSTRIKE_CRUISER.tga</Icon_Name>
+
+		<Space_Model_Name>Ev_StrikeCruiser.alo</Space_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>0.5</Scale_Factor>
+		<Select_Box_Scale>600</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
+		<Size_Value>6</Size_Value>
+
+		<Custom_Hard_XExtent> 1.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 1.0 </Custom_Hard_YExtent>
+
+		<Mass>0.9995</Mass>
+		<Max_Speed>4.5</Max_Speed>
+		<Max_Thrust>1.5</Max_Thrust>
+		<OverrideAcceleration>0.15</OverrideAcceleration>
+		<OverrideDeceleration>0.3</OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.45</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.9</Stopped_Rate_Of_Turn>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>8</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+
+		<Shield_Armor_Type>ShieldS_HeavyFrigate</Shield_Armor_Type>
+		<Shield_Points>2500</Shield_Points>
+		<Shield_Refresh_Rate>25</Shield_Refresh_Rate>
+		<Armor_Type> ArmourS_Frigate </Armor_Type>
+		<Tactical_Health>2200</Tactical_Health>
+
+		<Energy_Capacity>3000</Energy_Capacity>
+		<Energy_Refresh_Rate>500</Energy_Refresh_Rate>
+
+		<AI_Combat_Power>1020</AI_Combat_Power>
+		<Damage>30</Damage>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Political_Control>0</Political_Control>
+		<Override_Bounty_SP>25</Override_Bounty_SP>
+		<Maintenance_Cost>22</Maintenance_Cost>
+
+		<Ship_Class>frigate</Ship_Class>
+		<CategoryMask> Frigate | AntiFrigate</CategoryMask>
+		<Ranking_In_Category/>
+		<Property_Flags>Boardable</Property_Flags>
+		<Formation_Priority>3</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>yes</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Surface_Bombardment_Capable>no</Surface_Bombardment_Capable>
+		<Squadron_Capacity/>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+
+		<GUI_Row> 0 </GUI_Row>
+		<Build_Cost_Credits>2100</Build_Cost_Credits>
+		<Build_Time_Seconds>35</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Heavy_Frigate_Category_Dummy
+		</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>1700</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits>2160</Score_Cost_Credits>
+		<Population_Value>10</Population_Value>
+		<Space_Override_Population_Value/>
+
+		<Behavior>DUMMY_STARSHIP, SELECTABLE</Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, BARRAGE, SIMPLE_SPACE_LOCOMOTOR, TARGETING, POWERED, SHIELDED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+		HP_HeavyStrike_Turbo00, 
+		HP_HeavyStrike_Turbo01, 
+		HP_HeavyStrike_Turbo02, 
+		HP_HeavyStrike_Turbo03, 
+		HP_HeavyStrike_Ion00, 
+		HP_HeavyStrike_Ion01,
+		HP_HeavyStrike_Warhead01,
+		HP_HeavyStrike_Engines,
+		HP_HeavyStrike_Hangar,
+		</HardPoints>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Target_Bones>Collison</Target_Bones>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Gladiator</SFXEvent_Build_Complete>
+		<SFXEvent_Bombard_Select_Target>EHD_Bombard_Select_Target</SFXEvent_Bombard_Select_Target>
+		<SFXEvent_Bombard_Incoming>EHD_Bombard_Incoming</SFXEvent_Bombard_Incoming>
+
+		<SFXEvent_Select>Unit_Select_Gladiator</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Gladiator</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Move_Gladiator</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Gladiator</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Star_Destroyer</SFXEvent_Guard>
+		<SFXEvent_Move_Into_Nebula> Unit_Nebula_Gladiator </SFXEvent_Move_Into_Nebula>
+		<SFXEvent_Move_Into_Asteroid_Field> Unit_Asteroids_Gladiator </SFXEvent_Move_Into_Asteroid_Field>
+
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER, Unit_HP_Laser_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE, Unit_HP_Engines_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL, Unit_HP_GRAV_Star_Destroyer </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_FIGHTER_BAY, Unit_HP_Hangar_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_TRACTOR_BEAM, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MASS_DRIVER, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_SPECIAL, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENABLE_SPECIAL_ABILITY, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+		<SFXEvent_Attack_Hardpoint> HARD_POINT_DUMMY_ART, Unit_Attack_Gladiator </SFXEvent_Attack_Hardpoint>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MISSILE, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_TORPEDO, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_ION_CANNON, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_SHIELD_GENERATOR, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENGINE, Unit_Lost_Engines_Gladiator </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_GRAVITY_WELL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_FIGHTER_BAY, Unit_Lost_Hangar_Gladiator </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_TRACTOR_BEAM, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_MASS_DRIVER, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_SPECIAL, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_ENABLE_SPECIAL_ABILITY, null </SFXEvent_Hardpoint_Destroyed>
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_DUMMY_ART, null </SFXEvent_Hardpoint_Destroyed>
+
+		<SFXEvent_Engine_Idle_Loop> Unit_ATAT_Barge_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
+		<SFXEvent_Engine_Moving_Loop> Unit_ATAT_Barge_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
+		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_ATAT_Barge_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
+		<SFXEvent_Damaged_By_Asteroid> SFX_Asteroid_Detonation </SFXEvent_Damaged_By_Asteroid>
+		<Death_SFXEvent_Start_Die>Unit_Cruiser_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name/>
+		<Radar_Icon_Size>0.05  0.05</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>25000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1000.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Max_Attack_Distance>2950.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFrigate</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<MovementClass> Space </MovementClass>
+		<Space_Layer> Frigate </Space_Layer>
+		<Layer_Z_Adjust>-170.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+		<Transport_Capacity>12</Transport_Capacity>
+		<Number_per_Squadron>1</Number_per_Squadron>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Avenger_Squadron_Half, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Starwing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Avenger_Squadron_Half, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Starwing_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+		<Death_Clone>Damage_Normal, Large_Explosion_Space</Death_Clone>
+		
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>1065</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>10</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>Space_Level_Two_Tech_Upgrade</Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>TURBO</Type>
+
+				<Expiration_Seconds>0</Expiration_Seconds>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	3.0f</Mod_Multiplier>
+				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	0.0f</Mod_Multiplier>
+				<Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1.0f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,		0.01f</Mod_Multiplier>
+
+				<Alternate_Name_Text>TEXT_ABILITY_RETREAT</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_ABILITY_RETREAT_DESCRIPTION</Alternate_Description_Text>
+				<Alternate_Icon_Name>I_SA_FORCE_CONFUSE.TGA</Alternate_Icon_Name>
+				<SFXEvent_GUI_Unit_Ability_Activated/>
+				<SFXEvent_GUI_Unit_Ability_Activated>EHD_Retreat_Started_Space</SFXEvent_GUI_Unit_Ability_Activated>
+				<SFXEvent_GUI_Unit_Ability_Deactivated/>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</SpaceUnit>
 	
 	<SpaceUnit Name="Acclamator_I_Support">
 	    <Variant_Of_Existing_Type>Template_Acclamator_I_Carrier</Variant_Of_Existing_Type>
@@ -5481,7 +8793,7 @@
 		<Required_Planets/>
 		
 		<Tactical_Health>1925</Tactical_Health>
-		<Population_Value>8</Population_Value>
+		<Population_Value>11</Population_Value>
 		<Build_Cost_Credits>2000</Build_Cost_Credits>
 
 		<Lua_Script>GenericGameObject</Lua_Script>
@@ -5987,7 +9299,6 @@
 		<Build_Time_Seconds>80</Build_Time_Seconds>
 
 		<Slice_Cost_Credits>400</Slice_Cost_Credits>
-		<Required_Special_Structures/>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Build_Initially_Locked>No</Build_Initially_Locked>
@@ -6301,7 +9612,6 @@
 	<SpaceUnit Name="Venator_Star_Destroyer_Patrol">
 		<Variant_Of_Existing_Type>Template_Venator_Star_Destroyer</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_VENATOR_PATROL</Text_ID>
-
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_VENATOR_PATROL
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
@@ -6379,7 +9689,7 @@
 
 	</SpaceUnit>
 
-	<SpaceUnit Name="Refit_Venator_Star_Destroyer_Proteus"> <!-- Not needed for IA -->
+	<SpaceUnit Name="Venator_Ion_Refit"> <!-- Not needed for IA -->
 		<Variant_Of_Existing_Type>Template_Refit_Venator_Star_Destroyer</Variant_Of_Existing_Type>
 
 		<Affiliation>Imperial_Proteus</Affiliation>
@@ -6393,13 +9703,13 @@
 		<Required_Planets/>
 		<GUI_Row> 0 </GUI_Row>
 
-		<Starting_Spawned_Units_Tech_0>Drexl_Squadron, 1</Starting_Spawned_Units_Tech_0>
-		<Starting_Spawned_Units_Tech_0>Dunelizard_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
-		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Howlrunner_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Defender_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Starwing_Squadron, 1</Starting_Spawned_Units_Tech_0>
 
-		<Reserve_Spawned_Units_Tech_0>Drexl_Squadron, 3</Reserve_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>Dunelizard_Fighter_Squadron, 4</Reserve_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Howlrunner_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Defender_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Starwing_Squadron, 2</Reserve_Spawned_Units_Tech_0>
 
 		<Lua_Script>GenericGameObject</Lua_Script>
 
@@ -6433,6 +9743,8 @@
 		<Shield_Points>2600</Shield_Points>
 		<Shield_Refresh_Rate>26</Shield_Refresh_Rate>
 		<Build_Cost_Credits>4000</Build_Cost_Credits>
+		<Build_Time_Seconds>70</Build_Time_Seconds>
+		<Maintenance_Cost>42</Maintenance_Cost>
 		<Population_Value>20</Population_Value>
 		<Max_Speed>4.0</Max_Speed>
 		
@@ -6441,7 +9753,6 @@
 		<AI_Combat_Power>1498</AI_Combat_Power>
 
 		<Affiliation>Imperial_Proteus</Affiliation>
-		<Damage>35</Damage>
 
 		<Required_Special_Structures>
 		Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
@@ -6468,7 +9779,70 @@
 		<Lua_Script>GenericGameObject</Lua_Script>
 
 		<Death_Clone>Damage_Normal, Venator_Death_Clone</Death_Clone>
+	</SpaceUnit>
 
+	<SpaceUnit Name="Venator_Zeta">
+		<Variant_Of_Existing_Type>Template_Venator_Star_Destroyer</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_VENATOR_ZETA</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 290</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text> 
+		TEXT_TOOLTIP_VENATOR_ZETA
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_VENATOR_HULL
+		TEXT_TOOLTIP_VENATOR_REFIT_SHIELD
+		TEXT_TOOLTIP_VENATOR_MOVE
+		TEXT_TOOLTIP_VENATOR_SQUADRON_ZETA
+		TEXT_TOOLTIP_VENATOR_WEAP1_ZETA
+		TEXT_TOOLTIP_VENATOR_WEAP2_ZETA
+		TEXT_TOOLTIP_VENATOR_WEAP3_ZETA
+		TEXT_TOOLTIP_VENATOR_WEAP4_ZETA
+		TEXT_TOOLTIP_VENATOR_WEAP5_ZETA
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT 
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		TEXT_TOOLTIP_CAPABILITY_BOARDABLE
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_VENATOR_ZETA.tga</Icon_Name>
+
+		<Population_Value>19</Population_Value>
+		<Build_Cost_Credits>3900</Build_Cost_Credits>
+		<Build_Time_Seconds>68</Build_Time_Seconds>
+		<Maintenance_Cost>41</Maintenance_Cost>
+
+		<Shield_Points>3200</Shield_Points>
+		<Shield_Refresh_Rate>32</Shield_Refresh_Rate>
+		
+		<AI_Combat_Power>1321</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_Two | Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Heavy_Frigate_Category_Dummy,
+		</Required_Special_Structures>
+		<GUI_Row> 0 </GUI_Row>
+
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+
+		<HardPoints>
+		Venator_Bay, Venator_Engines,
+		HP_Venator_Zeta_UHIC_01, HP_Venator_Zeta_UHIC_02, HP_Venator_Zeta_UHIC_03, HP_Venator_Zeta_UHIC_04,
+		HP_Venator_Zeta_HDTL_01, HP_Venator_Zeta_HDTL_02,
+		HP_Venator_Zeta_HSTL_01, HP_Venator_Zeta_HSTL_02,
+		HP_Venator_Zeta_HDIC_01, HP_Venator_Zeta_HDIC_02,
+		HP_Venator_Zeta_PT_01, HP_Venator_Zeta_PT_02
+        </HardPoints>
+
+		<Starting_Spawned_Units_Tech_0>Nimbus_V_Wing_Esk_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Skipray_Ion_Squadron,1 </Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Starwing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Nimbus_V_Wing_Esk_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>skipray_Ion_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Starwing_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+
+		<Death_Clone>Damage_Normal, Venator_Death_Clone</Death_Clone>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Vector_Star_Destroyer">
@@ -6552,7 +9926,6 @@
 		<Build_Cost_Credits>4500</Build_Cost_Credits>
 		<Build_Time_Seconds>56</Build_Time_Seconds>
 		<Slice_Cost_Credits/>
-		<Required_Special_Structures/>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Build_Initially_Locked>no</Build_Initially_Locked>
@@ -7496,6 +10869,302 @@
 		
 	</SpaceUnit>
 
+	<SpaceUnit Name="Rhamalai_Valor">
+		<Text_ID>TEXT_UNIT_VALOR</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 680</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_VALOR
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_VALOR_HULL
+		TEXT_TOOLTIP_VALOR_SHIELD
+		TEXT_TOOLTIP_VALOR_MOVE
+		TEXT_TOOLTIP_VALOR_SQUADRON
+		TEXT_TOOLTIP_VALOR_WEAP1
+		TEXT_TOOLTIP_VALOR_WEAP2
+		TEXT_TOOLTIP_VALOR_WEAP3
+		TEXT_TOOLTIP_VALOR_WEAP4
+		TEXT_TOOLTIP_VALOR_WEAP5
+		TEXT_TOOLTIP_VALOR_WEAP6
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_REP_DREADNAUGHT.TGA</Icon_Name>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Tech_Level>0</Tech_Level>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Capital_Category_Dummy
+		</Required_Special_Structures>
+		<Space_Model_Name>Rep_Dreadnaught.ALO</Space_Model_Name>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+		<Behavior> SELECTABLE, DUMMY_STARSHIP </Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+		HP_Valor_Engine, HP_Valor_Hangar01, HP_Valor_Hangar02, HP_Valor_Hangar03, HP_Valor_Hangar04, HP_Valor_MD_01, HP_Valor_MD_02, HP_Valor_Laser01, HP_Valor_Laser02, HP_Valor_Laser03, HP_Valor_Laser04, HP_Valor_Laser05, HP_Valor_Laser06, HP_Valor_Laser07, HP_Valor_Laser08, HP_Valor_Turbo01, HP_Valor_Turbo02, HP_Valor_Turbo03, HP_Valor_Turbo04, HP_Valor_Turbo05, HP_Valor_Turbo06, HP_Valor_Turbo07, HP_Valor_Turbo08, HP_Valor_Turbo09, HP_Valor_Turbo10, HP_Valor_Turbo11, HP_Valor_Turbo12, HP_Valor_Turbo13 
+		</HardPoints>
+
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+		<GUI_Row>1</GUI_Row>
+		<Slice_Cost_Credits/>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits>7500</Score_Cost_Credits>
+		<Space_Override_Population_Value/>
+
+		<Tactical_Health>9500</Tactical_Health>
+		<Armor_Type>ArmourS_Capital</Armor_Type>
+		<Shield_Points>8500</Shield_Points>
+		<Shield_Refresh_Rate>21.5</Shield_Refresh_Rate>
+		<Shield_Armor_Type>ShieldS_Capital</Shield_Armor_Type>
+		<Target_Bones>COLLISON</Target_Bones>
+		<Ship_Class>capital</Ship_Class>
+		<CategoryMask>Capital | AntiCorvette | AntiFrigate</CategoryMask>
+		<Ranking_In_Category>3</Ranking_In_Category>
+		<Formation_Priority>1</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>no</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+
+		<MovementClass> Space </MovementClass>
+		<Space_Layer> Capital </Space_Layer>
+		<Layer_Z_Adjust>-300.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+
+		<No_Colorization_Color/>
+		<Scale_Factor>2</Scale_Factor>
+		<Select_Box_Scale>2400</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-50</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+	
+		<Max_Speed>2.1</Max_Speed>
+		<Max_Thrust>0.2</Max_Thrust>
+		<OverrideAcceleration>0.055</OverrideAcceleration>
+		<OverrideDeceleration>0.11</OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.165</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.3</Stopped_Rate_Of_Turn>
+		<Mass>0.999</Mass>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.1</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>5</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>		
+
+		<AI_Combat_Power>3307</AI_Combat_Power>
+		<Property_Flags> Boardable </Property_Flags>
+		<Build_Cost_Credits>7500</Build_Cost_Credits>
+		<Build_Time_Seconds>132</Build_Time_Seconds>
+		<Maintenance_Cost>79</Maintenance_Cost>
+		<Population_Value>39</Population_Value>
+
+		<Energy_Capacity>8000</Energy_Capacity>
+		<Energy_Refresh_Rate>800</Energy_Refresh_Rate>
+		<Damage>70</Damage>
+		<Squadron_Capacity>40</Squadron_Capacity>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<Targeting_Max_Attack_Distance>2600.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFrigate</Targeting_Priority_Set>
+		<Custom_Hard_XExtent>1.0</Custom_Hard_XExtent>
+		<Custom_Hard_YExtent>1.0</Custom_Hard_YExtent>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>		
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name>i_radar_praetor.tga</Radar_Icon_Name>
+		<Radar_Icon_Size>0.068 0.068</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>40000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>1.00</Dense_FOW_Reveal_Range_Multiplier>
+		<Multisample_FOW_Check>Yes</Multisample_FOW_Check>
+		<Visible_On_Radar_When_Fogged>true</Visible_On_Radar_When_Fogged>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1000.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Death_Clone>Damage_Normal, Large_Explosion_Space</Death_Clone>
+
+		
+		
+		<Starting_Spawned_Units_Tech_0>Aurek_Starfighter_Squadron_Double, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Torrent_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Nimbus_V_Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>		
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_GT_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
+
+		
+		<Reserve_Spawned_Units_Tech_0>Aurek_Starfighter_Squadron_Double, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Torrent_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_GT_Bomber_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+
+		
+	</SpaceUnit>
+
+		<SpaceUnit Name="Corellian_Destroyer">
+		<Text_ID>TEXT_UNIT_CORELLIAN_DESTROYER</Text_ID>
+		<Encyclopedia_Unit_Class>Ship Crews Cost: 680</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_HULL
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_SHIELD
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_MOVE
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_SQUADRON
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP1
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP2
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP3
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP4
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP5
+		TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP6
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_CORELLIAN_BATTLECRUISER.TGA</Icon_Name>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Tech_Level>0</Tech_Level>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Required_Special_Structures>
+		Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Capital_Category_Dummy
+		</Required_Special_Structures>
+		<Space_Model_Name>NV_CorSec_BattleCruiser.ALO</Space_Model_Name>
+
+		<Lua_Script>GenericGameObject</Lua_Script>
+		<Behavior> SELECTABLE, DUMMY_STARSHIP </Behavior>
+		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+
+		<HardPoints>
+		HP_CD_Laser01, HP_CD_Laser02, HP_CD_MISSILE_01, HP_CD_MISSILE_02, HP_CD_Ion01, HP_CD_Ion02, HP_CD_Turbo01, HP_CD_Turbo02, HP_CD_Turbo03, HP_CD_Turbo04, HP_CD_Turbo05, HP_CD_Turbo06, HP_CD_Turbo07, HP_CD_Turbo08, HP_CD_Turbo09, HP_CD_Turbo10, HP_CD_Turbo11, HP_CD_Turbo12, HP_CD_Torpedo_01, HP_CD_Torpedo_02, HP_CD_Engine_01, HP_CD_Engine_02
+		</HardPoints>
+
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Planets/>
+		<GUI_Row>1</GUI_Row>
+		<Slice_Cost_Credits/>
+		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<Piracy_Value_Credits>1</Piracy_Value_Credits>
+		<Score_Cost_Credits>6820</Score_Cost_Credits>
+		<Space_Override_Population_Value/>
+		<Tactical_Health>6500</Tactical_Health>
+		<Armor_Type>ArmourS_Capital</Armor_Type>
+		<Shield_Points>7500</Shield_Points>
+		<Shield_Refresh_Rate>52.5</Shield_Refresh_Rate>
+		<Shield_Armor_Type>ShieldS_Capital</Shield_Armor_Type>
+		<Target_Bones>COLLISON</Target_Bones>
+		<Ship_Class>capital</Ship_Class>
+		<CategoryMask>Capital | AntiCorvette | AntiFrigate</CategoryMask>
+		<Ranking_In_Category>3</Ranking_In_Category>
+		<Formation_Priority>1</Formation_Priority>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Is_Escort>no</Is_Escort>
+		<Is_Bomber>no</Is_Bomber>
+		<Surface_Bombardment_Capable>yes</Surface_Bombardment_Capable>
+
+		<MovementClass> Space </MovementClass>
+		<Space_Layer> Capital </Space_Layer>
+		<Layer_Z_Adjust>-300.0</Layer_Z_Adjust>
+		<Has_Space_Evaluator>True</Has_Space_Evaluator>
+
+		<No_Colorization_Color/>
+		<Scale_Factor>2</Scale_Factor>
+		<Select_Box_Scale>2400</Select_Box_Scale>
+		<Select_Box_Z_Adjust>-50</Select_Box_Z_Adjust>
+		<Size_Value>8</Size_Value>
+	
+		<Max_Speed>5.0</Max_Speed>
+		<Max_Thrust>0.25</Max_Thrust>
+		<OverrideAcceleration>0.055</OverrideAcceleration>
+		<OverrideDeceleration>0.11</OverrideDeceleration>
+		<Max_Rate_Of_Turn>0.3</Max_Rate_Of_Turn>
+		<Stopped_Rate_Of_Turn>0.3</Stopped_Rate_Of_Turn>
+		<Mass>0.999</Mass>
+		<Min_Speed_Fraction_For_Turn>0.0</Min_Speed_Fraction_For_Turn>
+		<Max_Rate_Of_Roll>0.1</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>5</Bank_Turn_Angle>
+		<Hyperspace>Yes</Hyperspace>
+		<Hyperspace_Speed>1.5</Hyperspace_Speed>		
+
+		<AI_Combat_Power>3307</AI_Combat_Power>
+		<Property_Flags> Boardable </Property_Flags>
+		<Build_Cost_Credits>7500</Build_Cost_Credits>
+		<Build_Time_Seconds>132</Build_Time_Seconds>
+		<Maintenance_Cost>79</Maintenance_Cost>
+		<Population_Value>34</Population_Value>
+
+		<Energy_Capacity>8000</Energy_Capacity>
+		<Energy_Refresh_Rate>800</Energy_Refresh_Rate>
+		<Damage>70</Damage>
+		<Squadron_Capacity>40</Squadron_Capacity>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Vehicle_Turret_Target>yes</Ground_Vehicle_Turret_Target>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<Targeting_Max_Attack_Distance>2600.0</Targeting_Max_Attack_Distance>
+		<Targeting_Priority_Set>AntiFrigate</Targeting_Priority_Set>
+		<Custom_Hard_XExtent>1.0</Custom_Hard_XExtent>
+		<Custom_Hard_YExtent>1.0</Custom_Hard_YExtent>
+		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>		
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Name>i_radar_praetor.tga</Radar_Icon_Name>
+		<Radar_Icon_Size>0.068 0.068</Radar_Icon_Size>
+
+		<Space_FOW_Reveal_Range>40000.0</Space_FOW_Reveal_Range>
+		<Dense_FOW_Reveal_Range_Multiplier>1.00</Dense_FOW_Reveal_Range_Multiplier>
+		<Multisample_FOW_Check>Yes</Multisample_FOW_Check>
+		<Visible_On_Radar_When_Fogged>true</Visible_On_Radar_When_Fogged>
+
+		<Minimum_Follow_Distance>1000.0</Minimum_Follow_Distance>
+		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>1000.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
+		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Death_Clone>Damage_Normal, Large_Explosion_Space</Death_Clone>
+
+		
+		
+		<Starting_Spawned_Units_Tech_0>Aurek_Starfighter_Squadron_Double, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Torrent_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Nimbus_V_Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>		
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_GT_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
+
+		
+		<Reserve_Spawned_Units_Tech_0>Aurek_Starfighter_Squadron_Double, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Torrent_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_GT_Bomber_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+
+		
+	</SpaceUnit>
+
+
 	<SpaceUnit Name="Modernized_Procurator">
 		<Text_ID>TEXT_UNIT_MODERNIZED_PROCURATOR</Text_ID>
 		<Encyclopedia_Unit_Class>Ship Crews Cost: 940</Encyclopedia_Unit_Class>
@@ -7576,8 +11245,8 @@
 		<Build_Time_Seconds>135</Build_Time_Seconds>
 		<Slice_Cost_Credits/>
 		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_Three | Imperial_Proteus_Shipyard_Level_Four,
-		AI_Category_Dummy | Capital_Category_Dummy
+		Imperial_Proteus_Shipyard_Level_Four,
+		AI_Category_Dummy | Dreadnought_Category_Dummy
 		</Required_Special_Structures>
 		<Build_Time_Reduced_By_Multiple_Factories>yes</Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
@@ -7624,11 +11293,6 @@
 		HP_Procurator_Proton06
 
 		</HardPoints>
-
-		<Required_Special_Structures>
-		Imperial_Proteus_Shipyard_Level_Four,
-		AI_Category_Dummy | Dreadnought_Category_Dummy
-		</Required_Special_Structures>
 
 		<Required_Planets/>
 
@@ -7823,7 +11487,7 @@
 
 		<HardPoints>
 			HP_Procurator_Turbo01, HP_Procurator_Turbo02, HP_Procurator_Turbo03, HP_Procurator_Turbo04, HP_Procurator_Turbo05, HP_Procurator_Turbo06, HP_Procurator_Turbo07, HP_Procurator_Turbo08,
-			HP_Procurator_Turbo09, HP_Procurator_Turbo10, HP_Procurator_Turbo11, HP_Procurator_Turbo12, HP_Procurator_Turbo13, HP_Procurator_Turbo14, HP_Procurator_Turbo15, HP_Procurator_Turbo16, HP_Procurator_Turbo17 HP_Procurator_Turbo18, HP_Procurator_Turbo19, HP_Procurator_Turbo20, HP_Procurator_Turbo21, HP_Procurator_Turbo22,
+			HP_Procurator_Turbo09, HP_Procurator_Turbo10, HP_Procurator_Turbo11, HP_Procurator_Turbo12, HP_Procurator_Turbo13, HP_Procurator_Turbo14, HP_Procurator_Turbo15, HP_Procurator_Turbo16, HP_Procurator_Turbo17, HP_Procurator_Turbo18, HP_Procurator_Turbo19, HP_Procurator_Turbo20, HP_Procurator_Turbo21, HP_Procurator_Turbo22,
 			HP_Procurator_Proton01, HP_Procurator_Proton02, HP_Procurator_Proton03, HP_Procurator_Proton04, HP_Procurator_Proton05, HP_Procurator_Proton06, 
 			HP_Procurator_Hangar, HP_Procurator_Engine01, HP_Procurator_Engine02
 		</HardPoints>
@@ -8221,11 +11885,10 @@
 		</Abilities>
 	</SpaceUnit>
 	
-	<SpaceUnit Name="Imperial_I_Star_Destroyer_Hero_Refit_Proteus">
+	<SpaceUnit Name="Imperial_I_Star_Destroyer_Upgunned">
 		<Variant_Of_Existing_Type>Imperial_I_Star_Destroyer</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER_X</Text_ID>
 		<Encyclopedia_Text>
-		TEXT_TOOLTIP_SEPARATOR_BIO_BLOCK
 		TEXT_TOOLTIP_STAR_DESTROYER_X
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
 		TEXT_TOOLTIP_STAR_DESTROYER_X_HULL

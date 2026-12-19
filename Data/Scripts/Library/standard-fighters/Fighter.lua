@@ -146,14 +146,15 @@ return {
 			SCREED = {"ATL_INTERCEPTOR_SQUADRON", false},
 			NIVERS = {"MODERNIZED_Z95_HEADHUNTER_SQUADRON", false},
 			COMPNOR = {"HOWLRUNNER_SQUADRON", false},
-			MINOS = {"SHIELDED_MISSILE_TIE_FIGHTER_SQUADRON", false},
+			MINOS = {"MODERNIZED_Z95_HEADHUNTER_SQUADRON", false},
 			TATOOINE = {"NIMBUS_V_WING_ESK_SQUADRON", false},
 			TRAX = {"", false},	
 			DROMMEL = {"HOWLRUNNER_SQUADRON", false},				
 			BATCH = {"MISSILE_TIE_FIGHTER_SQUADRON", false,
 					{"BatchFighters", "TIE_X1_SQUADRON", false}}, --research 1		
 			IMPERIAL_CORELLIA = {"", false},
-			ALLIED_TION = {"HOWLRUNNER_SQUADRON", false},																							
+			ALLIED_TION = {"HOWLRUNNER_SQUADRON", false},		
+			RHAMALAI = {"", false},																									
 		}
 		
 		if owner == "IMPERIAL_PROTEUS" then

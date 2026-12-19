@@ -2475,7 +2475,7 @@
 		Procurator_Battlecruiser,						Data\ShipNames\Procurator.txt,
 		Modernized_Procurator,							Data\ShipNames\Procurator.txt,
 		Imperial_II_Star_Destroyer_Ion,					Data\ShipNames\Star_Destroyer.txt,
-		Imperial_I_Star_Destroyer_Hero_Refit_Proteus,	Data\ShipNames\Star_Destroyer.txt,
+		Imperial_I_Star_Destroyer_Upgunned,	Data\ShipNames\Star_Destroyer.txt,
 		Bayonet_Cruiser,								Data\ShipNames\tartan_patrol_cruiser.txt,
 		Mansk_Frigate,									Data\ShipNames\Pursuit.txt,
 		Hornet_Assault_Carrier,							Data\ShipNames\Beta_Cruiser.txt,
@@ -2490,7 +2490,8 @@
 		Crusader_Gunship_Pirate,						Data\ShipNames\Crusader.txt,
 		Zeta_Strike,									Data\ShipNames\Strike_Cruiser.txt,
 		Providence_Carrier_Destroyer_Pirate,			Data\ShipNames\Providence.txt,
-		Refit_Venator_Star_Destroyer_Proteus,			Data\ShipNames\Venator.txt,
+		Venator_Ion_Refit,								Data\ShipNames\Venator.txt,
+		Venator_Zeta,									Data\ShipNames\Venator.txt,
 		Vector_Star_Destroyer,							Data\ShipNames\victory_destroyer_II.txt,
 		Victory_I_Star_Destroyer_Patrol,				Data\ShipNames\Victory_Destroyer.txt,
 		Imperial_II_Star_Destroyer_Sentry,				Data\ShipNames\Star_Destroyer.txt,
@@ -2513,7 +2514,10 @@
 		Invincible_Cruiser_Tender, 						Data\ShipNames\Invincible.txt,
 		Invincible_Cruiser_Modernized, 					Data\ShipNames\Invincible.txt,
 		Nebulon_B2, 									Data\ShipNames\Nebulon_B_Frigate.txt,
-		Nebulon_B2, 									Data\ShipNames\Carrack.txt,
+		Mini_Carrack, 									Data\ShipNames\Carrack.txt,
+		Crusader_Gunboat,								Data\ShipNames\Crusader.txt,
+		Super_Transport_VI_Tender, 						Data\ShipNames\Super_Transport_VI.txt,
+		Utapau_DHC,										Data\ShipNames\Dreadnaught_Republic.txt,
 	</ShipNameTextFiles>
 
 	<!-- Main menu in-game demo/attract playback -->

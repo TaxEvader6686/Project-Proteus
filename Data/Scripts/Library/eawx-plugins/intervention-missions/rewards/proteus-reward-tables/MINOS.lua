@@ -21,7 +21,7 @@ return {
 			{"Vector_Star_Destroyer", 2},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -47,7 +47,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},			
 		}
 	},
@@ -73,7 +73,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},		
 		}
 	},
@@ -99,7 +99,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -125,7 +125,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -151,7 +151,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -177,7 +177,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -203,7 +203,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -229,7 +229,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -255,7 +255,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},
@@ -281,7 +281,7 @@ return {
 			{"Vector_Star_Destroyer", 3},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
-			{"Imperial_I_Star_Destroyer_Hero_Refit_Proteus", 1},
+			{"Imperial_I_Star_Destroyer_Upgunned", 1},
 			{"Imperial_I_Star_Destroyer_Carrier", 1},
 		}
 	},

@@ -127,7 +127,8 @@ return {
 			BATCH = {"TIE_BOMBER_SQUADRON", false,
 					{"BatchFighters", "SCIMITAR_SQUADRON", false}}, --research 1		
 			IMPERIAL_CORELLIA = {"", false},	
-			ALLIED_TION = {"STARWING_SQUADRON", false},								
+			ALLIED_TION = {"STARWING_SQUADRON", false},			
+			RHAMALAI = {"", false},									
 		}
 		
 		if simpletypes[owner] then

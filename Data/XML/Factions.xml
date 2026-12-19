@@ -323,7 +323,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -336,7 +336,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Vector_Star_Destroyer,
 			Picket_DHC,
 			Modernized_DHC,
@@ -355,6 +356,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 			Agamar_Mephitis,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Red </Bombardment_Projectile>
@@ -1218,7 +1221,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -1231,7 +1234,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Vector_Star_Destroyer,
 			Picket_DHC,
 			Modernized_DHC,
@@ -1249,6 +1253,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Green </Bombardment_Projectile>
@@ -2460,7 +2466,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -2473,7 +2479,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Vector_Star_Destroyer,
 			Picket_DHC,
 			Modernized_DHC,
@@ -2491,6 +2498,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Gold </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -3232,7 +3241,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -3245,7 +3254,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -3259,6 +3269,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Green </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -4018,7 +4030,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -4031,7 +4043,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -4045,6 +4058,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Green </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -4802,7 +4817,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -4815,7 +4830,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -4829,6 +4845,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Green </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -5586,7 +5604,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -5599,7 +5617,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -5613,6 +5632,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Green </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -6566,7 +6587,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -6579,7 +6600,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -6593,6 +6615,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Red </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -7236,7 +7260,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -7249,7 +7273,9 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
+			Venator_Zeta,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -7263,6 +7289,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Gold </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -7769,7 +7797,7 @@
 			Acclamator_I_Supercruiser,
 			Venator_8X,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
 			DHC_Interdictor,
@@ -7782,7 +7810,8 @@
 			Victory_II_Carrier,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,
 			Victory_I_Star_Destroyer_Patrol,
 			Imperial_II_Star_Destroyer_Sentry,
 			Venator_Star_Destroyer_Patrol,
@@ -7796,6 +7825,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 		</Bombardment_Required_Orbital_Ships>
 		<Bombardment_Projectile> Proj_Bombardment_Turbolaser_Blue </Bombardment_Projectile>
 		<Bombardment_Particle> Bombard_Particle_Effect </Bombardment_Particle>
@@ -9893,7 +9924,7 @@
 			Venator_8X,
 			Procurator_Battlecruiser,
 			Imperial_II_Star_Destroyer_Ion,
-			Imperial_I_Star_Destroyer_Hero_Refit_Proteus,
+			Imperial_I_Star_Destroyer_Upgunned,
 			Bayonet_Cruiser,
 			Hornet_Assault_Carrier,
 			Tapani_Assault_Frigate,
@@ -9922,7 +9953,8 @@
 			Carrack_Cruiser_Zeta,
 			Zeta_Strike,
 			Providence_Carrier_Destroyer_Pirate,
-			Refit_Venator_Star_Destroyer_Proteus,
+			Venator_Ion_Refit,
+			Venator_Zeta,,
 			Vector_Star_Destroyer,
 			Comeg_Ostrander,
 			Picket_DHC,
@@ -9941,6 +9973,8 @@
 			Invincible_Cruiser_Tender,
 			Invincible_Cruiser_Modernized,
 			Nebulon_B2,
+			Crusader_Gunboat,
+			Utapau_DHC,
 			Destruction1214,
 			Rook_Frostfire,
 			TaxEvader_SynTax_Error,

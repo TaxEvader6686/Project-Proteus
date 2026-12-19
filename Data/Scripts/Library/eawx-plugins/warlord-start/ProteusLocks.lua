@@ -86,7 +86,7 @@ return {
 		"Acclamator_I_Support",
 		"New_Republic_MPTL_Company", "XR85_Company",
 		--Elrood Sector added units
-		"Venator_8X", "Imperial_I_Star_Destroyer_Hero_Refit_Proteus", "Imperial_II_Star_Destroyer_Ion",
+		"Venator_8X", "Imperial_I_Star_Destroyer_Upgunned", "Imperial_II_Star_Destroyer_Ion",
 		"AT_AT_Walker_IC_Company",
 		--Imperial Bakura added units
 		"Namana_Cruiser_Proteus", "Bakura_Destroyer_Proteus", "DHC_Carrier_Upgrade",
@@ -116,7 +116,7 @@ return {
 		"Diamond_Frigate", "Providence_Carrier_Destroyer",
 		"Imperial_AAT_Company", "HAGM_Company",
 		--Kaarenth added units
-		"Hornet_Assault_Carrier", "Refit_Venator_Star_Destroyer_Proteus", "Super_Transport_XI_Missile_Pirate", "Carrack_Cruiser_Zeta", "Strike_Cruiser", "Crusader_Gunship_Pirate", "Providence_Carrier_Destroyer_Pirate", "Dauntless", "Liberator_Cruiser",
+		"Hornet_Assault_Carrier", "Venator_Ion_Refit", "Super_Transport_XI_Missile_Pirate", "Carrack_Cruiser_Zeta", "Strike_Cruiser", "Crusader_Gunship_Pirate", "Providence_Carrier_Destroyer_Pirate", "Dauntless", "Liberator_Cruiser",
 		--Antemeridiean Sector added units
 		"X4_Gunship_Group",
 		"New_Republic_T47_Airspeeder_Company",

@@ -391,6 +391,7 @@
 		<IsDeathClone> true </IsDeathClone>
 		<Presence_Range>200.0</Presence_Range>
 	</Death_Clone>
+
 	<Death_Clone Name="HAG_Deployed_Death_Clone">
 		<Variant_Of_Existing_Type>HAG</Variant_Of_Existing_Type>
 		<CategoryMask>None</CategoryMask>
@@ -406,6 +407,13 @@
 		<Death_SFXEvent_End_Die>Unit_Calamari_Death_SFX</Death_SFXEvent_End_Die>
 		<IsDeathClone> true </IsDeathClone>
 		<Presence_Range>200.0</Presence_Range>
+	</Death_Clone>
+
+	<Death_Clone Name="Dreadnaught_Utapau_Death_Clone">
+		<Space_Model_Name>Dreadnaught_Carrier_D.alo</Space_Model_Name>
+		<Scale_Factor>0.58</Scale_Factor>
+		<Specific_Death_Anim_Type>DIE</Specific_Death_Anim_Type>
+		<Specific_Death_Anim_Index />
 	</Death_Clone>
 
 </Death_Clones_Space>
