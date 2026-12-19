@@ -2788,8 +2788,7 @@
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>3550.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
-				
-	<Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
+    <Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
     </HardPoint>
     
     <HardPoint Name="HP_Derriphan_Laser_01">
@@ -2872,9 +2871,9 @@
 		<Fire_Inaccuracy_Distance> Frigate, 3.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Capital, 6.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 10.0 </Fire_Inaccuracy_Distance>
-    </HardPoint>
-
-    <HardPoint Name="HP_Derriphan_Rapid_02">
+  </HardPoint>
+  
+  <HardPoint Name="HP_Derriphan_Rapid_02">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>

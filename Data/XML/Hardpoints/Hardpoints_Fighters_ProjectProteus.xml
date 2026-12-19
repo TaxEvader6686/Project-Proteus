@@ -2544,9 +2544,11 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
 	</HardPoint>
 
-<!-- Sith Bomber -->
+	<!-- Sith Bomber -->
+
 	<!-- Slightly upgraded from RevRev as to not be completely useless -->
-	<HardPoint Name="HP_Sith_Bomber_00">
+
+		<HardPoint Name="HP_Sith_Bomber_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>
@@ -2633,7 +2635,8 @@
 		<Allow_Opportunity_Fire_When_Idle>False</Allow_Opportunity_Fire_When_Idle>
     </HardPoint>
 
-<!-- Sith Interceptor -->
+		<!-- Sith Interceptor -->
+
 	<HardPoint Name="HP_Sith_Interceptor_00">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
