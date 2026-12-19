@@ -2893,7 +2893,7 @@
         <Fire_Range_Distance>500.0</Fire_Range_Distance>
 		
         <Fire_SFXEvent>Unit_MPTL_Tank_Fire</Fire_SFXEvent>
-		<Fire_Category_Restrictions> Infantry, LandHero, Structure, Vehicle </Fire_Category_Restrictions>
+		<Fire_Category_Restrictions>Infantry, InfantryHero, Structure, Vehicle, VehicleHero</Fire_Category_Restrictions>
 		
 		<Fire_Inaccuracy_Distance> Air, 5.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
