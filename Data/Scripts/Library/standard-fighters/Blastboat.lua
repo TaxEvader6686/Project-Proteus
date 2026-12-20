@@ -122,6 +122,7 @@ return {
 			BATCH = {"TIE_PHANTOM_SQUADRON", false},	
 			IMPERIAL_CORELLIA = {"", false},		
 			ALLIED_TION = {"FIRESPRAY_GUNSHIP_SQUADRON", false},	
+			RHAMALAI = {"", false},	
 		}
 		
 		if owner == "IMPERIAL_PROTEUS" then

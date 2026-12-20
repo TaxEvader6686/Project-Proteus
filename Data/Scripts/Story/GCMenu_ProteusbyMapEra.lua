@@ -1512,4 +1512,21 @@ return {
 			["9ABY"] = true
 		}
 	},
+
+	["RHAMALAI"] = {
+		
+		["KnownLarge"] = {
+			["4ABY"] = true
+			,["6ABY"] = true
+		}
+		,["FullMedium"] = {
+			["4ABY"] = true
+			,["6ABY"] = true
+		}
+		,["WesternReaches"] = {
+			["4ABY"] = true
+			,["6ABY"] = true			
+		}
+
+	},
 }

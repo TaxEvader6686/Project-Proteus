@@ -124,7 +124,8 @@ return {
 			BATCH = {"TIE_HEAVY_BOMBER_SQUADRON", false,
 					{"BatchFighters", "TIE_TERROR_SQUADRON", false}}, --research 1
 			IMPERIAL_CORELLIA = {"", false},	
-			ALLIED_TION = {"SCURRG_H6_PROTOTYPE_SQUADRON", false},																			
+			ALLIED_TION = {"SCURRG_H6_PROTOTYPE_SQUADRON", false},		
+			RHAMALAI = {"", false},																					
 		}
 		
 		if owner == "IMPERIAL_PROTEUS" then

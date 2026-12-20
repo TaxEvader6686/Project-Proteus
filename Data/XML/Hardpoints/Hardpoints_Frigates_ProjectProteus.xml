@@ -5628,8 +5628,8 @@
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Gravity_Well_Death</Death_Explosion_SFXEvent> <!-- STUBBED PLACEHOLDER -->
 	</HardPoint>
 
-<!-- Heavy Strike Cruiser -->
-
+	<!-- Heavy Strike Cruiser/Carrier -->
+  <!-- Check if bone b is actually need for certain turbo laser hardpoints -->
 	<HardPoint Name="HP_HeavyStrike_Hangar">
 		<Type> HARD_POINT_FIGHTER_BAY </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -5645,12 +5645,12 @@
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Gravity_Well_Death</Death_Explosion_SFXEvent>
 	</HardPoint>
 
-	<HardPoint Name="HP_HeavyStrike_Engines">
+		 <HardPoint Name="HP_HeavyStrike_Engines">
 		<Type> HARD_POINT_ENGINE </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
@@ -5665,7 +5665,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
@@ -5675,7 +5675,7 @@
 		<Damage_Particles>TURBO_00</Damage_Particles>
 
 		<Fire_Bone_A>TURBO_00</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_00</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>180</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Blue_Heavy</Fire_Projectile_Type>
@@ -5702,7 +5702,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Laser_Death</Death_Explosion_SFXEvent>
@@ -5712,7 +5712,7 @@
 		<Damage_Particles>TURBO_01</Damage_Particles>
 
 		<Fire_Bone_A>TURBO_01</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_01</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>180</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Blue_Heavy</Fire_Projectile_Type>
@@ -5739,17 +5739,17 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT_QUAD</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 
 		<Attachment_Bone>TURBO_02</Attachment_Bone>
 		<Collision_Mesh>TURBO_02</Collision_Mesh>
-		<Damage_Particles>TURBO_02</Damage_Particles>
+		<Damage_Particles></Damage_Particles>
 
 		<Fire_Bone_A>TURBO_02</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_02</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>190.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Quad_Light</Fire_Projectile_Type>
@@ -5757,7 +5757,7 @@
 		<Fire_Max_Recharge_Seconds>2.25</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>2</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
-		<Fire_Range_Distance>2550.0</Fire_Range_Distance>
+		<Fire_Range_Distance>3100.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
 
 		<Fire_Inaccuracy_Distance> Fighter, 40.0 </Fire_Inaccuracy_Distance>
@@ -5771,12 +5771,12 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<HardPoint Name="HP_HeavyStrike_Turbo03">
+		<HardPoint Name="HP_HeavyStrike_Turbo03">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT_QUAD</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -5786,7 +5786,7 @@
 		<Damage_Particles>TURBO_03</Damage_Particles>
 
 		<Fire_Bone_A>TURBO_03</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_03</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>190.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Quad_Light</Fire_Projectile_Type>
@@ -5794,7 +5794,7 @@
 		<Fire_Max_Recharge_Seconds>2.25</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>2</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
-		<Fire_Range_Distance>2550.0</Fire_Range_Distance>
+		<Fire_Range_Distance>3100.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
 
 		<Fire_Inaccuracy_Distance> Fighter, 40.0 </Fire_Inaccuracy_Distance>
@@ -5823,7 +5823,7 @@
 		<Damage_Particles>ION_00</Damage_Particles>
 
 		<Fire_Bone_A>ION_00</Fire_Bone_A>
-		<Fire_Bone_B>ION_00</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>165.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Dual_Medium</Fire_Projectile_Type>
@@ -5860,7 +5860,7 @@
 		<Damage_Particles>ION_01</Damage_Particles>
 
 		<Fire_Bone_A>ION_01</Fire_Bone_A>
-		<Fire_Bone_B>ION_01</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>165.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Dual_Medium</Fire_Projectile_Type>
@@ -5918,17 +5918,17 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT_QUAD</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
 
 		<Attachment_Bone>TURBO_00</Attachment_Bone>
 		<Collision_Mesh>TURBO_00</Collision_Mesh>
-		<Damage_Particles>TURBO_00</Damage_Particles>
+		<Damage_Particles></Damage_Particles>
 
 		<Fire_Bone_A>TURBO_00</Fire_Bone_A>
-		<Fire_Bone_B>TURBO_00</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>190.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green_Quad_Light</Fire_Projectile_Type>
@@ -5950,12 +5950,12 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<HardPoint Name="HP_HeavyStrike_Turbo05">
+		<HardPoint Name="HP_HeavyStrike_Turbo05">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_LIGHT_QUAD</Tooltip_Text>
-		<Health>244.4</Health>
+		<Health>244.44</Health>
 
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -6024,7 +6024,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<HardPoint Name="HP_HeavyStrike_Turbo07">
+		<HardPoint Name="HP_HeavyStrike_Turbo07">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -6059,7 +6059,7 @@
 		<Fire_Inaccuracy_Distance> Frigate, 10.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.0 </Fire_Inaccuracy_Distance>
-	</HardPoint>
+	</HardPoint>	
 
 	<HardPoint Name="HP_HeavyStrike_Ion02">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
@@ -6076,7 +6076,7 @@
 		<Damage_Particles>ION_00</Damage_Particles>
 
 		<Fire_Bone_A>ION_00</Fire_Bone_A>
-		<Fire_Bone_B>ION_00</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>165.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Light</Fire_Projectile_Type>
@@ -6098,6 +6098,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
+
 	<HardPoint Name="HP_HeavyStrike_Ion03">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -6113,7 +6114,7 @@
 		<Damage_Particles>ION_01</Damage_Particles>
 
 		<Fire_Bone_A>ION_01</Fire_Bone_A>
-		<Fire_Bone_B>ION_01</Fire_Bone_B>
+		<Fire_Bone_B></Fire_Bone_B>
 		<Fire_Cone_Width>165.0</Fire_Cone_Width>
 		<Fire_Cone_Height>180.0</Fire_Cone_Height>
 		<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Light</Fire_Projectile_Type>
@@ -6925,5 +6926,6 @@
 		<Death_Explosion_Particles> Medium_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
 	</HardPoint>
+
 
 </HardPoints>

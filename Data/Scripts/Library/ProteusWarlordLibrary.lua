@@ -39,7 +39,7 @@ return {
 			UnlockList = {
 				-- Space
 				"IPV1", "Tartan_Patrol_Cruiser", "Raider_II_Corvette", "Carrack_Cruiser", "Strike_Cruiser_Light", "Strike_Cruiser", "Strike_Interdictor", "Victory_II_Frigate",
-				"Proteus_Cargo_Ship", "Acclamator_II", "Gladiator_II", "Victory_II_Star_Destroyer", "Heavy_Strike_Cruiser", 
+				"Proteus_Cargo_Ship", "Acclamator_II", "Gladiator_II", "Victory_II_Star_Destroyer", "Heavy_Strike_Cruiser", "Heavy_Strike_Carrier", 
 				"Imperial_II_Star_Destroyer_Ion", "Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer", 
 				"Allegiance_Battlecruiser", "Torpedo_Sphere", "Bellator_Star_Dreadnought",
 				-- Ground
@@ -61,7 +61,7 @@ return {
 			HeroList = {"Balrekk_Team", "Vorrel_Team"},
 			UnlockList = {
 				-- Space
-				"YE_4_Group", "Gamma_ATR_6_Group", "IPV1", "Carrack_Cruiser", "Arquitens", "Victory_II_Frigate", "Quasar", "Strike_Interdictor", 
+				"Gamma_Shuttle_B_Group", "IPV1", "Carrack_Cruiser", "Arquitens", "Victory_II_Frigate", "Quasar", "Strike_Interdictor", 
 				"Neutron_Star", "Gladiator_I", "Acclamator_II", "Victory_I_Star_Destroyer", "Victory_II_Star_Destroyer", 
 				"Imperial_I_Star_Destroyer", "Tector_Star_Destroyer", "Acclamator_Battleship",
 				"Allegiance_Battlecruiser", "Praetor_II_Battlecruiser",
@@ -174,7 +174,7 @@ return {
 			RemoveList = {"Krennel_Reckoning"},
 			UnlockList = {
 				-- Space
-				"Beta_ETR_3_Group", "Raider_I_Corvette", "Lancer_Frigate", "Carrack_Cruiser", "Marauder_Cruiser", "Imperial_Nebulon_B", "Ton_Falk_Escort_Carrier", "Eidolon",
+				"Beta_Shuttle_Group", "Raider_I_Corvette", "Lancer_Frigate", "Carrack_Cruiser", "Marauder_Cruiser", "Imperial_Nebulon_B", "Ton_Falk_Escort_Carrier", "Eidolon",
 				"Imperial_DHC","Neutron_Star_Tender","Vindicator_Cruiser","Immobilizer_418","Victory_II_Star_Destroyer","Procursator_Star_Destroyer",
 				"Interdictor_Star_Destroyer", "Imperial_I_Star_Destroyer","Imperial_II_Star_Destroyer","Tector_Star_Destroyer",
 				"Allegiance_Battlecruiser","Executor_Star_Dreadnought",
@@ -381,7 +381,7 @@ return {
 			Planets = {"RZ7"},
 			LeaderTable= {["ENNIX_DEVIAN_TEAM"] = {"ENNIX_DEVIAN"}},
 			LeaderEndingNames = {"Emperor Devian"},
-			HeroList = {"Ennix_Devian_Team", "Ulcane_Dissension", "Kiara_Schmong", "Ree_Shala_Team", "T11", "Mahkkar"},
+			HeroList = {"Ennix_Devian_Team", "Ulcane_Dissension", "Kiara_Schmong", "Ree_Shala_Team", "T11", "Mahkkar", "Arden_Lyn_Team"},
 			UnlockList = {
 				-- Space 
 				"Imperial_Boarding_Shuttle", "Delta_JV7_Group", "IPV1_Zeta", "Quasar_Tender", "Carrack_Cruiser_Zeta", "Strike_Cruiser", "Quasar", "Crusader_Gunship_Pirate", "Proteus_Kaloth",
@@ -439,7 +439,7 @@ return {
 				-- Space
 				"YZ_775_Freighter_Group", "Imperial_CR90", "Ipv1_Gunboat_Proteus", "Proteus_Kaloth", "Interceptor_IV_Frigate", "Tartan_Patrol_Cruiser", "Starbolt", "Victory_I_Frigate", "CC7700",
 				"Acclamator_Patrol_Refit", "Acclamator_II", "Pursuit_Light_Cruiser", "Super_Transport_XI_Modified_Pirate", "Lictor", "Neutron_Star", "Space_Arc_Cruiser", "Victory_I_Star_Destroyer", "Venator_Star_Destroyer",
-				"Imperial_I_Star_Destroyer_Carrier", "Imperial_II_Star_Destroyer", "Tector_Star_Destroyer", "Secutor_Star_Destroyer", 
+				"Imperial_I_Star_Destroyer_Carrier", "Imperial_II_Star_Destroyer", "Tector_Star_Destroyer", "Secutor_Star_Destroyer",
 				"Communications_Battlecruiser", "Executor_Star_Dreadnought",
 				-- Ground
 				"Imperial_Army_Trooper_Company", "Imperial_AT_AP_Walker_Company", "Trandoshan_Hunter_Company", "Imperial_Scout_Trooper_Company", "Republic_BARC_Company", 
@@ -519,7 +519,7 @@ return {
 			UnlockList = {
 				{
 					-- Space
-					"VT49_Decimator_Group", "Imperial_CR90", "Raider_II_Corvette", "Lancer_Frigate", "Imperial_Nebulon_B", "Strike_Cruiser", "Ton_Falk_Escort_Carrier",
+					"Gamma_Shuttle_A_Group", "Imperial_CR90", "Raider_II_Corvette", "Lancer_Frigate", "Imperial_Nebulon_B", "Strike_Cruiser", "Ton_Falk_Escort_Carrier",
 					"Immobilizer_418_Refit", "Proteus_Cargo_Ship", "Vindicator_Carrier", "Imperial_II_Frigate", "Victory_I_Fleet_Star_Destroyer", "Victory_II_Star_Destroyer",
 					"Interdictor_Star_Destroyer", "Imperial_I_Star_Destroyer_Carrier", "Imperial_II_Star_Destroyer",
 					"Allegiance_Battlecruiser", "Sorannan_Star_Destroyer", "Altor_Carrier", "Shadow_Vengeance_Star_Dreadnought",
@@ -751,7 +751,7 @@ return {
 			HeroList = {"Owen_Team", "Sahreel_Impending_Doom"},
 			UnlockList = {
 				-- Space	
-				"Gamma_ATR_6_Group", "IPV1", "Lancer_Frigate", "Carrack_Cruiser", "CEC_Light_Cruiser", "Strike_Cruiser", "Star_Galleon",
+				"Gamma_Personnel_Carrier_Group", "Gamma_ATR_6_Group", "IPV1", "Lancer_Frigate", "Carrack_Cruiser", "CEC_Light_Cruiser", "Strike_Cruiser", "Star_Galleon",
 				"Imperial_DHC", "Gladiator_I", "Immobilizer_418", "Bulwark_I", "Victory_I_Star_Destroyer", 
 				"Bulwark_II", "Secutor_Star_Destroyer", 
 				"Bulwark_III", "Praetor_II_Battlecruiser", "Bellator_Star_Dreadnought",
@@ -961,7 +961,7 @@ return {
 			HeroList = {"Tzenkens_Atlas"},
 			UnlockList = {
 				-- Space	
-				"Beta_ETR_3_Group", "Raider_I_Corvette", "Raider_II_Corvette", "Tartan_Patrol_Cruiser", "Eidolon", 
+				"Beta_Torpedo_Boat_Group", "Raider_I_Corvette", "Raider_II_Corvette", "Tartan_Patrol_Cruiser", "Eidolon", 
 				"Vector_Star_Destroyer", "Victory_II_Carrier", "Procursator_Star_Destroyer", 
 				"Imperial_II_Star_Destroyer", "Secutor_Star_Destroyer", "Interdictor_Star_Destroyer", "Imperial_II_Star_Destroyer_Ion", 
 				"Praetor_I_Battlecruiser", "Praetor_II_Battlecruiser", "Praetor_Carrier_Battlecruiser", "Altor_Replenishment_Ship", "Assertor_Star_Dreadnought", 
@@ -1145,7 +1145,7 @@ return {
 			HeroList = {"Kiez_Empire", "Wermis_Empire"},
 			UnlockList = {
 				-- Space
-				"Delta_JV7_Group", "Bayonet_Cruiser", "Lancer_Frigate", "Surveyor_Frigate", "Victory_II_Frigate",
+				"Gamma_Shuttle_A_Group", "Bayonet_Cruiser", "Lancer_Frigate", "Surveyor_Frigate", "Victory_II_Frigate",
 				"Acclamator_I_Assault", "Acclamator_I_Carrier", "Imperial_DHC", "Acclamator_I_Support", "Victory_I_Star_Destroyer", "Procursator_Star_Destroyer",
 				"Imperial_II_Star_Destroyer", "Interdictor_Star_Destroyer", "Tector_Star_Destroyer", "Invincible_Cruiser_Modernized",
 				"Allegiance_Battlecruiser", "Lucrehulk_Auxiliary_Proteus", "Praetor_II_Battlecruiser", "Mandator_II_Dreadnought", "Assertor_Star_Dreadnought",
@@ -1256,7 +1256,7 @@ return {
 			HeroList = {"Brandei_Judicator", "Dezon_Constrainer", "Harbid_Deaths_Head", "Aban_Bellicose"}, 
 			UnlockList = {
 				-- Space 
-				"Citadel_Cruiser_Group", "Imperial_CR90", "Lancer_Frigate", "Class_C_Frigate", "Quasar", "Strike_Cruiser", "Carrack_Cruiser", "Imperial_Boarding_Shuttle",
+				"Beta_Shuttle_Group", "Imperial_CR90", "Lancer_Frigate", "Class_C_Frigate", "Quasar", "Strike_Cruiser", "Carrack_Cruiser", "Imperial_Boarding_Shuttle",
 				"Acclamator_I_Carrier", "Acclamator_I_Support", "Immobilizer_Twin_Well", "Vindicator_Cruiser", "Victory_I_Fleet_Star_Destroyer", "Venator_Ion_Refit",
 				"Imperial_I_Star_Destroyer", "Tector_Star_Destroyer", "Acclamator_Battleship",
 				"Allegiance_Battlecruiser", "Impellor_Carrier", "Praetor_II_Battlecruiser",
@@ -1357,7 +1357,7 @@ return {
 			HeroList = {{"Crueya_Vandron_Team", "Pollux_Hax_Team", "Il_Raz_EmperorsDisciple"}, [6] = {"Crueya_Vandron_Team"}},
 			UnlockList = {
 				-- Space 
-				"VT_49_Decimator_Group", "IPV1", "CR92A", "Tartan_Patrol_Cruiser", "Star_Galleon", "Arquitens_Refit", "Ton_Falk_Escort_Carrier", "Strike_Cruiser",
+				"Gamma_Shuttle_B_Group", "IPV1", "CR92A", "Tartan_Patrol_Cruiser", "Star_Galleon", "Arquitens_Refit", "Ton_Falk_Escort_Carrier", "Strike_Cruiser",
 				"Immobilizer_418_Refit", "Vindicator_Cruiser", "MTC_Sensor", "MTC_Support", "Imperial_II_Frigate", "Victory_II_Star_Destroyer", "Venator_8X",
 				"Imperial_I_Star_Destroyer", "Imperial_II_Star_Destroyer", "Imperial_I_Star_Destroyer_Carrier",
 				"Communications_Battlecruiser", "Praetor_II_Battlecruiser", "Executor_Star_Dreadnought",
@@ -1409,7 +1409,7 @@ return {
 			HeroList = {"Reder_Krieger", "Niclara_Pulsars_Revenge", "Drommel_Wolfs_Claw"},
 			UnlockList = {
 				-- Space 
-				"Delta_JV7_Group", "Customs_Corvette", "CR92A", "Ipv1_Gunboat_Proteus",  "Tartan_Patrol_Cruiser", "Star_Galleon", "Carrack_Cruiser", "Ton_Falk_Escort_Carrier", "Strike_Cruiser",
+				"Gamma_Personnel_Carrier_Group", "Customs_Corvette", "CR92A", "Ipv1_Gunboat_Proteus",  "Tartan_Patrol_Cruiser", "Star_Galleon", "Carrack_Cruiser", "Ton_Falk_Escort_Carrier", "Strike_Cruiser",
 				"Immobilizer_418", "Vindicator_Cruiser", "Victory_I_Star_Destroyer", "Victory_II_Star_Destroyer",
 				"Imperial_I_Star_Destroyer", "Imperial_II_Star_Destroyer",
 				"Torpedo_Sphere", "Sorannan_Star_Destroyer", "Executor_Star_Dreadnought",
@@ -1610,6 +1610,25 @@ return {
 			CustomRewardTable = true,
 			CustomFieldBasePad = "Field_Base_Pad_Praji",		
 		},
+	--	["RHAMALAI"] = {
+		--	FriendlyName = "Rhamalai Command",
+	--		Planets = {"SKYE"},
+		--	LeaderTable = {["YRROS_TEAM"] = {"YRROS_SA5"}},
+	--		LeaderEndingNames = {"Emperor Fel"},
+	--		HeroList = {"Yrros_Team", "Vedder_Team"},
+	--		UnlockList = {
+				-- Space 
+
+				-- Ground
+
+
+
+--			},
+	--		FactionOverride = "Rebel",
+	--		IntroText = "TEXT_CONQUEST_PROTEUS_RHAMALAI",
+--			IntroHolo = "Imperial_Army_Officer_Loop",
+--		},
+	
 		["RENDILI"] = {
 			FriendlyName = "Imperial Rendili",
 			Planets = {"RENDILI"},
