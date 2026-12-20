@@ -50,7 +50,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>2.57</AI_Combat_Power>
 
-		<Affiliation>Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Maintenance_Cost>0</Maintenance_Cost>
 
 		<Ship_Class>fighter</Ship_Class>
@@ -201,7 +201,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire, Greater_Maldrood, Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -361,7 +361,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Greater_Maldrood</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -548,7 +548,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Greater_Maldrood</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -716,7 +716,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>17.31</AI_Combat_Power>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Maintenance_Cost>0</Maintenance_Cost>
 
 		<Ship_Class>bomber</Ship_Class>
@@ -872,7 +872,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>210</Build_Cost_Credits>
@@ -1033,7 +1033,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>210</Build_Cost_Credits>
@@ -1222,7 +1222,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>210</Build_Cost_Credits>
@@ -1422,7 +1422,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>I_BUTTON_REPUBLIC_TIE_ONE.tga</Icon_Name>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<Max_Squad_Size> 12 </Max_Squad_Size>
 		<Create_Team_Type>Twin_Ion_Engine_Starfighter_Squadron_Container</Create_Team_Type>
@@ -1462,7 +1462,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>I_BUTTON_REPUBLIC_TIE_TWO.tga</Icon_Name>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<Max_Squad_Size> 24 </Max_Squad_Size>
 		<Create_Team_Type>Twin_Ion_Engine_Starfighter_Squadron_Double_Container</Create_Team_Type>
@@ -1505,7 +1505,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>I_BUTTON_REPUBLIC_TIE_HALF.tga</Icon_Name>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<Max_Squad_Size> 6 </Max_Squad_Size>
 		<Create_Team_Type>Twin_Ion_Engine_Starfighter_Squadron_Half_Container</Create_Team_Type>
@@ -1580,7 +1580,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>21.46</AI_Combat_Power>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Maintenance_Cost>0</Maintenance_Cost>
 
 		<Ship_Class>bomber</Ship_Class>
@@ -1737,7 +1737,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>210</Build_Cost_Credits>
@@ -1896,7 +1896,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>210</Build_Cost_Credits>
@@ -2083,7 +2083,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>210</Build_Cost_Credits>
@@ -2213,7 +2213,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>i_button_TIE_Interceptor_Ion.tga</Icon_Name>
 
-		<Affiliation>Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<HardPoints> HP_TIE_Interceptor_00, HP_TIE_Interceptor_01, HP_Ion_Interceptor_00</HardPoints>
 	</SpaceUnit>
@@ -2232,7 +2232,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>i_button_TIE_Interceptor_Ion_one.tga</Icon_Name>
 
-		<Affiliation>Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<Create_Team_Type>TIE_Interceptor_Ion_Squadron_Container</Create_Team_Type>
 		<Squadron_Units>TIE_Interceptor_Ion, TIE_Interceptor_Ion, TIE_Interceptor_Ion, TIE_Interceptor_Ion</Squadron_Units>
@@ -2269,7 +2269,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>i_button_TIE_Interceptor_Ion_two.tga</Icon_Name>
 
-		<Affiliation>Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<Create_Team_Type>TIE_Interceptor_Ion_Squadron_Double_Container</Create_Team_Type>
 		<Squadron_Units>TIE_Interceptor_Ion, TIE_Interceptor_Ion, TIE_Interceptor_Ion, TIE_Interceptor_Ion</Squadron_Units>
@@ -2309,7 +2309,7 @@
 		</Encyclopedia_Text>
 		<Icon_Name>i_button_TIE_Interceptor_Ion_half.tga</Icon_Name>
 
-		<Affiliation>Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<Create_Team_Type>TIE_Interceptor_Ion_Squadron_Half_Container</Create_Team_Type>
 		<Squadron_Units>TIE_Interceptor_Ion, TIE_Interceptor_Ion, TIE_Interceptor_Ion</Squadron_Units>
@@ -4565,7 +4565,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>1.92</AI_Combat_Power>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Maintenance_Cost/>
 
 		<Ship_Class>fighter</Ship_Class>
@@ -4717,7 +4717,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -4874,7 +4874,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -5058,7 +5058,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -6479,7 +6479,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>8.83</AI_Combat_Power>
 
-		<Affiliation>Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Maintenance_Cost>0</Maintenance_Cost>
 
 		<Ship_Class>fighter</Ship_Class>
@@ -6618,7 +6618,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Empire, Pentastar, Imperial_Proteus</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>650</Build_Cost_Credits>
@@ -6775,7 +6775,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation></Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>200</Build_Cost_Credits>
@@ -6958,7 +6958,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation></Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>200</Build_Cost_Credits>
@@ -7570,7 +7570,7 @@
 
 		<Maintenance_Cost>0.1</Maintenance_Cost>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		
@@ -7702,7 +7702,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -7867,7 +7867,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -8059,7 +8059,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -8234,7 +8234,7 @@
 		
 		<Maintenance_Cost>0.1</Maintenance_Cost>
 		
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -8368,7 +8368,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -8535,7 +8535,7 @@
 
 		<Autoresolve_Health>40</Autoresolve_Health>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -8729,7 +8729,7 @@
 
 		<Autoresolve_Health>40</Autoresolve_Health>
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -8909,7 +8909,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>2.02</AI_Combat_Power>
 
-		<Affiliation></Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Override_Bounty_SP>0</Override_Bounty_SP>
 		<Maintenance_Cost>0</Maintenance_Cost>
 
@@ -9120,7 +9120,7 @@
 		<Tactical_Health>15</Tactical_Health>
 
 		<AI_Combat_Power>3.18</AI_Combat_Power>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<HardPoints>HP_Republic_Z95_00, HP_Republic_Z95_01</HardPoints>
 
@@ -9339,7 +9339,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>2.28</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost/>
 
@@ -9493,7 +9493,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -9644,7 +9644,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -9822,7 +9822,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -10303,7 +10303,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>0.78</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost/>
 
@@ -10458,7 +10458,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -10645,7 +10645,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -10882,7 +10882,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -11131,7 +11131,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>6.20</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost/>
 
@@ -11290,7 +11290,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -11481,7 +11481,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -11726,7 +11726,7 @@
 		<Tech_Level>99</Tech_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -11971,7 +11971,7 @@
 		
 		<Maintenance_Cost>0.1</Maintenance_Cost>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -12103,7 +12103,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -12267,7 +12267,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -12457,7 +12457,7 @@
 		
 		<Autoresolve_Health>40</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -12628,7 +12628,7 @@
 		<Hyperspace_Speed>1.5</Hyperspace_Speed>
 
 		<Maintenance_Cost>0.1</Maintenance_Cost>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
@@ -12752,7 +12752,7 @@
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Autoresolve_Health>40</Autoresolve_Health>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
 		<Build_Time_Seconds>10</Build_Time_Seconds>
@@ -12911,7 +12911,7 @@
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Autoresolve_Health>40</Autoresolve_Health>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
 		<Build_Time_Seconds>10</Build_Time_Seconds>
@@ -13102,7 +13102,7 @@
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Autoresolve_Health>40</Autoresolve_Health>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
 		<Build_Time_Seconds>10</Build_Time_Seconds>
@@ -13733,7 +13733,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>2.21</AI_Combat_Power>
 
-		<Affiliation>Imperial_Proteus, Independent_Forces</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Maintenance_Cost>0</Maintenance_Cost>
 
 		<Ship_Class>fighter</Ship_Class>
@@ -13883,7 +13883,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Banking_Clan, Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -14042,7 +14042,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Banking_Clan, Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -14225,7 +14225,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Banking_Clan, Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 
 		<GUI_Row> 0 </GUI_Row>
 		<Build_Cost_Credits>300</Build_Cost_Credits>
@@ -14390,7 +14390,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>2.32</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control/>
 		<Maintenance_Cost/>
 
@@ -14545,7 +14545,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 1 </GUI_Row>
@@ -14711,7 +14711,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 1 </GUI_Row>
@@ -14900,7 +14900,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 1 </GUI_Row>
@@ -16199,7 +16199,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -16308,7 +16308,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>3.18</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control />
 		<Maintenance_Cost />
 
@@ -16448,7 +16448,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -16607,7 +16607,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -16789,7 +16789,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -16932,7 +16932,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -17093,7 +17093,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>11.85</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost>0.1</Maintenance_Cost>
 
@@ -17246,7 +17246,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -17409,7 +17409,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -17601,7 +17601,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -17768,7 +17768,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>3.18</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control />
 		<Maintenance_Cost />
 
@@ -17908,7 +17908,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -18067,7 +18067,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -18249,7 +18249,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -18413,7 +18413,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>11.85</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost>0.1</Maintenance_Cost>
 
@@ -18567,7 +18567,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -18730,7 +18730,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -18922,7 +18922,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -19087,7 +19087,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>2.28</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost/>
 
@@ -19264,7 +19264,7 @@
 		<Damage>1</Damage>
 		<AI_Combat_Power>11.85</AI_Combat_Power>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Maintenance_Cost>0.1</Maintenance_Cost>
 
@@ -19410,7 +19410,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -19569,7 +19569,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -19751,7 +19751,7 @@
 		<Required_Timeline/>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Independent_Forces</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<GUI_Row> 0 </GUI_Row>
@@ -19999,6 +19999,152 @@
 		<!-- Same as unit -->
 		<Max_Speed>6.54</Max_Speed>
 		<Min_Speed>3.6</Min_Speed>
+	</Container>
+
+	<!-- R-42 FighterBomber -->
+	<SpaceUnit Name="R42_FighterBomber">
+		<Variant_Of_Existing_Type>R42_Starchaser</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER.TGA</Icon_Name>
+
+		<Space_Model_Name>R-42_StarChaser.ALO</Space_Model_Name>
+
+		<AI_Combat_Power>3.42</AI_Combat_Power>
+		<HardPoints>HP_R41_Laser, HP_R41_Ion, HP_R42_Assault</HardPoints>
+	</SpaceUnit>
+	
+	<Squadron Name="R42_FighterBomber_Squadron">
+		<Variant_Of_Existing_Type>R42_Starchaser_Squadron</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER_ONE.TGA</Icon_Name>
+
+		<Create_Team_Type>R42_FighterBomber_Squadron_Container</Create_Team_Type>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+
+	</Squadron>
+
+	<Container Name="R42_FighterBomber_Squadron_Container">
+		<Variant_Of_Existing_Type>R42_Starchaser_Squadron_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER_ONE.TGA</Icon_Name>
+	</Container>
+
+	<Squadron Name="R42_FighterBomber_Squadron_Double">
+		<Variant_Of_Existing_Type>R42_Starchaser_Squadron_Double</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER_TWO.TGA</Icon_Name>
+
+		<Create_Team_Type>R42_FighterBomber_Squadron_Double_Container</Create_Team_Type>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+	</Squadron>
+
+	<Container Name="R42_FighterBomber_Squadron_Double_Container">
+		<Variant_Of_Existing_Type>R42_Starchaser_Squadron_Double_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON2</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_DOUBLE
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER_TWO.TGA</Icon_Name>
+	</Container>
+
+	<Squadron Name="R42_FighterBomber_Squadron_Half">
+		<Variant_Of_Existing_Type>R42_Starchaser_Squadron_Half</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_HALF
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER_HALF.TGA</Icon_Name>
+
+		<Create_Team_Type>R42_FighterBomber_Squadron_Half_Container</Create_Team_Type>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+		<Squadron_Units>R42_FighterBomber, R42_FighterBomber, R42_FighterBomber</Squadron_Units>
+
+	</Squadron>
+
+	<Container Name="R42_FighterBomber_Squadron_Half_Container">
+		<Variant_Of_Existing_Type>R42_Starchaser_Squadron_Half_Container</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON_HALF</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SMALLCRAFT_FB</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_R42_FIGHTERBOMBER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_HALF
+		TEXT_STATBLOCK_R41_BASE
+		TEXT_STATBLOCK_R41_MOVE
+		TEXT_STATBLOCK_R41_WEAP1
+		TEXT_STATBLOCK_R41_WEAP2
+		TEXT_STATBLOCK_R42_WEAP4
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_R42_FIGHTERBOMBER_HALF.TGA</Icon_Name>
 	</Container>
 
 </Project_Proteus_Fighters>
