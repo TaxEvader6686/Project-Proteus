@@ -126,7 +126,8 @@ return {
 			DROMMEL = {"TIE_AGGRESSOR_SQUADRON", false},					
 			BATCH = {"ION_SHIELDED_ARMORED_INTERCEPTOR_SQUADRON", false},			
 			IMPERIAL_CORELLIA = {"", false},	
-			ALLIED_TION = {"CLOAKSHAPE_NEW_SQUADRON", false},														
+			ALLIED_TION = {"CLOAKSHAPE_NEW_SQUADRON", false},	
+			RHAMALAI = {"", false},																	
 		}
 		
 		if simpletypes[owner] then

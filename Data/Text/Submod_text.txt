@@ -70,6 +70,7 @@ TEXT_CONQUEST_PROTEUS_NIVERS,Grand Moff Nivers: Our late Emperor has made me Gra
 TEXT_CONQUEST_PROTEUS_PRAJI,Nahdonnis Praji: It was the right decision to retire to Kaikielius instead of following the Emperor to his final demise. Now we must build on our work, Commander, and secure our holdings against all the vultures descending.
 TEXT_CONQUEST_PROTEUS_REBORN,Admiral Fyyar: Our final preparations are complete, Commander! My flagship is ready and loaded with the new Reborn Shadowtroopers! All my work, my ingenious designs, will finally bring about the end of the rebels and the Jedi! Lord Hethrir is correct, the Empire will be reborn - but not as he imagines it...
 TEXT_CONQUEST_PROTEUS_RENDILI,Comeg: I'm glad you could make it, Commander. Things are dire, and it is abundantly clear that we cannot hope on any external support. I have taken steps to consolidate our position, but the local political and corporate elites are not enthusiastic about our presence. Still, they obey for now, and the resources at our fingertips are quite immense. I believe that with deliberate application of force, we can carve out a little pocket of order amidst the chaos reigning around us. Our first step should be formalizing our cooperation with Rendili StarDrive.
+TEXT_CONQUEST_PROTEUS_RHAMALAI,TODO
 TEXT_CONQUEST_PROTEUS_SHADOW_ACADEMY,Great Leader: You did not think I would be gone, did you? I will always return! Now, there is no time for hesitation! Pledge yourself to me once more, and together we shall crush the rebellion once and for all! You shall lead my armies and my new Dark Knights into battle! Return to your station, my loyal guards will relay further orders soon.
 TEXT_CONQUEST_PROTEUS_TATOOINE,TODO
 TEXT_CONQUEST_PROTEUS_THARKUS,We are the greatest military power the galaxy has ever seen, and we will not surrender to this terrorist rabble! The Emperor only held us back, once proper men of war and honor take charge, we will crush the rebellion and all the treacherous scum proclaiming to speak for us! The return of the Jedi will be a short-lived affair, for under my command the Empire shall strike back and destroy their new hope!
@@ -160,6 +161,7 @@ TEXT_EVENT_WARLORD_CHOICE_NIVERS,Nivers' Empire
 TEXT_EVENT_WARLORD_CHOICE_PRAJI,Imperial Kaikielius
 TEXT_EVENT_WARLORD_CHOICE_REBORN,Empire Reborn
 TEXT_EVENT_WARLORD_CHOICE_RENDILI,Imperial Rendili
+TEXT_EVENT_WARLORD_CHOICE_RHAMALAI,TODO
 TEXT_EVENT_WARLORD_CHOICE_SCREED,Screed's Empire
 TEXT_EVENT_WARLORD_CHOICE_SHADOW_ACADEMY,Second Imperium
 TEXT_EVENT_WARLORD_CHOICE_STORM_COMMANDOS,Storm Commandos
@@ -221,6 +223,7 @@ TEXT_HERO_1214,Destruction1214
 TEXT_HERO_17786,17786
 TEXT_HERO_ABAN,Aban
 TEXT_HERO_ALEXANDER_JULSTAN,Alexander Julstan IV
+TEXT_HERO_ARDEN_LYN,Arden Lyn
 TEXT_HERO_BATCH,Martio Batch
 TEXT_HERO_BENGILA_URLAN,Bengila Urlan
 TEXT_HERO_BENJO,Benjo
@@ -250,7 +253,7 @@ TEXT_HERO_KANTOS,Kantos
 TEXT_HERO_KASTOR,Kastor
 TEXT_HERO_KILE_HANNAD,Kile Hannad
 TEXT_HERO_KLEMP,Klemp
-TEXT_HERO_LEZNER,Director Lezner
+TEXT_HERO_LEZNER,Director Lenzer
 TEXT_HERO_MAHKKAR,Mahk'Kar
 TEXT_HERO_MALLAT,Zeven Mallat
 TEXT_HERO_MERILI,Merili
@@ -314,6 +317,7 @@ TEXT_PROTEUS_DESCRIPTION_NIVERS,TODO
 TEXT_PROTEUS_DESCRIPTION_PRAJI,After conquering his ancient family home world of Kaikielius, Nahdonnis Praji met with the reborn Emperor Palpatine in person for the first time, and upon experiencing the Emperor's apparent madness first hand, decided to retire to governorship of the planet. This saved him from the immolation of the Dark Empire shortly thereafter, but left him and his new fiefdom isolated as a resurgent New Republic and vengeful Imperial warlords all laid claim to the core and deep core regions.
 TEXT_PROTEUS_DESCRIPTION_REBORN,The Imperial Procurator of Justice, Lord Hethrir, went underground following the Imperial defeat at Endor, building a network of support in the shadows. After Palpatine's final death, he rechristened his faction 'Empire Reborn' and worked with the Dark Jedi Desann and Admiral Galak Fyyar in creating a new army of force-using soldiers to unleash upon the galaxy.
 TEXT_PROTEUS_DESCRIPTION_RENDILI,The core world of Rendili, a center of shipbuilding and military industry, became an Imperial fortress world after the death of the Emperor, successfully holding out even as most of the core was liberated by the New Republic. Following the end of the Reborn Emperor's campaigns, the Imperial forces on Rendili left and the planet joined the New Republic.
+TEXT_PROTEUS_DESCRIPTION_RHAMALAI,TODO
 TEXT_PROTEUS_DESCRIPTION_SCREED,After his career peaked during the Outer Rim Sieges, Admiral Terrinald Screed would slowly fade into irrelevance over the course of Palpatine's reign and the Galactic Civil War, exacerbated by his failed schemes to seize new worlds and resources for the Empire to boost his own prestige. After retreating from the battle of Endor, Screed would desert Death Squadron and the Empire, carving out his own fiefdom.
 TEXT_PROTEUS_DESCRIPTION_SHADOW_ACADEMY,The Second Imperium was a hardliner faction within the Imperial Remnant, forming alongside but unaffiliated with the Replacement Warlords of the Deep Core. Originally obscure and unimportant, they surged to momentary prominence after the Pellaeon-Gavrisom-Treaty, decrying the peace accords as surrender and urging the Imperial splinters to make war upon the New Republic. To rally support, four royal guards faked the return of Emperor Palpatine and started the Shadow Academy, a mobile cloaked facility for indoctrinating young force-sensitives into Dark Jedi, and embarked on a campaign of piracy and sabotage to build up forces to assault the Jedi Praxeum on Yavin IV.  
 TEXT_PROTEUS_DESCRIPTION_STORM_COMMANDOS,Prior to the Battle of Endor, General Weir of the Storm Commandos was placed in charge of an imperial outpost on Tralus which stockpiled weapons and vehicles and projected imperial power over the Corellia system. Amidst the chaos following the Rebellion's victory at Endor, this outpost would serve as a rallying point for the remaining Storm Commandos and as a staging area for terror attacks and insurgent operations against the New Republic and its sympathizers.
@@ -474,12 +478,12 @@ TEXT_STATBLOCK_HSSISSK_Z95_WEAP2,1x Fighter Flechette Slugthrower: 2 / 2.5s / 1.
 TEXT_STATBLOCK_IRAN_RYAD_TIE_DEFENDER_BASE,Health: 180 | Shields: 240
 TEXT_STATBLOCK_IXIYEN_FIGHTER_BASE,Health: 20 | Shields: 20
 TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE,Speed: 6.46 | Maneuverability: 5.5
+TEXT_STATBLOCK_IXIYEN_FIGHTER_MOVE,Speed: 6.46 | Maneuverability: 5.5
+TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON,Squadron: 12x Ixiyen Fighter
+TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_DOUBLE,Squadron: 24x Ixiyen Fighter
 TEXT_STATBLOCK_IXIYEN_FIGHTER_SQUADRON_HALF,Squadron: 6x Ixiyen Fighter
 TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP1,2x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
 TEXT_STATBLOCK_IXIYEN_FIGHTER_WEAP2,1x Fighter Proton Torpedo: 1 / 60.0s / 1.4km
-TEXT_STATBLOCK_IXIYEN_MOVE,Speed: 6.46 | Maneuverability: 5.5
-TEXT_STATBLOCK_IXIYEN_SQUADRON,Squadron: 12x Ixiyen Fighter
-TEXT_STATBLOCK_IXIYEN_SQUADRON_DOUBLE,Squadron: 24x Ixiyen Fighter
 TEXT_STATBLOCK_KIHRAXZ_BASE,Health: 10 | Shields: 2
 TEXT_STATBLOCK_KIHRAXZ_MOVE,Speed: 7.5 | Maneuverability: 5.0
 TEXT_STATBLOCK_KIHRAXZ_WEAP1,1x Heavy Fighter Laser Cannon: 4 / 2.0s / 1.0km
@@ -781,6 +785,7 @@ TEXT_TOOLTIP_1L_TANK_AV_COMPANY,Company: 4x Imperial-class 1-L Assault Tank
 TEXT_TOOLTIP_1L_TANK_AV_WEAP1,1x AV Blaster Cannon: 1 / 1.0s / 400m
 TEXT_TOOLTIP_1L_TANK_AV_WEAP1,1x AV Blaster Cannon: 1 / 1.0s / 400m
 TEXT_TOOLTIP_A6_PROTOTYPE,A prototype of the A6 Juggernaut, it is rather well armed and armored than its predecessor, the A5 Juggernaut. Though stripped down version of the final product, it is still capable of handling large enemies on its own.
+TEXT_TOOLTIP_A6_PROTOTYPE_COMPANY,Company: 1x A6 Protoype Juggernaut
 TEXT_TOOLTIP_A6_PROTOTYPE_HEALTH,Health: 1300 (Heavy Vehicle)
 TEXT_TOOLTIP_A6_PROTOTYPE_INFANTRY_HEAL,1x Infantry Healing: 3 / 1.0s / 160m
 TEXT_TOOLTIP_A6_PROTOTYPE_WEAP1,1x Heavy AV Blaster Cannon: 3 / 2.0s / 480m
@@ -822,6 +827,10 @@ TEXT_TOOLTIP_ALTOR_CARRIER_TENDER,Huge Fighter Tender: 1 / 1.0s / 18.2km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP1,22x Heavy Dual Turbolasers: 1 / 5.0s / 7.9km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP2,2x Heavy Turbolasers: 2 / 5.0s / 7.9km
 TEXT_TOOLTIP_ALTOR_CARRIER_WEAP3,5x Medium Quad Laser Cannons: 2 / 2.5s / 4.9km
+TEXT_TOOLTIP_ARDEN_LYN,An ancient female force-sensitive and martial artist, she was trapped in suspended animation for over 24.000 years before being awakened by the Empire. Lyn entered Palpatine's service under the promise that he would resurrect her dead lover Xendor, but she eventually realized he was deceiving her and joined Grand Admiral Zaarin in his coup against the Emperor.
+TEXT_TOOLTIP_ARDEN_LYN_HEALTH,Health: 235 [2%/5s] (Hero)
+TEXT_TOOLTIP_ARDEN_LYN_MOVE,Speed 1.45
+TEXT_TOOLTIP_ARDEN_LYN_WEAP1,1x Power Arm: 1 / 0.2s / 1m
 TEXT_TOOLTIP_ARMORED_INTERCEPTOR_RESEARCH_ELROOD,Configure Elroods TIE Interceptors with additional hull plating, granting them improved survivability.
 TEXT_TOOLTIP_ARMYGUARD_SQUAD_MEDIUM_WEAP1,9x Blaster Rifle: 1 / 1.0s / 240m
 TEXT_TOOLTIP_AS_INTERCEPTOR_ELITE,A very rare and expensive modification of the already obscure Shielded Armored TIE Interceptor variant, utilizing its more robust frame to install some torpedo launchers and upgraded laser cannons with power systems to match. The increased power supply and propulsion systems allow the craft to compensate for its increased mass from all the added systems. The result is a heavy fighter with enormous firepower that retains a stunning nimbleness, at the cost of being expensive and requiring a lot of maintenance. These adaptations represent the apex of what the TIE Interceptor hull can achieve even with extensive modifications, only the purpose-built Royal Guard Interceptors surpass them.
