@@ -9,7 +9,7 @@ end
 
 function State_Init(message)
     if message == OnEnter then		
-		RandomInfantry = {
+		local RandomAdvancedVehicle = {
 			{"MTT_Company"},
 			{"A6_Prototype_Company"},
 			{"Imperial_A4_Juggernaut_Company"},
