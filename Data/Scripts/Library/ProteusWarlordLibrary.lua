@@ -845,6 +845,7 @@ return {
 			IntroText = "TEXT_CONQUEST_PROTEUS_SELLASAS",
 			IntroHolo = "Imperial_Army_Officer_Loop",
 			CustomFieldBasePad = "Field_Base_Pad_Sellasas",
+			CustomRewardTable = true,
 		},
 		["SHADOWSPAWN"] = {
 			FriendlyName = "Shadow Realm",
@@ -869,7 +870,7 @@ return {
 			IntroHolo = "Shadowspawn_Loop",
 			PlanetParticle = "Shadowspawn_Allies",
 			CustomFieldBasePad = "Field_Base_Pad_Shadowspawn",
-      CustomRewardTable = true,
+      		CustomRewardTable = true,
 		},
 		["TAGGE"] = {
 			FriendlyName = "House of Tagge",
