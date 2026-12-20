@@ -2613,3 +2613,30 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
+TEXT_UNIT_R42_FIGHTERBOMBER,Assault R-42 Starchaser
+TEXT_TOOLTIP_R42_FIGHTERBOMBER,A modification of the R-42 Starchaser that replaces its considerable missile magazines with a smaller number of higher-yield munitions better suited to assaults on capital ships and installations.
+TEXT_STATBLOCK_R42_WEAP4,1x Fighter Assault Concussion Missile: 1 / 50.0s / 1.8km
+TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON,Assault R-42 Starchaser Squadron
+TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON,Squadron: 12x Assault R-42 Starchaser
+TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON2,Assault R-42 Starchaser Squadron x2
+TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_DOUBLE,Squadron: 24x Assault R-42 Starchaser
+TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON_HALF,Assault R-42 Starchaser Squadron 1/2
+TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_HALF,Squadron: 6x Assault R-42 Starchaser
+TEXT_UNIT_ZQ_DROID,ZQ Infantry Support Droid
+TEXT_TOOLTIP_ZQDROID,A product of Sienar Intelligence Systems, ZQ Infantry Support Units were used by the Galactic Empire to provide rapid, mobile fire support for infantry formations. While mostly phased out of service with the Empire proper by the time of the Battle of Endor, ZQs remain in limited use throughout the galaxy with mercenaries, warlords, and corporate security forces.
+TEXT_TOOLTIP_ZQDROID_HEALTH,Health: 30 (Droid)
+TEXT_TOOLTIP_ZQDROID_MOVE,Speed: 1.5
+TEXT_TOOLTIP_ZQDROID_WEAP1,1x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_ZQDROID_WEAP2,1x Wrist Blaster: 1 / 1.5s / 220m
+TEXT_TOOLTIP_ZQDROID_WEAP3,1x Wrist Rocket: 1 / 10.0s / 240m
+TEXT_UNIT_ZQ_DROID_SQUAD,ZQ Infantry Support Droid Squad
+TEXT_TOOLTIP_ZQDROID_SQUAD,Squad: 9x ZQ Infantry Support Droid
+TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP1,9x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP2,9x Wrist Blaster: 1 / 1.5s / 220m
+TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP3,9x Wrist Rocket: 1 / 10.0s / 240m
+TEXT_UNIT_ZQ_DROID_COMPANY,ZQ Infantry Support Droid Platoon
+TEXT_TOOLTIP_ZQDROID_COMPANY,Company: 36x ZQ Infantry Support Droid
+TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP1,36x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP2,36x Wrist Blaster: 1 / 1.5s / 220m
+TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP3,36x Wrist Rocket: 1 / 10.0s / 240m
+TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR,Repulsors: Hover movement type

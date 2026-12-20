@@ -10220,4 +10220,368 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 	</GroundCompany>
 
+	<!-- ZQ Infantry Droid -->
+	<GroundInfantry Name="ZQ_Infantry_Support_Droid">
+
+		<Text_ID>TEXT_UNIT_ZQ_DROID</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_DROID </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text> 
+		TEXT_TOOLTIP_ZQDROID
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_ZQDROID_HEALTH
+		TEXT_TOOLTIP_ZQDROID_MOVE
+		TEXT_TOOLTIP_ZQDROID_WEAP1
+		TEXT_TOOLTIP_ZQDROID_WEAP2
+		TEXT_TOOLTIP_ZQDROID_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Encyclopedia_Good_Against> </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> </Encyclopedia_Vulnerable_To>
+		<Icon_Name>I_BUTTON_ZQ_Droid.TGA</Icon_Name>
+
+		<Land_Model_Name>EI_ZQ_DROID.alo</Land_Model_Name>
+		<No_Colorization_Color/>
+		<Land_Terrain_Model_Mapping>
+		</Land_Terrain_Model_Mapping>
+		<Land_Model_Anim_Override_Name/>
+		<Scale_Factor>1.2</Scale_Factor>
+		<Select_Box_Scale>10</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
+		<Size_Value>10</Size_Value>
+
+		<Loop_Idle_Anim_00>yes</Loop_Idle_Anim_00>
+		<Movement_Animation_Speed> 0.4 </Movement_Animation_Speed>
+		<Rotation_Animation_Speed> 20.0 </Rotation_Animation_Speed>
+		<Walk_Animation_Speed>1.0</Walk_Animation_Speed>
+		<Crouch_Animation_Speed>1.0</Crouch_Animation_Speed>
+		<Presence_Induced_Animations>
+		</Presence_Induced_Animations>
+
+		<Mass>1.0</Mass>
+		<Max_Speed>1.5</Max_Speed>
+		<Hover_Height>20.0</Hover_Height>
+		<OverrideAcceleration> 1.5 </OverrideAcceleration>
+		<OverrideDeceleration> 1.5 </OverrideDeceleration>
+		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
+
+		<Armor_Type> ArmourG_Droid </Armor_Type>
+		<Tactical_Health>30</Tactical_Health>
+		<Surface_Type_Cover_Damage_Shield>.5</Surface_Type_Cover_Damage_Shield>
+
+		<Damage>1</Damage>
+		<AI_Combat_Power>4</AI_Combat_Power>
+		<Affiliation/>
+		<Political_Control/>
+
+		<Type>Hover</Type>
+		<CategoryMask> Infantry | AntiInfantry </CategoryMask>
+		<Property_Flags>Fodder</Property_Flags>
+		<Weather_Category>Infantry</Weather_Category>
+		<Deploys>no</Deploys>
+		<Stealth_Capable>No</Stealth_Capable>
+		<Victory_Relevant>yes</Victory_Relevant>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+		<Create_Team>Yes</Create_Team>
+
+		<Override_Bounty_SP/>
+		<Override_Bounty_MP/>
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+		<GalacticBehavior> SELECTABLE </GalacticBehavior>
+		<LandBehavior>SELECTABLE, SELF_DESTRUCT, SURFACE_FX, LAND_TEAM_INFANTRY_LOCOMOTOR,ABILITY_COUNTDOWN,IDLE,TARGETING,WEAPON, STUNNABLE, REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING</LandBehavior>
+
+		<HardPoints> HP_ZQDroid_1, HP_ZQDroid_2, HP_ZQDroid_3 </HardPoints>
+
+		<Garrison_Category>Infantry</Garrison_Category>
+		<Garrison_Value>1</Garrison_Value>
+
+		<Target_Bones> Body </Target_Bones>
+		<Ranged_Target_Z_Adjust>5.0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Ground_Infantry_Turret_Target> Yes </Ground_Infantry_Turret_Target>
+		<Is_Squashable> No </Is_Squashable>
+		<Is_Combustible>yes</Is_Combustible>
+		<On_Fire_Speed_Modifier>1.25f</On_Fire_Speed_Modifier>
+		<Targeting_Allowed_When_Burning>no</Targeting_Allowed_When_Burning>
+		<Burning_Damage_Per_Second>0.1</Burning_Damage_Per_Second>
+		
+		<Death_Fade_Time>0</Death_Fade_Time>
+		<Death_Persistence_Duration>0</Death_Persistence_Duration>
+
+		<SFXEvent_Tactical_Build_Started>EHD_Reinforcements_En_Route</SFXEvent_Tactical_Build_Started>
+		<SFXEvent_Tactical_Build_Complete>EHD_Reinforcements_Available</SFXEvent_Tactical_Build_Complete>
+		<SFXEvent_Tactical_Build_Cancelled>EHD_Reinforcements_Cancelled</SFXEvent_Tactical_Build_Cancelled>
+
+		<SFXEvent_Select>Unit_Select_B2_Droid</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_B2_Droid</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_B2_Droid</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_B2_Droid</SFXEvent_Attack>
+		<SFXEvent_Assist_Move> Unit_Assist_Move_B2_Droid </SFXEvent_Assist_Move>
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_B2_Droid </SFXEvent_Assist_Attack>
+		<SFXEvent_Guard>Unit_Guard_B2_Droid</SFXEvent_Guard>
+
+		<Death_SFXEvent_Start_Die/>
+
+		<MovementClass>Hover</MovementClass>
+		<Space_Layer> Land </Space_Layer>
+		<UnitCollisionClass> Infantry </UnitCollisionClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Custom_Hard_XExtent> 2.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 2.0 </Custom_Hard_YExtent>
+		<CanCellStack>yes</CanCellStack>
+		<FormationGrouping> Standard </FormationGrouping>
+		<FormationSpacing> 0.3 </FormationSpacing>
+		<FormationOrder> 2 </FormationOrder>
+		<WaitsForFormationFormup>false</WaitsForFormationFormup>
+		<MinimumPushReturnDistance> 10 </MinimumPushReturnDistance>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Sensor_Range>20</Sensor_Range>
+
+		<Land_FOW_Reveal_Range>300.0</Land_FOW_Reveal_Range>
+
+		<Targeting_Max_Attack_Distance>250.0</Targeting_Max_Attack_Distance>
+		<Targeting_Min_Attack_Distance>0.0</Targeting_Min_Attack_Distance>
+		<Idle_Chase_Range>50.0</Idle_Chase_Range>
+		<Guard_Chase_Range>200.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>150.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>100.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<Has_Land_Evaluator>false</Has_Land_Evaluator>
+
+		<SurfaceFX_Name>Hover</SurfaceFX_Name>
+		<Custom_Soft_Footprint_Radius> 3.5 </Custom_Soft_Footprint_Radius>
+		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+		<Blob_Shadow_Bone_Name>B_Barrel</Blob_Shadow_Bone_Name>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>99</No_Refraction_Below_Detail_Level>
+
+		<LOD_Bias>5</LOD_Bias>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Build_Time_Seconds>0</Build_Time_Seconds>
+		<Shield_Points>0</Shield_Points>
+		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
+		<Energy_Capacity>0</Energy_Capacity>
+		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
+		<Influences_Capture_Point> True </Influences_Capture_Point>
+
+		<!--<Unit_Abilities_Data SubObjectList="Yes">	
+			<Unit_Ability>
+				<Type>SELF_DESTRUCT</Type>
+				<Expiration_Seconds>2</Expiration_Seconds>
+				<Recharge_Seconds>10</Recharge_Seconds>
+				<Spawned_Object_Type> Ground_Droid_Self_Destruct_Blast </Spawned_Object_Type>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>-->
+		<Death_Explosions>Small_Explosion_Land</Death_Explosions>
+
+	</GroundInfantry>
+
+	<GroundCompany Name="ZQ_Infantry_Support_Droid_Squad">
+		<Variant_Of_Existing_Type>ZQ_Infantry_Support_Droid_Company</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_ZQ_DROID_SQUAD</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_DROID </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ZQDROID
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_ZQDROID_SQUAD
+		TEXT_TOOLTIP_ZQDROID_HEALTH
+		TEXT_TOOLTIP_ZQDROID_MOVE
+		TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP1
+		TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP2
+		TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Encyclopedia_Good_Against> </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> </Encyclopedia_Vulnerable_To>
+		<Icon_Name>I_BUTTON_ZQ_Droid.TGA</Icon_Name>
+		<Create_Team_Type> ZQ_Infantry_Support_Droid_Squad_Container </Create_Team_Type>
+		<Company_Units> ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid, ZQ_Infantry_Support_Droid</Company_Units>
+
+		<Max_Squad_Size> 9 </Max_Squad_Size>
+		
+		<Tech_Level>99</Tech_Level>
+		<Population_Value>0</Population_Value>
+		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
+		<Affiliation>Independent_Forces</Affiliation>
+	</GroundCompany>
+
+	<Container Name="ZQ_Infantry_Support_Droid_Squad_Container">
+
+		<Text_ID>TEXT_UNIT_ZQ_DROID_SQUAD</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_DROID </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ZQDROID
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_ZQDROID_SQUAD
+		TEXT_TOOLTIP_ZQDROID_HEALTH
+		TEXT_TOOLTIP_ZQDROID_MOVE
+		TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP1
+		TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP2
+		TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Encyclopedia_Good_Against> </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> </Encyclopedia_Vulnerable_To>
+		<Icon_Name>I_BUTTON_ZQ_Droid.TGA</Icon_Name>
+
+		<Select_Box_Scale>45</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+		
+		<Land_Model_Name/>
+
+		<Max_Speed> 1.5 </Max_Speed>
+		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
+
+		<CategoryMask>Infantry | AntiInfantry </CategoryMask>
+		<Show_Name>No</Show_Name>
+
+		<Tactical_Bribe_Cost>1</Tactical_Bribe_Cost>
+
+		<Behavior>TEAM,SELECTABLE,UNIT_AI</Behavior>
+		<LandBehavior>REVEAL, LAND_TEAM_CONTAINER_LOCOMOTOR, TEAM_TARGETING, GARRISON_UNIT</LandBehavior>
+		
+		<Lua_Script/>
+
+		<Garrison_Category> Infantry </Garrison_Category>
+		<Garrison_Value>2</Garrison_Value>
+
+		<Is_Squashable> false </Is_Squashable>
+
+		<MovementClass>Hover</MovementClass>
+		<Space_Layer> Land </Space_Layer>
+		<UnitCollisionClass> Infantry </UnitCollisionClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<ContainerArrangement> Rows </ContainerArrangement>
+		<FormationSpacing> 1 </FormationSpacing>
+		<FormationOrder> 2 </FormationOrder>
+		<MovementPredictionInterval> 4.0 </MovementPredictionInterval>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+		<Radar_Icon_Scale_Land>80</Radar_Icon_Scale_Land>
+
+		<Land_FOW_Reveal_Range>300.0</Land_FOW_Reveal_Range>
+
+		<Targeting_Max_Attack_Distance>250.0</Targeting_Max_Attack_Distance>
+		<Targeting_Min_Attack_Distance>0.0</Targeting_Min_Attack_Distance>
+		<Idle_Chase_Range>50.0</Idle_Chase_Range>
+		<Guard_Chase_Range>250.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>250.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>50.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<SpaceBehavior>REVEAL, ABILITY_COUNTDOWN</SpaceBehavior>
+		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
+		<!--<Unit_Abilities_Data SubObjectList="Yes">	
+			<Unit_Ability>
+				<Type>SELF_DESTRUCT</Type>
+				<Expiration_Seconds>2</Expiration_Seconds>
+				<Recharge_Seconds>10</Recharge_Seconds>
+				<Spawned_Object_Type> Ground_Droid_Self_Destruct_Blast </Spawned_Object_Type>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+  		</Unit_Abilities_Data>-->
+		<Radar_Icon_Scale_Space>200</Radar_Icon_Scale_Space>
+	</Container>
+
+	<GroundInfantry Name="ZQ_Infantry_Support_Droid_Company_Dummy">
+		<Variant_Of_Existing_Type> Infantry_Dummy_Template </Variant_Of_Existing_Type>
+
+		<Icon_Name>I_BUTTON_ZQ_Droid.TGA</Icon_Name>
+
+		<Land_Model_Name>EI_ZQ_DROID.alo</Land_Model_Name>
+		<AI_Combat_Power>144.00</AI_Combat_Power>
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+	</GroundInfantry>
+
+	<GroundCompany Name="ZQ_Infantry_Support_Droid_Company">
+
+		<Text_ID>TEXT_UNIT_ZQ_DROID_COMPANY</Text_ID>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_DROID </Encyclopedia_Unit_Class>
+		<Encyclopedia_Text> 
+		TEXT_TOOLTIP_ZQDROID
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_ZQDROID_COMPANY
+		TEXT_TOOLTIP_ZQDROID_SQUAD
+		TEXT_TOOLTIP_ZQDROID_HEALTH
+		TEXT_TOOLTIP_ZQDROID_MOVE 
+		TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP1
+		TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP2
+		TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Encyclopedia_Good_Against> </Encyclopedia_Good_Against>
+		<Encyclopedia_Vulnerable_To> </Encyclopedia_Vulnerable_To>
+		<Icon_Name>I_BUTTON_ZQ_Droid.TGA</Icon_Name>
+
+		<Autoresolve_Health>48</Autoresolve_Health>
+		<Damage>45</Damage>
+
+		<Ship_Class>infantry</Ship_Class>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>yes</Is_Escort>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>400</Build_Cost_Credits>
+		<Build_Time_Seconds>15</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures>I_Ground_Barracks</Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Score_Cost_Credits>45</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Timeline>0</Required_Timeline>
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+		
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Political_Control/>
+
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+
+		<Max_Squad_Size> 1 </Max_Squad_Size>
+		<Company_Units>ZQ_Infantry_Support_Droid_Company_Dummy</Company_Units>
+
+		<Company_Transport_Unit>Kappa_Shuttle_Landing_Craft_Troops</Company_Transport_Unit>
+
+		<SFXEvent_Build_Started>EHD_Build_Troops</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Recruitment_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_B2_Droid</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_B2_Droid</SFXEvent_Fleet_Move>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+		<!--<Land_Model_Name>BDROID.ALO</Land_Model_Name>
+		<Scale_Factor>0.85</Scale_Factor>-->
+		<!--<Unit_Abilities_Data SubObjectList="Yes">	
+			<Unit_Ability>
+				<Type>SELF_DESTRUCT</Type>
+				<Expiration_Seconds>2</Expiration_Seconds>
+				<Recharge_Seconds>10</Recharge_Seconds>
+				<Spawned_Object_Type> Ground_Droid_Self_Destruct_Blast </Spawned_Object_Type>
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+  		</Unit_Abilities_Data>-->
+		
+	</GroundCompany>
+
 </Project_Proteus_Infantry>
