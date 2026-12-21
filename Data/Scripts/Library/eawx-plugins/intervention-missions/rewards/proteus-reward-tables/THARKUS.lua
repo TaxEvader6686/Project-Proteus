@@ -22,7 +22,7 @@ return {
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_2 = {
@@ -44,11 +44,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},			
+			{"Corellian_Destroyer", 1},			
 		}
 	},
 	Era_3 = {
@@ -70,11 +70,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},		
+			{"Corellian_Destroyer", 1},		
 		}
 	},
 	Era_4 = {
@@ -96,11 +96,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_5 = {
@@ -122,11 +122,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_6 = {
@@ -148,11 +148,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_7 = {
@@ -174,11 +174,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_8 = {
@@ -200,11 +200,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_9 = {
@@ -226,11 +226,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_10 = {
@@ -252,11 +252,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	Era_11 = {
@@ -278,11 +278,11 @@ return {
 		},
 		{
 			{"Imperial_A6_Juggernaut_Company", 1},
-			{"Nova_Stormtrooper_Company", 3},
+			{"Nova_Stormtrooper_Company", 5},
 			{"Lancet_Air_Artillery_Company", 2},
 			{"Victory_II_Carrier", 2},
 			{"Vector_Star_Destroyer", 2},
-			{"Triumph_Star_Destroyer", 1},
+			{"Corellian_Destroyer", 1},
 		}
 	},
 	PDF = {

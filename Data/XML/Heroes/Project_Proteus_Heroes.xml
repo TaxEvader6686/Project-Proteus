@@ -3179,7 +3179,7 @@
 		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
 		TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CAPTAIN </Encyclopedia_Unit_Class>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_ADMIRAL </Encyclopedia_Unit_Class>
 		<Icon_Name>I_BUTTON_DROMMEL.tga</Icon_Name>
 		
 		<CategoryMask> SpaceHero | AntiFrigate </CategoryMask>
@@ -3454,6 +3454,9 @@
 
 <!-- ============================ Ground ============================= -->
 
+
+	<!-- 17786 (Declann) -->
+
 	<HeroUnit Name="17786">
 		<Variant_Of_Existing_Type>Hero_Commando_Template</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_HERO_17786</Text_ID>
@@ -3660,6 +3663,8 @@
 		<Tactical_Build_Time_Seconds>6</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites>Ground_Level_Three_Tech_Upgrade</Tactical_Build_Prerequisites>
 	</HeroCompany>
+
+	<!-- Arden Lyn -->	
 
 	<HeroUnit Name="Arden_Lyn">
 		<Variant_Of_Existing_Type>Template_Melee_Hero</Variant_Of_Existing_Type>
@@ -9426,6 +9431,126 @@
 		<Affiliation>Imperial_Proteus</Affiliation>
 	</HeroCompany>
 
+	<!-- Gastos Niovi -->
+
+		<UniqueUnit Name="Gastos_Niovi_A9">
+		<Variant_Of_Existing_Type> A9_Floating_Fortress </Variant_Of_Existing_Type>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		<Text_ID>TEXT_HERO_GASTOS_NIOVI</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_SEPARATOR_TRAITS_BLOCK
+		TEXT_TOOLTIP_TRAIT_COMMAND_TIER_04_LAND
+		TEXT_TOOLTIP_SEPARATOR_BIO_BLOCK
+		TEXT_TOOLTIP_GASTOS_NIOVI
+		TEXT_TOOLTIP_SEPARATOR_COMMANDS_BLOCK
+		TEXT_UNIT_FORTRESS		
+		TEXT_TOOLTIP_SEPARATOR_ESCORTS_BLOCK
+		TEXT_TOOLTIP_ESCORT_NIOVI		
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_FORTRESS_HEALTH
+		TEXT_TOOLTIP_FORTRESS_MOVE
+		TEXT_TOOLTIP_FORTRESS_WEAP1
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_FORTRESS_INFANTRY_HEAL
+		TEXT_TOOLTIP_BONUS_ENHANCED_SENSORS
+		TEXT_TOOLTIP_BONUS_AA_ACCURACY
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_SUPER_TRANSPORT
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_COLONEL </Encyclopedia_Unit_Class>
+		<Icon_Name>I_BUTTON_NIOVI.tga</Icon_Name>
+		<LandBehavior>SELECTABLE, ABILITY_COUNTDOWN, WALK_LOCOMOTOR, IDLE, HUNT, TARGETING, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, SURFACE_FX, AFFECTED_BY_SHIELD, STUNNABLE, WIND_DISTURBANCE, DAMAGE_TRACKING, GARRISON_VEHICLE, WEAPON, TURRET, SPAWN_SQUADRON</LandBehavior>				
+		<CategoryMask> VehicleHero | AntiInfantry </CategoryMask>
+		<Property_Flags>DoKite | HealsInfantry | CanContainGarrison | GTSImmune </Property_Flags>
+		
+		<Ranking_In_Category>8</Ranking_In_Category>
+
+		<Highlight_Blob_Material_Name>Highlight_Empire_Hero</Highlight_Blob_Material_Name>
+
+		<Starting_Spawned_Units_Tech_0>Imperial_Fleet_Commando_Squad, 2</Starting_Spawned_Units_Tech_0>
+
+		<Abilities SubObjectList="Yes"> <!-- Command_Tier_04 -->
+			<Combat_Bonus_Ability Name="Command_Tier_04_Combat_Bonus">
+				<Activation_Style>Ground_Automatic</Activation_Style>
+				<Applicable_Unit_Categories>All</Applicable_Unit_Categories>
+				<Applicable_Unit_Types />
+				<Excluded_Unit_Types> Ground_Ion_Cannon, Ground_Hypervelocity_Gun </Excluded_Unit_Types>
+				<Damage_Bonus_Percentage>0.12</Damage_Bonus_Percentage>
+				<Defense_Bonus_Percentage>0.12</Defense_Bonus_Percentage>
+				<Movement_Speed_Bonus_Percentage>0.12</Movement_Speed_Bonus_Percentage>
+				<Stacking_Category>0</Stacking_Category>
+			</Combat_Bonus_Ability>
+			<Battlefield_Modifier_Ability Name="Command_Tier_04_FOW_Increase">
+				<Initially_Enabled>Yes</Initially_Enabled>
+				<Activation_Style>Ground_Automatic</Activation_Style>
+				<FOW_Reveal_Range_Multiplier>1.12</FOW_Reveal_Range_Multiplier>
+				<Apply_To_All_Allies>Yes</Apply_To_All_Allies>
+				<Stacking_Category>0</Stacking_Category>
+			</Battlefield_Modifier_Ability>
+			
+			<Force_Healing_Ability Name="A9_Healing">
+				<Activation_Style>Ground_Automatic</Activation_Style>
+				<Heal_Range>150.0</Heal_Range>
+				<Heal_Amount> 3.0 </Heal_Amount>
+				<Heal_Percent> 0.0 </Heal_Percent>
+				<Heal_Interval_In_Secs>1.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>Yes</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Heal_Infantry_Radius_Overlay</Heal_Range_Blob_Material>
+				<!-- We can heal the following unit types: -->
+				<Applicable_Unit_Categories>Infantry | InfantryHero</Applicable_Unit_Categories>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Unit_Healed_Particles</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_HEAD</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 2.0, 1.2</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2/>
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.1, 1.2, 1.1</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+			</Force_Healing_Ability>
+		</Abilities>
+	</UniqueUnit>
+	<GroundCompany Name="Gastos_Niovi_Team">
+		<Variant_Of_Existing_Type>Template_Hero_Team</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_HERO_GASTOS_NIOVI</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_SEPARATOR_TRAITS_BLOCK
+		TEXT_TOOLTIP_TRAIT_COMMAND_TIER_04_LAND
+		TEXT_TOOLTIP_SEPARATOR_BIO_BLOCK
+		TEXT_TOOLTIP_SEPARATOR_COMMANDS_BLOCK
+		TEXT_UNIT_FORTRESS		
+		TEXT_TOOLTIP_GASTOS_NIOVI
+		TEXT_TOOLTIP_SEPARATOR_ESCORTS_BLOCK
+		TEXT_TOOLTIP_ESCORT_NIOVI		
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_FORTRESS_HEALTH
+		TEXT_TOOLTIP_FORTRESS_MOVE
+		TEXT_TOOLTIP_FORTRESS_WEAP1
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_FORTRESS_INFANTRY_HEAL
+		TEXT_TOOLTIP_BONUS_ENHANCED_SENSORS
+		TEXT_TOOLTIP_BONUS_AA_ACCURACY
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_SUPER_TRANSPORT
+		</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_COLONEL </Encyclopedia_Unit_Class>
+		<Icon_Name>I_BUTTON_NIOVI.tga</Icon_Name>
+		
+		<Company_Transport_Unit>Imperial_ATAT_Barge</Company_Transport_Unit>
+		<Company_Units>Gastos_Niovi_A9</Company_Units>
+		<Affiliation>Empire, Pentastar, Zsinj_Empire, Greater_Maldrood, Eriadu_Authority, Imperial_Proteus</Affiliation>
+
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>1720</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>Ground_Level_Five_Tech_Upgrade</Tactical_Build_Prerequisites>
+	</GroundCompany>
+
 <!-- ============================ Fighter Heroes ============================ -->
 
 	<!-- Red Star Squadron -->
@@ -10667,6 +10792,84 @@
 			</Unit_Ability>
 		</Unit_Abilities_Data>
 	</Squadron>
+
+	<!-- Zaarin Remnant's Unique Starter ISD's -->	
+
+	<UniqueUnit Name="Thunderer">
+		<Variant_Of_Existing_Type>Imperial_I_Star_Destroyer</Variant_Of_Existing_Type>
+		<Encyclopedia_Unit_Class> TEXT_UNIT_STAR_DESTROYER </Encyclopedia_Unit_Class>
+			<Text_ID>TEXT_UNIT_THUNDERER</Text_ID>
+			<Encyclopedia_Text>
+			TEXT_TOOLTIP_THUNDERER
+			TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+			TEXT_TOOLTIP_STAR_DESTROYER_HULL
+			TEXT_TOOLTIP_STAR_DESTROYER_SHIELD
+			TEXT_TOOLTIP_STAR_DESTROYER_MOVE 
+			TEXT_TOOLTIP_PREDOMINANT_SQUADRON
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP1
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP2 
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP3 
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP4
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP5
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP6
+			TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+			TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+			TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+			</Encyclopedia_Text>
+			<Affiliation>Neutral</Affiliation>
+
+			<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+			<Tech_Level>99</Tech_Level>
+			<Lua_Script>GenericGameObject</Lua_Script>
+			
+			<Affiliation>Independent_Forces</Affiliation> <!-- Stop AI enumerating -->
+
+			<Build_Initially_Locked>Yes</Build_Initially_Locked>
+			<GUI_Row> 0 </GUI_Row>
+
+			<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+			<Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+
+		</UniqueUnit>
+
+	<UniqueUnit Name="Imperator">
+		<Variant_Of_Existing_Type>Imperial_I_Star_Destroyer</Variant_Of_Existing_Type>
+		<Encyclopedia_Unit_Class> TEXT_UNIT_STAR_DESTROYER </Encyclopedia_Unit_Class>
+			<Text_ID>TEXT_UNIT_IMPERATOR</Text_ID>
+			<Encyclopedia_Text>
+			TEXT_TOOLTIP_IMPERATOR
+			TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+			TEXT_TOOLTIP_STAR_DESTROYER_HULL
+			TEXT_TOOLTIP_STAR_DESTROYER_SHIELD
+			TEXT_TOOLTIP_STAR_DESTROYER_MOVE 
+			TEXT_TOOLTIP_PREDOMINANT_SQUADRON
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP1
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP2 
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP3 
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP4
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP5
+			TEXT_TOOLTIP_STAR_DESTROYER_WEAP6
+			TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+			TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
+			TEXT_TOOLTIP_CAPABILITY_BOMBING_RUN
+			</Encyclopedia_Text>
+			<Affiliation>Neutral</Affiliation>
+
+			<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+			<Tech_Level>99</Tech_Level>
+			<Lua_Script>GenericGameObject</Lua_Script>
+			
+			<Affiliation>Independent_Forces</Affiliation> <!-- Stop AI enumerating -->
+
+			<Build_Initially_Locked>Yes</Build_Initially_Locked>
+			<GUI_Row> 0 </GUI_Row>
+
+			<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
+			<Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
+
+		</UniqueUnit>
+
+	
 
 <!-- ============================ Dev Faction Heroes =============================  -->
 
