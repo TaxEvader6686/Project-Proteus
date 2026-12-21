@@ -3,7 +3,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -28,7 +28,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -53,7 +53,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -78,7 +78,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -103,7 +103,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -128,7 +128,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -153,7 +153,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -178,7 +178,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -203,7 +203,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -228,7 +228,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
@@ -253,7 +253,7 @@ return {
 		{
 			{"Imperial_Army_Guard_Company", 5},
 			{"Imperial_Navy_Trooper_Company", 5},
-			{"Compforce_Assault_Company", 5},			
+			{"ZQ_Infantry_Support_Droid_Company", 5},			
 			{"Corellian_Buccaneer", 5},
 			{"AT_PT_Sniper_Company", 4},
 			{"PX7_Company", 4},
