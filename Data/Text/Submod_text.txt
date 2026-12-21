@@ -63,7 +63,7 @@ TEXT_CONQUEST_PROTEUS_BRENTAAL,Soontir Fel: I have wrestled with it these past f
 TEXT_CONQUEST_PROTEUS_CENTRALITY,Sris Lehhett: Hello, Commander, the galaxy has fallen into chaos ever since the Emperor died above Endor. It is our duty to preserve stability within the Centrality. For this reason we need to rebuild our fleet to fulfill the ardous task of restarting our economy. I trust you commander to complete this task.
 TEXT_CONQUEST_PROTEUS_COMPNOR,TODO
 TEXT_CONQUEST_PROTEUS_DASTA_RAGEZ_RETIRE, Baron D'Asta: Old friend, the time has come. I have held on as long as I could, and I can no longer ignore the warnings of my doctors. There is still much to do, many family affairs to settle; and I must use the time I have left. As of today, I am stepping back from commanding our forces. My daughter will take my place at the helm of our efforts. Serve her as faithfully as you have served me.
-TEXT_CONQUEST_PROTEUS_DROMMEL,TODO
+TEXT_CONQUEST_PROTEUS_DROMMEL,Commander, the heavy damage sustained to my Guardian has forced me aboard the Wolf's Claw. Now, with the New Republic believing I have been thwarted we have an opportunity to carve out my new Empire and restore the Guardian to fighting shape. You will see to this opportunity being taken or you will meet the tail of my whip for your failure. Disappoint me and you'll regret the day you enlisted in the Navy.
 TEXT_CONQUEST_PROTEUS_GRUNGER,Josef Grunger: Word has reached me of the Emperor’s death, and I do not intend to pass up such an opportunity. This region of space is ripe with lesser men to join my armada. They will not be difficult to "convince".
 TEXT_CONQUEST_PROTEUS_MINOS,TODO
 TEXT_CONQUEST_PROTEUS_NIVERS,Grand Moff Nivers: Our late Emperor has made me Grand Moff, and it seems I must remind my fellow Imperials what that title means. We will consolidate our forces, bring nearby worlds under our control, and crush all who stand in our way. All will bow to the true Empire - or suffer greatly!
@@ -172,7 +172,7 @@ TEXT_EVENT_WARLORD_CHOICE_TRAX,Trax Sector
 TEXT_EVENT_WARLORD_CHOICE_VEERS,Blizzard Force
 TEXT_EVENT_WARLORD_CHOICE_X1,X1's Empire
 TEXT_FIELD_BASE_MERCENARY,Mercenary Field Base
-TEXT_FYYAR_REGIME_COMPLETE,TODO For Supernova
+TEXT_FYYAR_REGIME_COMPLETE,At last, the galaxy is rid of these superstitious fanatics. For years, they treated the Force as some sacred mystery, never realizing it was merely an untapped power source waiting to be refined and perfected by science. Every ounce of their Force energy will be harvested to drive my flagship and empower my troops. With Tremayne eliminated and his remaining forces swearing loyalty to my command, nothing can stop us now! We are ushering in the true Empire Reborn - an Empire stripped of crazed mysticism and forged on a foundation of true technological supremacy!
 TEXT_GAMBLE_RENDILI_DHC_DESCRIPTION,Commission a Dreadnaught-class Cruiser directly from the Rendili StarDrive slipways and stockpiles. Rendili vessels come in many configurations and the many associated shipyards are always experimenting with alternate loadouts and modifications.
 TEXT_GAMBLE_RENDILI_DHC_NAME,Rendili Priority Order: Dreadnaught-class Cruiser
 TEXT_GAMBLE_RENDILI_GSD_DESCRIPTION,Commission a Gladiator-class Star Destroyer directly from the Rendili StarDrive slipways and stockpiles. Rendili vessels come in many configurations and the many associated shipyards are always experimenting with alternate loadouts and modifications.
@@ -240,6 +240,7 @@ TEXT_HERO_ELITES,Imperial Elite Backers
 TEXT_HERO_FEENA_DASTA_CLONE,Feena D'Asta (Clone)
 TEXT_HERO_FYYAR,Galak Fyyar
 TEXT_HERO_FYYAR_EMPEROR,Galak Fyyar The First
+TEXT_HERO_GASTOS_NIOVI,Gastos Niovi
 TEXT_HERO_GHEK,Ghek
 TEXT_HERO_GURNST,Gurnst
 TEXT_HERO_HETHRIR,Hethrir
@@ -525,6 +526,10 @@ TEXT_STATBLOCK_PORAX_XANADU_SQUADRON,Squadron: 12x Porax-38 Elite
 TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_DOUBLE,Squadron: 24x Porax-38 Elite
 TEXT_STATBLOCK_PORAX_XANADU_SQUADRON_HALF,Squadron: 6x Porax-38 Elite
 TEXT_STATBLOCK_PRAETORIAN_ESCORT_BASE,Health: 140 | Shields: 60
+TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON,Squadron: 12x Assault R-42 Starchaser
+TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_DOUBLE,Squadron: 24x Assault R-42 Starchaser
+TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_HALF,Squadron: 6x Assault R-42 Starchaser
+TEXT_STATBLOCK_R42_WEAP4,1x Fighter Assault Concussion Missile: 1 / 50.0s / 1.8km
 TEXT_STATBLOCK_REPUBLIC_Z95_BASE,Health: 15 | Shields: 4
 TEXT_STATBLOCK_REPUBLIC_Z95_ESCORT_BASE,Health: 130 | Shields: 50
 TEXT_STATBLOCK_REPUBLIC_Z95_MOVE,Speed: 6.61 | Maneuverability: 4.03
@@ -845,6 +850,7 @@ TEXT_TOOLTIP_ATACT_REPAIR,1x Infantry Healing and Vehicle Repair: 5 / 1.0s / 150
 TEXT_TOOLTIP_ATACT_WEAP1,2x Heavy AV Blaster Cannon: 1 / 3.0s / 480m
 TEXT_TOOLTIP_ATAT_IC,The Ion refit Imperial AT-AT was an uncommon variation that replaced its super heavy laser cannons with heavy ion cannons. Although ion cannons were rarely found aboard ground walkers, some minor warlords converted a small number of their All Terrain Armored Transport fleets into mobile ion cannon platforms.
 TEXT_TOOLTIP_ATAT_IC_WEAP1,1x Super Heavy AV Ion Cannon: 4 / 2.0s / 480m
+TEXT_TOOLTIP_ATAT_VEERS_DEPLOY,Deploys: 1x Army Special Missions Rifleman Squad
 TEXT_TOOLTIP_ATKT,A variant of the common AT-ST often used by planetary garrison forces deployed on anti-insurgency operations. Also known as the AT-ST 'Hunter', the AT-KT features an array of weapons geared towards pacifying partisan resistance rather than battlefield engagements. Their most notable use was on Kashyyyk as part of the Imperial occupation forces, where they worked alongside AT-APs in bombarding Wookiee settlements.
 TEXT_TOOLTIP_ATKT_COMPANY,Company: 4x AT-KT Walker
 TEXT_TOOLTIP_ATKT_HEALTH,Health: 155 (Light Vehicle)
@@ -933,6 +939,7 @@ TEXT_TOOLTIP_BONUS_ENHANCED_SENSORS_ORGANIC,Force Hunters: Reveals mines and ste
 TEXT_TOOLTIP_BONUS_FORCE_TRAINING_30_15,Force Training: 30% chance to redirect and 15% chance to absorb infantry blaster fire
 TEXT_TOOLTIP_BONUS_TRANDOSHAN_HUNTER_REGENERATION,Regeneration: Self Healing
 TEXT_TOOLTIP_BONUS_UNLOCK_PIRA_LEEMAD, Enables the recruitment of Pira Leemad as an additional economic hero. 
+TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR,Repulsors: Hover movement type
 TEXT_TOOLTIP_BRAK_FIGHTERS_RESEARCH,Upgrade the aging fighters of the Brak Sector Fleet with newer, more powerful models procured from Sienar despite ongoing difficulties. Phases out Cloakshape, Warpod, TIE/ln and TIE/gt fighters, pushes V-Wings and ARC-170s into support roles, and adds various TIE Interceptor, TIE Advanced and TIE Avenger models to serve as top-end models. Due to the situation in the galaxy, this process will be expensive and time consuming, but Admiral Trier assures us that it will be worth it.
 TEXT_TOOLTIP_BRAK_FLEET_RESEARCH,The culmination of Admiral Trier's work to bring the aging Brak Sector Fleet up to modern standard by retiring a large number of leftover Clone Wars designs in favor of more modern alternatives. The process of acquiring the schematics, licenses and tooling to be able to build and maintain these warships at shipyards under our control will be expensive and time consuming, but once done, we can supplement our current forces with more powerful vessels.
 TEXT_TOOLTIP_BRANDEI_ISD_RESEARCH,Develop a solution to the "Double Blind" limitation of Hibridium cloaking devices. (Replaces ISD-I with ISD-I Stealth Variant)
@@ -1108,6 +1115,17 @@ TEXT_TOOLTIP_CONSULAR_REFIT,A common armed configuration for the Consular cruise
 TEXT_TOOLTIP_CONSULAR_REFIT_WEAP1,4x Light Turbolasers: 1 / 5.0s / 5.0km
 TEXT_TOOLTIP_CONSULAR_REFIT_WEAP2,1x Assault Concussion Missile: 2 / 10.0s / 7.0km
 TEXT_TOOLTIP_CONSULAR_SHIELD,Shields: 400 / [8/R] (Corvette)
+TEXT_TOOLTIP_CORELLIAN_DESTROYER,An obscure alternative to Kuat's iconic Imperial-class Star Destroyers produced by Corellian Engineering Corporation early in the Galactic Civil War. While lacking in armor and shielding, the design was one of the fastest capital ships of her time and was able to comfortably engage similarly sized vessels. 
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_HULL,Hull: 6500 (Capital)
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_MOVE,Speed: 5.0 | Acceleration: 0.25 | Turn: 0.3 
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_SHIELD,Shields: 7000 / [52.5/R] (Capital)
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_SQUADRON,Fighters: 1 / 2
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP1,6x Medium Dual Turbolasers: 2 / 2.0s / 6.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP2,6x Light Quad Turbolasers: 2 / 2.0s / 5.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP3,2x Heavy Ion Cannons: 2 / 1.0s / 7.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP4,2x Light Quad Laser Cannons 2 / 0.5s / 2.5km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP5,2x Proton Torpedo Tube 6 / 18.0s / 5.2km
+TEXT_TOOLTIP_CORELLIAN_DESTROYER_WEAP6,2x Concussion Missile 1 / 2.0s / 4.1km
 TEXT_TOOLTIP_CORONA_RESEARCH_KUAT,Research the Corona Frigate. Replaces the Nebulon B and Nebulon B Tender with the Corona Frigate and Tender.
 TEXT_TOOLTIP_CORONA_RESEARCH_THARKUS,Replaces our Nebulon B Tender with the faster and more modern Corona Tender.
 TEXT_TOOLTIP_CORONA_TENDER,Fleet Tender: 50 / 1.0s / 1.4km
@@ -1233,6 +1251,7 @@ TEXT_TOOLTIP_ELEIAN,TODO
 TEXT_TOOLTIP_ELITES,A cabal of rich former members of the Imperial elite who resented the New Republic and supported the Empire Reborn insurgency with money and ships, as well as engaging in slave trade and child trafficking to facilitate their dealings and Lord Hethrir's goals. The most prominent members of the group were Lord Brashaa, Lord Cnorec, Lady Ucce and Lord Qaqquqqu, though their network reached far and wide and included traitors within the New Republic and contacts with other warlords. 
 TEXT_TOOLTIP_ESCORT_COLLIN_PRAJI,2x Stormtrooper Fireteam
 TEXT_TOOLTIP_ESCORT_GURNST1,1x Elite Mercenary Platoon
+TEXT_TOOLTIP_ESCORT_NIOVI,2x Fleet Commando Squad
 TEXT_TOOLTIP_ESCORT_SHARAOR,2x Corporate Security Trooper Squad
 TEXT_TOOLTIP_ESCORT_TAXEVADER,2x Necron Warrior Squad
 TEXT_TOOLTIP_ESCORT_THORN,2x Royal Guard Stormtrooper Squad
@@ -1394,7 +1413,7 @@ TEXT_TOOLTIP_FROSTFIRE_WEAP1,4x Medium Quad Turbolasers: 1 / 4.0s / 6.3km
 TEXT_TOOLTIP_FROSTFIRE_WEAP2,4x Medium Turbolasers: 2 / 0.75s / 6.3km
 TEXT_TOOLTIP_FROSTFIRE_WEAP3,2x Medium Dual Ion Cannons: 2 / 4.0s / 6.3km
 TEXT_TOOLTIP_FYYAR,An Imperial Admiral mainly known for his research projects rather than military campaigns. Fyyar worked on armor and shield technologies, including the Shadow Armor that the Reborn Dark Jedi would wear, empowered by Artusian crystals, as well as a mechanized battle suit for himself. Sometime after the Battle of Endor, Fyyar joined forces with Hethrir and Desann, lending his technological expertise and gaining command of the faction's advanced siege warship, the Doomgiver. However, Fyyar had little respect for the force-obsessed Hethrir and Desann and planned to take the throne for himself once the Jedi were out of the way.   
-TEXT_TOOLTIP_FYYAR_EMPEROR,TODO
+TEXT_TOOLTIP_FYYAR_EMPEROR,A former Imperial officer whose plans to wrest control of the Empire Reborn movement came to fruition due to the support of another commander. Having won the loyalty of the Reborn Shadowtroopers, he now plans to finish the planned restoration of the Empire, with himself as the Emperor. 
 TEXT_TOOLTIP_GAMMAPERSONNELCARRIER,A variant of the versatile Gamma-class Assault Shuttle made to quickly transport troops to and from planetary surfaces. This variant stripped away much of the Gamma's offensive systems and Space Trooper launching capabilities in exchange for extra engine power and shields. Best used to intercept enemy fighters and bombers. 
 TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_GROUP,Group: 16x Gamma-class Light Personnel Carrier
 TEXT_TOOLTIP_GAMMAPERSONNELCARRIER_MOVE,Speed: 7.5 | Accel: 0.15 | Turn: 0.15
@@ -1410,6 +1429,7 @@ TEXT_TOOLTIP_GAMMASHUTTLE_WEAP3,1x Fighter Ion Cannon: 2 / 2.0s / 3.0km
 TEXT_TOOLTIP_GAMMASHUTTLE_WEAP4,1x Fighter Assault Concussion Missile: 1 / 30.0s / 1.8km
 TEXT_TOOLTIP_GAMMASHUTTLEA,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to deal with enemy fighters and other gunships.
 TEXT_TOOLTIP_GAMMASHUTTLEB,The successor to the Beta-class Shuttle, the Gamma-class was a common sight among the navies of many factions galaxy wide for many decades. It was most often used to board enemy capital ships and installations while providing fire support to its complement of Spacetroopers. While it came factory equipped with a stern-mounted tractor beam, many models replaced it with an ion cannon to aid it in its boarding operations. This model is best equipped to attack larger capital ships.
+TEXT_TOOLTIP_GASTOS_NIOVI,Colonel Gastos Niovi was an Imperial officer serving under Admiral Gaen Drommel. A pragmatic and dutiful commander, Niovi remained committed to the interests of the Empire and the welfare of those under his command.
 TEXT_TOOLTIP_GAT,The Ground Armored Tank served as a shielded fast attack platform early in the war, often in opposition to the comparable Saber tanks. Due to losses and poor direct performance against loyalist assets, the design ceased production relatively quickly into the war in favour of Techno Union alternatives.
 TEXT_TOOLTIP_GAT_COMPANY,Company: 4x GAT
 TEXT_TOOLTIP_GAT_HEALTH,Health: 100 (Medium Vehicle)
@@ -1519,6 +1539,7 @@ TEXT_TOOLTIP_HORNET_WEAP4,2x Light Dual Laser Cannons: 2 / 1.0s / 3.5km
 TEXT_TOOLTIP_HORNET_WEAP5,2x Concussion Missiles: 6 / 15.0s / 4.0km
 TEXT_TOOLTIP_HSSISSK,Hssissk is a member of the "Zssik Clan", a small Trandoshan family relegated to minor slaving duties by the ruling clan of Kashyyyk, the Blackscales. Stationed originally outside of the city of Kachirho of Kashyyyk, Hssissk would arrange the transfer of captured Wookiee slaves to the Blackscale Avatar Platform. For a while, Hsssissk has had his eyes set on overthrowing the Blackscale clan and taking over the planet of Kashyyyk for his own family.
 TEXT_TOOLTIP_IL_RAZ,Ishin-Il-Raz was promoted by Emperor Palpatine to be one of the original twelve Grand Admirals in spite of having no military training and his appointment was met with much criticism. A fanatical supporter of the New Order and its core precepts, Il-Raz began to idolize Palpatine, and initiated a series of bloody massacres in an attempt to win favor with the Emperor. After Palpatine died at Endor, Il-Raz became increasingly deranged and depressed, attacking worlds at random.
+TEXT_TOOLTIP_IMPERATOR,One of the Imperial Star Destroyers involved in Zaarin's failed coup, the Imperator remains at large under Raveen's command.
 TEXT_TOOLTIP_IMPERIAL_LEVIATHAN,A Gargantuan factory ship and predecessor to the Dark Empire's World Devastators, these vessels were most often seen on newly-annexed Imperial worlds, collecting minerals, metals, battle detritus, and other resources to manufacture war materiel for the Imperial war machine. Lacking the powerful tractor beams of their more notorious relatives, large amounts of internal space must be set aside for logistical chains and shuttles to ferry in resources manually, reducing the potential hangar space and weapons complement of the vessel.
 TEXT_TOOLTIP_IMPERIAL_LEVIATHAN_HULL,Hull: 26384 (Capital)
 TEXT_TOOLTIP_IMPERIAL_LEVIATHAN_PRODUCTION,Factory: -20% cost / build time for all units and structures
@@ -1767,6 +1788,7 @@ TEXT_TOOLTIP_PROVIDENCE_PIRATE_SQUADRON,Fighters: 1 / 3 | Bombers: 2 / 6
 TEXT_TOOLTIP_QUASAR_TENDER,While most well known as an improvised carrier due to its open space-facing cargo hold, the Quasar Fire continued to mainly be used in its intended role as a freighter and supply ship by many galactic governments and entities. Their ubiquity and versatility made them excellent fleet support vessels and tenders when carrying repair teams and spare parts.
 TEXT_TOOLTIP_QUASAR_TENDER_SQUADRON,Fighters: 0.5 / 0.5
 TEXT_TOOLTIP_QUASAR_TENDER_TENDER,Fleet Tender: 50 / 2.0s / 1.7km
+TEXT_TOOLTIP_R42_FIGHTERBOMBER,A modification of the R-42 Starchaser that replaces its considerable missile magazines with a smaller number of higher-yield munitions better suited to assaults on capital ships and installations.
 TEXT_TOOLTIP_RANDOM_AS_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random airspeeder wing.
 TEXT_TOOLTIP_RANDOM_AV_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random advanced vehicle company.
 TEXT_TOOLTIP_RANDOM_HV_KAARENTH,Reach out to our allies and ask for recruits to aid the Kaarenth Dissension's cause. Recruits a random heavy vehicle company.
@@ -1885,6 +1907,7 @@ TEXT_TOOLTIP_SHC_MOVE,Speed: 3.5 | Accel: 0.075 | Turn: 0.4
 TEXT_TOOLTIP_SHC_SHIELD,Shields: 950 (7.125/R) (Corvette)
 TEXT_TOOLTIP_SHC_SQUADRON,Fighters: 1 / 0.5 | Bombers: 0.5 / 0.5
 TEXT_TOOLTIP_SHC_WEAP1,6x Medium Turbolaser Cannons: 1 / 5.0s / 3.55km
+TEXT_TOOLTIP_SHIELDED_ARMORED_INTERCEPTOR_RESEARCH,Upgrade the TIE Interceptor with deflector shields and reinforced armor, greatly increasing its survivability at the expense of speed and maneuverability. (Replaces the TIE Interceptor with the Shielded Armored TIE Interceptor)
 TEXT_TOOLTIP_SHIELDED_AT_AP_COMPANY,Company: 1x Shielded AT-AP Walker
 TEXT_TOOLTIP_SHIELDED_ATAP,Outfitted with a compact shield generator, the Shielded AT-AP sacrifices some structural durability in exchange for renewable shielding, improving its survivability while retaining its anti-armor role.
 TEXT_TOOLTIP_SHIELDED_ATAP_HEALTH,Health 225 (Medium Vehicle)
@@ -2057,6 +2080,7 @@ TEXT_TOOLTIP_THORN_HEALTH,Health: 200 [2%/5s] (Hero)
 TEXT_TOOLTIP_THORN_MOVE,Speed: 1.5
 TEXT_TOOLTIP_THORN_UPGRADE,Upgrade: Modified Assertor
 TEXT_TOOLTIP_THORN_WEAP1,1x Lightsaber: 1 / 0.3s / 1m
+TEXT_TOOLTIP_THUNDERER,One of the Imperial Star Destroyers involved in Zaarin's failed coup, the Thunderer remains at large under Raveen's command.
 TEXT_TOOLTIP_TIE_AVENGER_ASSAULT,An alternate loadout of the TIE Avenger equipped with assault concussion missiles instead of standard concussion missiles. Well equipped for facing clustered groups of enemy fighters or assisting bombers in actions against frigates and capital ships. Larger munitions lead to fewer missiles carried than on the standard model.
 TEXT_TOOLTIP_TIE_AVENGER_BOMBER,TIE Avenger model outfitted with as many rockets and light bombs as possible for bomber duties without sacrificing the Avenger's impressive speed and maneuverability. While not directly as effective as other bombers its impressive speed gives it a unique ability to excel in hit-and-run attacks on enemy capital ships.
 TEXT_TOOLTIP_TIE_AVENGER_TORPS,An alternate loadout of the TIE Avenger equipped with proton torpedoes instead of concussion missiles. Still well suited for all situations.
@@ -2129,6 +2153,13 @@ TEXT_TOOLTIP_UTAT_WEAP3,4x AI Blaster Cannons: 5 / 2.5s / 320m
 TEXT_TOOLTIP_V_WING_ELITE_GUARD,A particularly rare variant of the V-Wing Interceptor, boasting upgraded shields and carrying missiles, with high-grade components and aggressively tuned systems to keep them as nimble as the stock model. These expensive fighters were mainly assigned to escort details of important Senators or even the Chancellor. After the V-Wing was retired from frontline service in favor of the TIE series, these rare craft were coveted by collectors and sometimes used by moffs, advisors and warlords as escort fighters as a status symbol.
 TEXT_TOOLTIP_V_WING_ESK,V-Wing variant equipped with ion cannons to operate as a fast pursuit craft. Would often see use by groups in need of a fast interceptor with the ability to stun small ships attempting to escape.
 TEXT_TOOLTIP_V_WING_MISSILE,A modified version of the V-Wing championed by starfighter tacticians such as Adar Tallon featuring external missile hardpoints that provide a stronger alpha-strike capability without compromising the interceptor's performance. Saw limited use in the Clone Wars and beyond as the V-Wing was phased out of mainline service, but fighters in this configuration are still dangerous enemies to more modern fighters.
+TEXT_TOOLTIP_VALOR_HULL,Hull: 9500 (Capital)
+TEXT_TOOLTIP_VALOR_MOVE,Speed: 2.1 | Accel: 0.2 | Turn: 0.35
+TEXT_TOOLTIP_VALOR_SHIELD,8500 (21.25/r) 
+TEXT_TOOLTIP_VALOR_SHIELD,Shield: 8500 (21.25/R) 
+TEXT_TOOLTIP_VALOR_SQUADRON,Fighters: 4 / 12 | Bombers: 3 / 9
+TEXT_TOOLTIP_VALOR_WEAP1,4x Dual Heavy Turbolaser: 2 / 3.33s / 7.2km
+TEXT_TOOLTIP_VALOR_WEAP2,1x Dual Heavy  Turbolaser: 2 / 5.0s / 7.2km
 TEXT_TOOLTIP_VASKOR,Captain Vaskor was an Imperial naval officer who commanded a modified Victory II-class Star Destroyer equipped with an improved hyperdrive during the fragmentation of the Empire after Endor. A trusted officer within High Admiral Tharkus's forces, Vaskor and his vessel served throughout the campaign to secure the Heart of the Jedi and restore Imperial dominance over the galaxy.
 TEXT_TOOLTIP_VASKOR_SQUADRON,Fighters: 2 / 2 
 TEXT_TOOLTIP_VCX820,The VCX-820 was a heavy yet fast flying-guns platform that was designed to military specifications. As such it could easily guard convoys of otherwise defenseless bulk freighters and commerce craft. Well suited to engaging any enemy target.
@@ -2203,6 +2234,20 @@ TEXT_TOOLTIP_YARNAR,A TIE Fighter pilot stationed on Celanon in the D'Asta Secto
 TEXT_TOOLTIP_YEORG_CAPTISON,Yeorg Captison was a member of the notable Bakuran Captison family of politicians and was married to Tiree Captison. Yeorg was elected to the Bakuran Senate as Prime Minister around four years before the beginning of the Clone Wars. After the Empire took control over Bakura they allowed him to remain as Prime Minister, though the post held little authority, as it was now subservient to the Imperial governor, Wilek Nereus.
 TEXT_TOOLTIP_YV929,A heavily armed Corellian freighter that became popular with the pirates and rebels which it was designed to ward off. This "flying brick" as it is often called also made its way to the Corporate Sector Authority. The heavy armor and armament make it well suited to engaging hard targets like cruisers.
 TEXT_TOOLTIP_Z95_HEADHUNTER_MODERNIZED,Over its many decades of service across the galaxy the Z-95 Headhunter has spawned countless variations and refits. This version takes the base hullform and installs modern engines and shield generators, along with an internal proton torpedo launcher and lightweight flechette missiles under the wings in an attempt to compete with more modern fighters at a lower cost. While not as capable as the T-65 X-Wing line, it is still a significant improvement on the base hull.
+TEXT_TOOLTIP_ZQDROID,A product of Sienar Intelligence Systems, ZQ Infantry Support Units were used by the Galactic Empire to provide rapid, mobile fire support for infantry formations. While mostly phased out of service with the Empire proper by the time of the Battle of Endor, ZQs remain in limited use throughout the galaxy with mercenaries, warlords, and corporate security forces.
+TEXT_TOOLTIP_ZQDROID_COMPANY,Company: 36x ZQ Infantry Support Droid
+TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP1,36x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP2,36x Wrist Blaster: 1 / 1.5s / 220m
+TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP3,36x Wrist Rocket: 1 / 10.0s / 240m
+TEXT_TOOLTIP_ZQDROID_HEALTH,Health: 30 (Droid)
+TEXT_TOOLTIP_ZQDROID_MOVE,Speed: 1.5
+TEXT_TOOLTIP_ZQDROID_SQUAD,Squad: 9x ZQ Infantry Support Droid
+TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP1,9x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP2,9x Wrist Blaster: 1 / 1.5s / 220m
+TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP3,9x Wrist Rocket: 1 / 10.0s / 240m
+TEXT_TOOLTIP_ZQDROID_WEAP1,1x Blaster Rifle: 1 / 1.0s / 240m
+TEXT_TOOLTIP_ZQDROID_WEAP2,1x Wrist Blaster: 1 / 1.5s / 220m
+TEXT_TOOLTIP_ZQDROID_WEAP3,1x Wrist Rocket: 1 / 10.0s / 240m
 TEXT_TORRENT_SQUADRON,V-19 Torrent Squadron
 TEXT_TORRENT_SQUADRON_HALF,V-19 Torrent Squadron 1/2
 TEXT_TORRENT_SQUADRON2,V-19 Torrent Squadron x2
@@ -2291,6 +2336,7 @@ TEXT_UNIT_CONQUEROR,Conqueror Star Destroyer
 TEXT_UNIT_CONQUEROR_RESEARCH,Revive the Conqueror Project
 TEXT_UNIT_CONSULAR,Consular Transport Cruiser
 TEXT_UNIT_CONSULAR_REFIT,Consular Armed Cruiser
+TEXT_UNIT_CORELLIAN_DESTROYER,CD-500 Reliant-class Destroyer
 TEXT_UNIT_CORONA_TENDER,Corona Tender
 TEXT_UNIT_CORONA_TENDER_RESEARCH,Corona Tender Research
 TEXT_UNIT_COYOTE_BOMBER,Coyote Advanced Droid Bomber
@@ -2350,6 +2396,7 @@ TEXT_UNIT_HEAVY_PDF_SQUAD,Heavy PDF Squad
 TEXT_UNIT_HEAVY_PDF_TROOPER,Heavy PDF Trooper
 TEXT_UNIT_HEAVY_STRIKE_CRUISER,Heavy Strike Cruiser
 TEXT_UNIT_HORNET,Hornet Carrier
+TEXT_UNIT_IMPERATOR,Imperator
 TEXT_UNIT_IMPERIAL_LEVIATHAN,Imperial Leviathan
 TEXT_UNIT_INVINCIBLE_TENDER,Invincible Dreadnaught Fleet Tender
 TEXT_UNIT_INVINCIBLE_UPGUNNED,Modernized Invincible Dreadnaught
@@ -2421,6 +2468,10 @@ TEXT_UNIT_PROCURATOR,Procurator Battlecruiser
 TEXT_UNIT_PROCURATOR_UPGRADE,Modernize Procurator
 TEXT_UNIT_PROTEUS_A9_RESEARCH,Acquire A-9 Interceptors.
 TEXT_UNIT_QUASAR_TENDER,Quasar Fire Fleet Tender
+TEXT_UNIT_R42_FIGHTERBOMBER,Assault R-42 Starchaser
+TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON,Assault R-42 Starchaser Squadron
+TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON_HALF,Assault R-42 Starchaser Squadron 1/2
+TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON2,Assault R-42 Starchaser Squadron x2
 TEXT_UNIT_RANDOM_AS_KAARENTH,Random airspeeder recruit
 TEXT_UNIT_RANDOM_AV_KAARENTH,Random advanced vehicle recruit
 TEXT_UNIT_RANDOM_HV_KAARENTH,Random heavy vehicle recruit
@@ -2469,6 +2520,7 @@ TEXT_UNIT_SHC,Sith Heavy Carrier
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_ELITE,Elite Heavy TIE Interceptor
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_ION,Ion Refit Heavy TIE Interceptor
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_MISSILE,Missile Heavy TIE Interceptor
+TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_RESEARCH,Shielded Armored Interceptor Research
 TEXT_UNIT_SHIELDED_ARMORED_INTERCEPTOR_UPGUNNED,Upgunned Heavy TIE Interceptor
 TEXT_UNIT_SHIELDED_AT_AP_WALKER,Shielded AT-AP Walker
 TEXT_UNIT_SHIELDED_AT_AT_REFIT,Shielded Turbolaser Refit AT-AT
@@ -2533,6 +2585,7 @@ TEXT_UNIT_SUPER_TRANSPORT_VI_TENDER,Super Transport VI Fleet Tender
 TEXT_UNIT_TAPANI_ASSAULT_FRIGATE,Tapani Assault Frigate
 TEXT_UNIT_THARKUS_MISSILETIE,Missile TIE Research
 TEXT_UNIT_THETA_ASSAULT_SHUTTLE,Theta Assault Shuttle
+TEXT_UNIT_THUNDERER,Thunderer
 TEXT_UNIT_TIE_AVENGER_ASSAULT,Assault TIE Avenger
 TEXT_UNIT_TIE_AVENGER_BOMBER,TIE Avenger Bomber
 TEXT_UNIT_TIE_AVENGER_TORPS,Torpedo TIE Avenger
@@ -2563,6 +2616,7 @@ TEXT_UNIT_UT_AT,UT-AT
 TEXT_UNIT_V_WING_ESK,V-Wing "Esk"
 TEXT_UNIT_V_WING_FIGHTER_ELITE_GUARD,Elite Guard V-wing
 TEXT_UNIT_V_WING_FIGHTER_MISSILE,Missile V-wing
+TEXT_UNIT_VALOR,Valor-class Assault Ship
 TEXT_UNIT_VCX820,VCX-820 Escort Freighter
 TEXT_UNIT_VECTOR,Vector Star Destroyer
 TEXT_UNIT_VENATOR_8X,Venator Star Destroyer Refit
@@ -2579,6 +2633,9 @@ TEXT_UNIT_VX_ARTILLERY_DROID,VX-series Artillery Droid
 TEXT_UNIT_VX_ARTILLERY_DROID_COMPANY,VX-series Artillery Droid Company
 TEXT_UNIT_YV929,YV-929 Armed Freighter
 TEXT_UNIT_Z95_HEADHUNTER_MODERNIZED,Modernized Z-95 Headhunter
+TEXT_UNIT_ZQ_DROID,ZQ Infantry Support Droid
+TEXT_UNIT_ZQ_DROID_COMPANY,ZQ Infantry Support Droid Platoon
+TEXT_UNIT_ZQ_DROID_SQUAD,ZQ Infantry Support Droid Squad
 TEXT_V_WING_ELITE_GUARD_SQUADRON,Elite Guard V-wing Squadron
 TEXT_V_WING_ELITE_GUARD_SQUADRON_HALF,Elite Guard V-wing Squadron 1/2
 TEXT_V_WING_ELITE_GUARD_SQUADRON2,Elite Guard V-wing Squadron x2
@@ -2613,30 +2670,3 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
-TEXT_UNIT_R42_FIGHTERBOMBER,Assault R-42 Starchaser
-TEXT_TOOLTIP_R42_FIGHTERBOMBER,A modification of the R-42 Starchaser that replaces its considerable missile magazines with a smaller number of higher-yield munitions better suited to assaults on capital ships and installations.
-TEXT_STATBLOCK_R42_WEAP4,1x Fighter Assault Concussion Missile: 1 / 50.0s / 1.8km
-TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON,Assault R-42 Starchaser Squadron
-TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON,Squadron: 12x Assault R-42 Starchaser
-TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON2,Assault R-42 Starchaser Squadron x2
-TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_DOUBLE,Squadron: 24x Assault R-42 Starchaser
-TEXT_UNIT_R42_FIGHTERBOMBER_SQUADRON_HALF,Assault R-42 Starchaser Squadron 1/2
-TEXT_STATBLOCK_R42_FIGHTERBOMBER_SQUADRON_HALF,Squadron: 6x Assault R-42 Starchaser
-TEXT_UNIT_ZQ_DROID,ZQ Infantry Support Droid
-TEXT_TOOLTIP_ZQDROID,A product of Sienar Intelligence Systems, ZQ Infantry Support Units were used by the Galactic Empire to provide rapid, mobile fire support for infantry formations. While mostly phased out of service with the Empire proper by the time of the Battle of Endor, ZQs remain in limited use throughout the galaxy with mercenaries, warlords, and corporate security forces.
-TEXT_TOOLTIP_ZQDROID_HEALTH,Health: 30 (Droid)
-TEXT_TOOLTIP_ZQDROID_MOVE,Speed: 1.5
-TEXT_TOOLTIP_ZQDROID_WEAP1,1x Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_ZQDROID_WEAP2,1x Wrist Blaster: 1 / 1.5s / 220m
-TEXT_TOOLTIP_ZQDROID_WEAP3,1x Wrist Rocket: 1 / 10.0s / 240m
-TEXT_UNIT_ZQ_DROID_SQUAD,ZQ Infantry Support Droid Squad
-TEXT_TOOLTIP_ZQDROID_SQUAD,Squad: 9x ZQ Infantry Support Droid
-TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP1,9x Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP2,9x Wrist Blaster: 1 / 1.5s / 220m
-TEXT_TOOLTIP_ZQDROID_SQUAD_WEAP3,9x Wrist Rocket: 1 / 10.0s / 240m
-TEXT_UNIT_ZQ_DROID_COMPANY,ZQ Infantry Support Droid Platoon
-TEXT_TOOLTIP_ZQDROID_COMPANY,Company: 36x ZQ Infantry Support Droid
-TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP1,36x Blaster Rifle: 1 / 1.0s / 240m
-TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP2,36x Wrist Blaster: 1 / 1.5s / 220m
-TEXT_TOOLTIP_ZQDROID_COMPANY_WEAP3,36x Wrist Rocket: 1 / 10.0s / 240m
-TEXT_TOOLTIP_BONUS_ZQDROID_REPULSOR,Repulsors: Hover movement type

@@ -10889,7 +10889,7 @@
 		AI_Category_Dummy | Capital_Category_Dummy
 		</Required_Special_Structures>
 		<Space_Model_Name>NV_CorSec_BattleCruiser.ALO</Space_Model_Name>
-
+		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
 		<Lua_Script>GenericGameObject</Lua_Script>
 		<Behavior> SELECTABLE, DUMMY_STARSHIP </Behavior>
 		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>

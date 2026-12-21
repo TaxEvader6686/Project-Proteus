@@ -7514,7 +7514,7 @@
 		TEXT_TOOLTIP_ATAT_WEAP1
 		TEXT_TOOLTIP_ATAT_WEAP2
 		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-		TEXT_TOOLTIP_ATAT_WARLORD_DEPLOY
+		TEXT_TOOLTIP_ATAT_VEERS_DEPLOY
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
 		</Encyclopedia_Text>
@@ -7526,6 +7526,21 @@
 		<Shield_Armor_Type>ShieldG_HeavyVehicle</Shield_Armor_Type>
 
 		<LandBehavior>ABILITY_COUNTDOWN, DEPLOY_TROOPERS, SELECTABLE, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, STUNNABLE, DAMAGE_TRACKING, SQUASH, SHIELDED, AFFECTED_BY_SHIELD</LandBehavior>
+	
+		<Unit_Abilities_Data SubObjectList="Yes">
+			
+			<Unit_Ability>
+				<Type>DEPLOY_TROOPERS</Type>
+				<Recharge_Seconds>20</Recharge_Seconds>
+				<Spawned_Object_Type>Army_Special_Missions_Heavy_Squad</Spawned_Object_Type>
+				<Max_Num_Spawned_Objects>1</Max_Num_Spawned_Objects>
+				<Owner_Attachment_Bone>B_Trooper_00, B_Trooper_01, B_Trooper_02 </Owner_Attachment_Bone>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Deploy_AT_AT</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_ABILITY_DEPLOY_ARMY</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_ABILITY_DEPLOY_ARMY_DESCRIPTION</Alternate_Description_Text>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
 	</GroundVehicle>
 	<GroundCompany Name="Shielded_Imperial_AT_AT_Walker_Company">
 		<Variant_Of_Existing_Type>Imperial_AT_AT_Walker_Company</Variant_Of_Existing_Type>
@@ -7540,7 +7555,7 @@
 		TEXT_TOOLTIP_ATAT_WEAP1 
 		TEXT_TOOLTIP_ATAT_WEAP2
 		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-		TEXT_TOOLTIP_ATAT_WARLORD_DEPLOY
+		TEXT_TOOLTIP_ATAT_VEERS_DEPLOY
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
 		</Encyclopedia_Text>
@@ -7567,7 +7582,7 @@
 		TEXT_TOOLTIP_ATAT_REFIT_WEAP1
 		TEXT_TOOLTIP_ATAT_WEAP2
 		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-		TEXT_TOOLTIP_ATAT_WARLORD_DEPLOY
+		TEXT_TOOLTIP_ATAT_VEERS_DEPLOY
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
 		</Encyclopedia_Text>
@@ -7578,7 +7593,23 @@
 		<Shield_Refresh_Rate>10</Shield_Refresh_Rate>
 		<Shield_Armor_Type>ShieldG_HeavyVehicle</Shield_Armor_Type>
 
+	
 		<LandBehavior>ABILITY_COUNTDOWN, DEPLOY_TROOPERS, SELECTABLE, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, STUNNABLE, DAMAGE_TRACKING, SQUASH, SHIELDED, AFFECTED_BY_SHIELD</LandBehavior>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			
+			<Unit_Ability>
+				<Type>DEPLOY_TROOPERS</Type>
+				<Recharge_Seconds>20</Recharge_Seconds>
+				<Spawned_Object_Type>Army_Special_Missions_Heavy_Squad</Spawned_Object_Type>
+				<Max_Num_Spawned_Objects>1</Max_Num_Spawned_Objects>
+				<Owner_Attachment_Bone>B_Trooper_00, B_Trooper_01, B_Trooper_02 </Owner_Attachment_Bone>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Deploy_AT_AT</SFXEvent_GUI_Unit_Ability_Activated>
+				<Alternate_Name_Text>TEXT_ABILITY_DEPLOY_ARMY</Alternate_Name_Text>
+				<Alternate_Description_Text>TEXT_ABILITY_DEPLOY_ARMY_DESCRIPTION</Alternate_Description_Text>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+
 	</GroundVehicle>
 	<GroundCompany Name="Shielded_Imperial_AT_AT_Walker_Turbolaser_Refit_Company">
 		<Variant_Of_Existing_Type>Imperial_AT_AT_Walker_Turbolaser_Refit_Company</Variant_Of_Existing_Type>
@@ -7594,7 +7625,7 @@
 		TEXT_TOOLTIP_ATAT_REFIT_WEAP1
 		TEXT_TOOLTIP_ATAT_WEAP2
 		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-		TEXT_TOOLTIP_ATAT_WARLORD_DEPLOY
+		TEXT_TOOLTIP_ATAT_VEERS_DEPLOY
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
 		</Encyclopedia_Text>
