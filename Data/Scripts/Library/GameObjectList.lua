@@ -1010,6 +1010,8 @@ return {
 ["TRIMARK_VII_GROUP"] = true,
 ["RHAMALAI_VALOR"] = true,
 ["CORELLIAN_DESTROYER"] = true,
+["THUNDERER"] = true,
+["IMPERATOR"] = true,
 -- Project Proteus Dev Heroes
 ["TAXEVADER_SYNTAX_ERROR"] = true,
 ["TAXEVADER_DREAM_OF_A_QUIET_LIFE"] = true,

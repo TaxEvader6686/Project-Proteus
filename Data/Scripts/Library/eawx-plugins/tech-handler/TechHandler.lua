@@ -120,7 +120,7 @@ function TechHandler:new(galactic_conquest, human_player, planets)
 		"Z_CORONA_RESEARCH",
 		"Z_Research_Corona", {"Imperial_Proteus"},
 		{"Corona","Corona_Tender"},
-		{"Imperial_Nebulon_B","Star_Galleon"})
+		{"Nebulon_B2","Star_Galleon"})
 
 	self.ZGorathResearch = GenericResearch(self.galactic_conquest,
 		"Z_GORATH_RESEARCH",

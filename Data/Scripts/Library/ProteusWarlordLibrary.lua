@@ -1060,7 +1060,7 @@ return {
 			Planets = {"DANTOOINE"},
 			LeaderTable = {"RAVEEN_PREDOMINANT"},
 			LeaderEndingNames = {"Emperor Raveen"},
-			HeroList = {"Raveen_Predominant","Lezner_Team", "17786_Team"},
+			HeroList = {"Raveen_Predominant", "Thunderer", "Imperator", "Lezner_Team", "17786_Team"},
 			FighterHero = {{"DEATHFIRE_GAMMA_SQUADRON","RAVEEN_PREDOMINANT"}},
 			FactionOverride = "Empire",
 			FactionOverride2 = "Pentastar",
@@ -1407,7 +1407,7 @@ return {
 			Planets = {"KETARIS", "OPLOVIS", "SOULLEX"},
 			LeaderTable = {"DROMMEL_WOLFS_CLAW"},
 			LeaderEndingNames = {"Emperor Drommel"},
-			HeroList = {"Reder_Krieger", "Niclara_Pulsars_Revenge", "Drommel_Wolfs_Claw"},
+			HeroList = {"Reder_Krieger", "Niclara_Pulsars_Revenge", "Drommel_Wolfs_Claw", "Gastos_Niovi_Team"},
 			UnlockList = {
 				-- Space 
 				"Gamma_Personnel_Carrier_Group", "Customs_Corvette", "CR92A", "Ipv1_Gunboat_Proteus",  "Tartan_Patrol_Cruiser", "Star_Galleon", "Carrack_Cruiser", "Ton_Falk_Escort_Carrier", "Strike_Cruiser",
@@ -1418,11 +1418,11 @@ return {
 				"Imperial_Fleet_Commando_Company", "Navy_Commando_Company", "Imperial_Navy_Trooper_Company", "Imperial_Army_Guard_Company",
 				"PX7_Company", "AT_ST_Company", "PX10_Company",
 				"Swift_Assault_5_Company", "1HB_Tank_Company", "Deathhawk_Company", "Imperial_Dropship_Transport_Company", "AT_AA_Flak_Walker_Company", "Imperial_Light_Mobile_Artillery_Company",
-				"PX4_Company", "A9_Floating_Fortress_Company"
+				"PX4_Company", "A9_Floating_Fortress_Company",
 
 
 				-- Research
-				
+				"Generic_Dummy_Research_Armored_Interceptor"
 			},
 			FactionOverride = "Empire",
 			StartYear = 4,
@@ -1783,6 +1783,8 @@ return {
 				"PX10_Company", "AT_ST_A_Company", "PX7_Company",
 				"AT_AA_Walker_Company", "TIE_Crawler_Company", "Imperial_TNT_Company", "SPMAG_Walker_Company", "Talon_Cloud_Car_Company", "Imperial_Dropship_Transport_Company", 
 				"Luxury_Barge_Company", "A9_Floating_Fortress_Company", "Imperial_AT_AT_Walker_Company", "Heavy_Recovery_Vehicle_Company",
+				-- Research
+				"Generic_Dummy_Research_Armored_Interceptor"
 			},
 			FactionOverride = "Rebel",
 			IntroText = "TEXT_CONQUEST_PROTEUS_THORN",
