@@ -7794,7 +7794,7 @@
 		<SFXEvent_Fleet_Move>Unit_Move_TIE_Droid</SFXEvent_Fleet_Move>
 	</GroundCompany>
 
-		<GroundVehicle Name="HMP">
+	<GroundVehicle Name="HMP">
 
 		<Text_ID>TEXT_UNIT_HMP</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_MEDIUM_GUNSHIP</Encyclopedia_Unit_Class>
@@ -8055,7 +8055,7 @@
 
 	</GroundCompany>
 
-		<GroundVehicle Name="RX200_Falchion">
+	<GroundVehicle Name="RX200_Falchion">
 
 		<Text_ID>TEXT_UNIT_RX200</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_VEHICLE</Encyclopedia_Unit_Class>
@@ -8323,7 +8323,7 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 	</GroundCompany>
 
-		<GroundVehicle Name="HAML">
+	<GroundVehicle Name="HAML">
 
 		<Text_ID>TEXT_UNIT_HAML</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_MEDIUM_VEHICLE</Encyclopedia_Unit_Class>
@@ -8868,7 +8868,7 @@
 
 	<!-- Rogue Squadron Combat Vehicle (Tagge AA12 IFV)-->
 
-		<GroundVehicle Name="AA12_IFV">
+	<GroundVehicle Name="AA12_IFV">
 
 		<Text_ID>TEXT_UNIT_AA12_IFV</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_MEDIUM_TRANSPORT</Encyclopedia_Unit_Class>
@@ -9031,8 +9031,8 @@
 		<Death_Clone>Damage_Crush, Large_Explosion_Land</Death_Clone>
 	</GroundVehicle>
 
-	<GroundVehicle Name="AA5_Truck_Captured">
-		<Variant_Of_Existing_Type>AA5_Truck</Variant_Of_Existing_Type>
+	<GroundVehicle Name="AA12_IFV_Captured">
+		<Variant_Of_Existing_Type>AA12_IFV</Variant_Of_Existing_Type>
 		
 		<Affiliation>Independent_Forces</Affiliation> <!-- Stop AI enumerating -->
 
