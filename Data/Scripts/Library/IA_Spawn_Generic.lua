@@ -15,7 +15,7 @@ function IA_Spawn(dummy_name, script_name, marker_name_in, faction_name_in) -- F
 	if marker_name_in then
 		marker_name = marker_name_in
 	else
-		local pos_s, pos_e = string.find(script_name, Add_InstantActionUnit_)
+		local pos_s, pos_e = string.find(script_name, "Add_InstantActionUnit_")
 		marker_name = string.sub(script_name,pos_e+1)
 	end
 

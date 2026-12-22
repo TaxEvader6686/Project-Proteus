@@ -4467,7 +4467,7 @@
 	<!-- FotR_Enhanced ; Land -->
 	
 	
-	<UniqueUnit Name="InstantAction_Land_Marker_Target">
+	<DummyStructure Name="InstantAction_Land_Marker_Target">
 		<Variant_Of_Existing_Type>Cheat_Ground_Unit</Variant_Of_Existing_Type>
 		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
 		
@@ -4500,51 +4500,229 @@
 				IA_Template_SuperCapital_Target,
 				-->
 				IA_Reset_Mode,
-				IA_Revert_Factions,
 				IA_Increase_Tech,
 				IA_Decrease_Tech,
-				IA_Set_Empire,
-				IA_Set_Sector_Forces,
-				IA_Set_Rebel,
-				IA_Set_Banking_Clan,
-				IA_Set_Commerce_Guild,
-				IA_Set_Techno_Union,
-				IA_Set_Trade_Federation,
-				IA_Set_Hutt_Cartels,
 			Hutt_Cartels,
 				IA_Reset_Mode,
-				IA_Revert_Factions,
 				IA_Increase_Tech,
 				IA_Decrease_Tech,
-				IA_Set_Empire,
-				IA_Set_Sector_Forces,
-				IA_Set_Rebel,
-				IA_Set_Banking_Clan,
-				IA_Set_Commerce_Guild,
-				IA_Set_Techno_Union,
-				IA_Set_Trade_Federation,
-				IA_Set_Hutt_Cartels,
 			Rebel,
 				IA_Reset_Mode,
-				IA_Revert_Factions,
 				IA_Increase_Tech,
 				IA_Decrease_Tech,
-				IA_Set_Empire,
-				IA_Set_Sector_Forces,
-				IA_Set_Rebel,
-				IA_Set_Banking_Clan,
-				IA_Set_Commerce_Guild,
-				IA_Set_Techno_Union,
-				IA_Set_Trade_Federation,
-				IA_Set_Hutt_Cartels,
 		</Tactical_Buildable_Objects_Campaign>
 
 		<Unit_Abilities_Data SubObjectList="No">
 			None
 		</Unit_Abilities_Data>
-	</UniqueUnit>
+	</DummyStructure>
 
-	<Dummy_Structure Name="Instantaction_Land_Marker_Empire">
+	<DummyStructure Name="InstantAction_Land_Marker_Faction">
+		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
+
+		<Tactical_Buildable_Objects_Campaign> 
+			Corporate_Sector,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Empire,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			EmpireoftheHand,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Eriadu_Authority,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Greater_Maldrood,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Hapes_Consortium,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Hutt_Cartels,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Pentastar,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Rebel,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Zsinj_Empire,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+			Imperial_Proteus,
+				IA_Revert_Factions,
+				IA_Set_Empire,
+				IA_Set_Eriadu_Authority,
+				IA_Set_Greater_Maldrood,
+				IA_Set_Pentastar,
+				IA_Set_Zsinj_Empire,
+				IA_Set_Imperial_Proteus,
+				IA_Set_Rebel,
+				IA_Set_Hutt_Cartels,
+				IA_Set_Corellia,
+				IA_Set_Corporate_Sector,
+				IA_Set_Hapes_Consortium,
+				IA_Set_Yevetha,
+				IA_Set_EmpireoftheHand,
+				IA_Set_Chiss,
+				IA_Set_Killik_Hives,
+				IA_Set_SsiRuuvi_Imperium,
+		</Tactical_Buildable_Objects_Campaign>
+	</DummyStructure>
+
+	<DummyStructure Name="Instantaction_Land_Marker_Empire">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
 		
 		<Tactical_Buildable_Objects_Campaign>
@@ -4555,30 +4733,30 @@
 			Rebel,
 				
 		</Tactical_Buildable_Objects_Campaign>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Empire2">
+	<DummyStructure Name="InstantAction_Land_Marker_Empire2">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Rebel">
+	<DummyStructure Name="InstantAction_Land_Marker_Rebel">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
 		
 		<Tactical_Buildable_Objects_Campaign>
 			Empire,
-				IA_B1_Droid_Company,
+				,
 			Hutt_Cartels,
-				IA_B1_Droid_Company,
+				,
 			Rebel,
-				IA_B1_Droid_Company,
+				,
 		</Tactical_Buildable_Objects_Campaign>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Rebel2">
+	<DummyStructure Name="InstantAction_Land_Marker_Rebel2">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Hutts">
+	<DummyStructure Name="InstantAction_Land_Marker_Hutts">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
-	</Dummy_Structure>
+	</DummyStructure>
 </Dummy_Structures>

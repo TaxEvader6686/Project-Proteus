@@ -136,4 +136,6 @@ return {
 ["BX_COMMANDO_COMPANY_DUMMY"] = true,
 ["CRAB_DROID_COMPANY_DUMMY"] = true,
 --["SD_5_HULK_INFANTRY_DROID_COMPANY_DUMMY"] = true,--possible future port
+-- Land IA
+["INSTANTACTION_LAND_MARKER_TARGET"] = true,
 }
