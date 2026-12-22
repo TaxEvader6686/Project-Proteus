@@ -650,4 +650,5 @@ return {
     ,CRUEYA_VANDRON_TEAM = {"Is_Production_Planet", false}
     ,ALEXANDER_JULSTAAN_TEAM = {"Is_Production_Planet", false}
     ,POLLUX_HAX_TEAM = {"Is_Production_Planet", false}
+    ,GASTOS_NIOVI_TEAM = {nil, false}   
 }
