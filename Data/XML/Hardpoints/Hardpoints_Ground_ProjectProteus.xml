@@ -2,7 +2,6 @@
 <HardPoints>
 
 <!-- UT-AT -->
-
 	<HardPoint Name="HP_UTAT_Main">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -322,7 +321,6 @@
 	</HardPoint>
 	
 <!-- AT-OT -->
-	
 	<HardPoint Name="HP_ATOT_TurretFrontLeft">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -492,7 +490,6 @@
 	</HardPoint>
 	
 <!-- Sith Strider -->
-
 	<HardPoint Name="HP_Sith_Strider_TurretLeft">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 	    <Is_Targetable>No</Is_Targetable>
@@ -575,9 +572,7 @@
 		<Fire_Inaccuracy_Distance> InfantryHero, 30.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-
 <!-- Sith War Mammoth -->
-
 	<HardPoint Name="HP_Sith_War_Mammoth_TurretLeft">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 	    <Is_Targetable>No</Is_Targetable>
@@ -663,7 +658,6 @@
 	</HardPoint>
 	
 <!-- Sith Slayer -->
-
 	<HardPoint Name="HP_Sith_Slayer_TurretLeft">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 	    <Is_Targetable>No</Is_Targetable>
@@ -749,7 +743,6 @@
 	</HardPoint>
 	
 <!-- AT-XT -->
-		
 	<HardPoint Name="HP_ATXT_Lasers">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -832,7 +825,6 @@
 	</HardPoint>
 	
 <!-- OG9 Spider Droid -->
-	
 	<HardPoint Name="HP_OG9_AV">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -932,7 +924,6 @@
 	</HardPoint>
 	
 <!-- AT-AT-IC -->
-	
 	<HardPoint Name="HP_ATAT_IC_Main">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -961,7 +952,6 @@
 	</HardPoint>
 	
 <!-- AT-KT -->
-	
 	<HardPoint Name="HP_ATKT_Flechette">
 		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1014,7 +1004,6 @@
 	</HardPoint>
 	
 <!-- 008 Heavy Landspeeder -->
-
 	<HardPoint Name="HP_008_Lasers">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1094,7 +1083,6 @@
 	</HardPoint>
 	
 <!-- 1-H Heavy Repulsortank Type B -->
-		
 	<HardPoint Name="HP_1HB_AV_Turret">
 
 		<Type>HARD_POINT_WEAPON_LASER</Type>
@@ -1276,7 +1264,6 @@
 	</HardPoint>
 	
 <!-- SP9 -->
-	
 	<HardPoint Name="HP_SP9">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -1307,7 +1294,6 @@
     </HardPoint>
 	
 <!-- Imperial AAT -->
-
 	<HardPoint Name="HP_AAT_Turret_Imperial">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1533,7 +1519,6 @@
 	</HardPoint>
 
 <!-- AT-TE-Camo -->
-	
 	<HardPoint Name="HP_ATTE_Main_Camo">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1585,7 +1570,6 @@
 	</HardPoint>
 	
 <!-- GAT -->
-	
 	<HardPoint Name="HP_GAT_Rockets">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1613,7 +1597,6 @@
 		<Fire_Inaccuracy_Distance> AirSpeeder, 10.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
-
 
 	<HardPoint Name="HP_GAT_Lasers">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -1644,7 +1627,6 @@
 	</HardPoint>
 	
 <!-- HAET -->
-	
 	<HardPoint Name="HP_HAET_Main">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -1858,7 +1840,6 @@
 	</HardPoint>
 
 <!-- HAET Lander-->
-	
 	<HardPoint Name="HP_HAET_Lander_Main">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2060,7 +2041,6 @@
 	</HardPoint>
 	
 <!-- Shadow TX130 -->
-	
 	<HardPoint Name="HP_Shadow_TX130_Top_Turret">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2108,8 +2088,7 @@
 		<Fire_Inaccuracy_Distance> Structure, 0.01 </Fire_Inaccuracy_Distance>
     </HardPoint>
 
-	<!-- A6 Prototype -->
-
+<!-- A6 Prototype -->
     <HardPoint Name="HP_A6_Prototype_Right_Dual">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2369,8 +2348,7 @@
 		<!-- AA Accurate -->
 	</HardPoint>
 
-	<!-- AT-TE Command -->
-
+<!-- AT-TE Command -->
     <HardPoint Name="HP_ATTE_Main_Canonneer">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2477,8 +2455,7 @@
 		<Fire_When_In_Normal_Attack_Mode>Yes</Fire_When_In_Normal_Attack_Mode>
 	</HardPoint>
 
-	<!-- AT-TE Support -->
-    
+<!-- AT-TE Support -->
 	<HardPoint Name="HP_ATTE_Main_Dummy">
 		<Type> HARD_POINT_DUMMY_ART </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2488,7 +2465,7 @@
 		<Attachment_Bone>B_Turret</Attachment_Bone>
     </HardPoint>
 
-	<!-- AT-PT Sniper -->
+<!-- AT-PT Sniper -->
 	<HardPoint Name="HP_ATPT_Sniper_AV">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2519,7 +2496,7 @@
 		<Full_Salvo_Weapon_Delay_Multiplier>1.5</Full_Salvo_Weapon_Delay_Multiplier>
 	</HardPoint>
 
-	<!-- 1-L Tank AV Variant -->
+<!-- 1-L Tank AV Variant -->
 	<HardPoint Name="HP_1L_AV_Turret">
 		<Type>HARD_POINT_WEAPON_LASER</Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2561,8 +2538,7 @@
 		<Allow_Opportunity_Fire_When_Idle>True</Allow_Opportunity_Fire_When_Idle>
 	</HardPoint>
 
-	<!--Slave-Rigged AT-ST-->
-
+<!--Slave-Rigged AT-ST-->
 	<HardPoint Name="HP_SR_ATST_Lasers">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2678,8 +2654,7 @@
 		<Fire_Inaccuracy_Distance>Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- Slave-Rigged AT-AT -->
-	
+<!-- Slave-Rigged AT-AT -->
 	<HardPoint Name="HP_SR_ATAT_Main">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2734,7 +2709,7 @@
 		<Fire_Inaccuracy_Distance>Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- RX-200 Falchion -->
+<!-- RX-200 Falchion -->
 	<HardPoint Name="HP_RX200_Turret_Undeployed">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2857,7 +2832,7 @@
 
 	</HardPoint>
 
-	<!-- OR VX AA Droid -->
+<!-- OR VX AA Droid -->
     <HardPoint Name="HP_VX_AA_Turret">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -2895,7 +2870,8 @@
         <Fire_SFXEvent>Unit_MPTL_Tank_Fire</Fire_SFXEvent>
 		<Fire_Category_Restrictions>Infantry, InfantryHero, Structure, Vehicle, VehicleHero</Fire_Category_Restrictions>
 		
-		<Fire_Inaccuracy_Distance> Air, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> AirGunship, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> AirSpeeder, 5.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 	
 	<HardPoint Name="HP_VX_AA_Laser">
@@ -2917,13 +2893,15 @@
 		<Fire_SFXEvent>Unit_Speeder_Bike_Fire</Fire_SFXEvent>
 
 		<Fire_Inaccuracy_Distance> Infantry, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> InfantryHero, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Vehicle, 20.0 </Fire_Inaccuracy_Distance>
-		<Fire_Inaccuracy_Distance> Air, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> VehicleHero, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> AirGunship, 30.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> AirSpeeder, 30.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
-		<Fire_Inaccuracy_Distance> LandHero, 15.0 </Fire_Inaccuracy_Distance>
     </HardPoint>
 
-	<!-- MTT -->
+<!-- MTT -->
 	<HardPoint Name="HP_MTT_Blaster_1">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3020,7 +2998,7 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- Defoliator -->
+<!-- Defoliator -->
 	<HardPoint Name="HP_Defoliator_Laser_1">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3206,7 +3184,7 @@
 
 	</HardPoint>
 
-	<!-- HAML -->
+<!-- HAML -->
 	<HardPoint Name="HP_HAML_Turret">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3321,7 +3299,7 @@
 		<Fire_Pulse_Count>1</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.8</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>1000.0</Fire_Range_Distance>
-		<Fire_SFXEvent>Unit_J1_Fire</Fire_SFXEvent>
+		<Fire_SFXEvent>Unit_J1_Fire</Fire_SFXEvent>  <!-- NOTE FOR DESTRUCTION, port this -->
 
 		<!-- AA Accurate -->
 		<Fire_Inaccuracy_Distance> Infantry, 20.0 </Fire_Inaccuracy_Distance>
@@ -3333,7 +3311,7 @@
 		<Fire_Inaccuracy_Distance>Structure, 10.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- PAC -->
+<!-- PAC -->
 	<HardPoint Name="HP_PAC_Turret_Left">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3420,8 +3398,7 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-		<!-- HMP -->
-
+<!-- HMP -->
 	<HardPoint Name="HP_HMP_Missiles_1">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3626,8 +3603,7 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- HMP Lander -->
-
+<!-- HMP Lander -->
 	<HardPoint Name="HP_HMP_1_Missiles_1">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -4027,11 +4003,12 @@
 
 		<!-- AA Accurate -->
 		<Fire_Inaccuracy_Distance> Infantry, 5.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> InfantryHero, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Vehicle, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> VehicleHero, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> AirGunship, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> AirSpeeder, 40.0 </Fire_Inaccuracy_Distance>	
 		<Fire_Inaccuracy_Distance>Structure, 20.0 </Fire_Inaccuracy_Distance>
-		<Fire_Inaccuracy_Distance>LandHero, 15.0 </Fire_Inaccuracy_Distance>
     
 	</HardPoint>
 
@@ -4084,5 +4061,62 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
+<!-- TF Lander -->
+	<HardPoint Name="HP_TF_Transport_Space_01">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
 
+		<Fire_Bone_A>MuzzleA_00</Fire_Bone_A>
+		<Fire_Bone_B>MuzzleA_00</Fire_Bone_B>
+		<Fire_Cone_Width>60.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Fighter_Laser_Cannon_Red</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2</Fire_Max_Recharge_Seconds>
+		<Fire_Pulse_Count>4</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>500.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Empire_Ship_Laser_Fire</Fire_SFXEvent>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+
+
+		<Fire_Inaccuracy_Distance> Fighter, 4.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 4.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 20.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<HardPoint Name="HP_TF_Transport_Space_02">
+		<Type> HARD_POINT_WEAPON_LASER </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+
+		<Fire_Bone_A>MuzzleA_01</Fire_Bone_A>
+		<Fire_Bone_B>MuzzleA_01</Fire_Bone_B>
+		<Fire_Cone_Width>60.0</Fire_Cone_Width>
+		<Fire_Cone_Height>180.0</Fire_Cone_Height>
+		<Fire_Projectile_Type>Proj_Ship_Fighter_Laser_Cannon_Red</Fire_Projectile_Type>
+		<Fire_Min_Recharge_Seconds>2</Fire_Min_Recharge_Seconds>
+		<Fire_Max_Recharge_Seconds>2</Fire_Max_Recharge_Seconds>
+		<Fire_Pulse_Count>4</Fire_Pulse_Count>
+		<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+		<Fire_Range_Distance>500.0</Fire_Range_Distance>
+		<Fire_SFXEvent>Unit_Empire_Ship_Laser_Fire</Fire_SFXEvent>
+		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
+
+
+		<Fire_Inaccuracy_Distance> Fighter, 4.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Bomber, 4.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Transport, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Gunship, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Corvette, 10.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> Capital, 20.0 </Fire_Inaccuracy_Distance>
+		<Fire_Inaccuracy_Distance> SuperCapital, 20.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
 </HardPoints>
