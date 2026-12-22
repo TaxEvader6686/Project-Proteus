@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<UpgradeObjects>
+    <!--
+    <UpgradeObject Name="IA_">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		<Icon_Name>.tga</Icon_Name>
+
+        <Encyclopedia_Unit_Class></Encyclopedia_Unit_Class>
+		<Text_ID></Text_ID>
+		<Encyclopedia_Text>
+		
+		</Encyclopedia_Text>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_</Lua_Script>
+	</UpgradeObject>
+    -->
+    <UpgradeObject Name="IA_New_Republic_T47_Airspeeder_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>
+            Empire, Rebel, Underworld, Independent_Forces, Hutt_Cartels, 
+            Eriadu_Authority, Greater_Maldrood, Pentastar, Zsinj_Empire, 
+            Corellia, Corporate_Sector, Hapes_Consortium, Yevetha, 
+            EmpireoftheHand, SsiRuuvi_Imperium, Imperial_Proteus
+        </Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		<Icon_Name>i_button_rebel_speeder.tga</Icon_Name>
+
+        <Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+        <Text_ID>TEXT_UNIT_T47_AIRSPEEDER_COMPANY</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_T47_AIRSPEEDER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_T47_AIRSPEEDER_COMPANY
+		TEXT_TOOLTIP_T47_AIRSPEEDER_HEALTH 
+		TEXT_TOOLTIP_T47_AIRSPEEDER_MOVE 
+		TEXT_TOOLTIP_T47_AIRSPEEDER_WEAP1
+		TEXT_TOOLTIP_T47_AIRSPEEDER_WEAP2
+		</Encyclopedia_Text>
+		
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Rebel</Lua_Script>
+	</UpgradeObject>
+</UpgradeObjects>

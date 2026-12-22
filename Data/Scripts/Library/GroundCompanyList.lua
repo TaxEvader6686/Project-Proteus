@@ -137,4 +137,6 @@ return {
 ["CRAB_DROID_COMPANY_DUMMY"] = true,
 ["ZQ_INFANTRY_SUPPORT_DROID_COMPANY_DUMMY"] = true,
 --["SD_5_HULK_INFANTRY_DROID_COMPANY_DUMMY"] = true,--possible future port
+-- Land IA
+["INSTANTACTION_LAND_MARKER_TARGET"] = true,
 }

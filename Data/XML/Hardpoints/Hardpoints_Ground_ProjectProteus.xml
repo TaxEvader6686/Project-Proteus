@@ -2089,6 +2089,7 @@
     </HardPoint>
 
 <!-- A6 Prototype -->
+
     <HardPoint Name="HP_A6_Prototype_Right_Dual">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2349,6 +2350,7 @@
 	</HardPoint>
 
 <!-- AT-TE Command -->
+
     <HardPoint Name="HP_ATTE_Main_Canonneer">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2456,6 +2458,7 @@
 	</HardPoint>
 
 <!-- AT-TE Support -->
+    
 	<HardPoint Name="HP_ATTE_Main_Dummy">
 		<Type> HARD_POINT_DUMMY_ART </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2539,6 +2542,7 @@
 	</HardPoint>
 
 <!--Slave-Rigged AT-ST-->
+
 	<HardPoint Name="HP_SR_ATST_Lasers">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -2655,6 +2659,7 @@
 	</HardPoint>
 
 <!-- Slave-Rigged AT-AT -->
+	
 	<HardPoint Name="HP_SR_ATAT_Main">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3399,6 +3404,7 @@
 	</HardPoint>
 
 <!-- HMP -->
+
 	<HardPoint Name="HP_HMP_Missiles_1">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3604,6 +3610,7 @@
 	</HardPoint>
 
 <!-- HMP Lander -->
+
 	<HardPoint Name="HP_HMP_1_Missiles_1">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>No</Is_Targetable>
@@ -3952,6 +3959,7 @@
 		<Fire_Inaccuracy_Distance> Structure, 5.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
+<!-- Crab Droid -->
 	<HardPoint Name="HP_Crab_Droid_Blaster00">
 
 		<Type>HARD_POINT_WEAPON_LASER</Type>
@@ -3983,6 +3991,7 @@
 
 	</HardPoint>
 
+<!-- RCV -->
 	<HardPoint Name="HP_RCV_BIGLASER">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
         <Is_Targetable>No</Is_Targetable>
@@ -4051,7 +4060,7 @@
 		<Fire_Range_Distance>400.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Strikebreaker_Laser_Fire</Fire_SFXEvent>
 
-<!-- AA accurate -->
+		<!-- AA accurate -->
 		<Fire_Inaccuracy_Distance> Infantry, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> InfantryHero, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Vehicle, 5.0 </Fire_Inaccuracy_Distance>
@@ -4089,9 +4098,9 @@
 		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Capital, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 20.0 </Fire_Inaccuracy_Distance>
-	</HardPoint>
-
-	<HardPoint Name="HP_TF_Transport_Space_02">
+  </HardPoint>
+	
+  <HardPoint Name="HP_TF_Transport_Space_02">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>No</Is_Targetable>
 		<Is_Destroyable>No</Is_Destroyable>
@@ -4118,5 +4127,16 @@
 		<Fire_Inaccuracy_Distance> Frigate, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Capital, 20.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> SuperCapital, 20.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+<!-- Instant Action Land Target -->
+
+	<HardPoint Name="HP_InstantAction_Land_Marker_Dummy"> <!-- Change or remove it depending on the model -->
+		<Type> HARD_POINT_DUMMY_ART </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+
+		<Collision_Mesh>MuzzleA_00</Collision_Mesh>
+		<Attachment_Bone>MuzzleA_00</Attachment_Bone>
 	</HardPoint>
 </HardPoints>

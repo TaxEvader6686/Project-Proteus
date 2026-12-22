@@ -731,4 +731,72 @@
 		<Max_Tech_Level> Imperial_Proteus, 5 </Max_Tech_Level>
 	</Campaign>
 
+<!-- IA Land Version -->
+
+	<Campaign Name="Campaign_InstantAction_Land_Empire">
+		<Campaign_Set> Campaign_Set_InstantAction_Land </Campaign_Set>
+		<Tutorial>false</Tutorial>
+		<Is_Listed>true</Is_Listed>
+		<Sort_Order>11</Sort_Order>
+
+		<Text_ID> TEXT_CAMPAIGN_HEADER_INSTANTACTION_LAND </Text_ID>
+		<Description_Text> TEXT_CAMPAIGN_DESCRIPTION_INSTANTACTION_LAND </Description_Text>
+
+		<Camera_Shift_X> 40.0 </Camera_Shift_X>
+		<Camera_Shift_Y> 0.0 </Camera_Shift_Y>
+		<Camera_Distance> 1200.0 </Camera_Distance>
+
+		<Locations>
+			Galaxy_Core_Art_Model,
+			InstantAction
+		</Locations>
+
+		<Trade_Routes>
+		</Trade_Routes>
+
+		<Starting_Active_Player> Empire </Starting_Active_Player>
+
+		<Story_Name>
+			Empire, Conquests\InstantAction\Story_Plots_InstantAction_Land_Galactic.xml
+		</Story_Name>
+
+		<AI_Player_Control>Chiss, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Corellia, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Corporate_Sector, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Empire, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>EmpireoftheHand, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Eriadu_Authority, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Greater_Maldrood, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Hapes_Consortium, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Hostile, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Hutt_Cartels, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Imperial_Proteus, None</AI_Player_Control>
+		<AI_Player_Control>Independent_Forces, None</AI_Player_Control>
+		<AI_Player_Control>Killik_Hives, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Mandalorians, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Pentastar, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Rebel, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>SsiRuuvi_Imperium, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Underworld, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Warlords, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Yevetha, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+		<AI_Player_Control>Zsinj_Empire, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
+
+		<Supports_Custom_Settings>False</Supports_Custom_Settings>
+		<Show_Completed_Tab>True</Show_Completed_Tab>
+
+		<!-- Win Conditions -->
+		<Human_Victory_Conditions>
+			Galactic_All_Planets_Controlled
+		</Human_Victory_Conditions>
+
+		<AI_Victory_Conditions>
+			Galactic_All_Planets_Controlled
+		</AI_Victory_Conditions>
+
+		<Starting_Credits> Empire, 900 </Starting_Credits>
+		<Starting_Tech_Level> Empire, 3 </Starting_Tech_Level>
+		<Max_Tech_Level> Empire, 5 </Max_Tech_Level>
+	</Campaign>
+
 </Campaigns>

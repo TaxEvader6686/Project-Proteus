@@ -20,13 +20,13 @@ end
 
 function State_Init(message)
 	if message == OnEnter then
-		if Get_Game_Mode() ~= "Space" then
+		if Get_Game_Mode() == "Galactic" then
 			ScriptExit()
 		end
 		local setterName = Object.Get_Type().Get_Name()
 		local factionName = string.gsub(setterName, "IA_SET_", "")
 		GlobalValue.Set("IA_FACTION", factionName)
-		if factionName == "IMPERIAL_PROTEUS" then
+		if factionName == "IMPERIAL_PROTEUS" then -- Project Proteus
 			local proteus_groups = {
 			[1]	 = {"ANTEMERIDIAS", "Antemeridian Sector"},
 			[2]	 = {"ARDA", "Imperial Arda"},
@@ -70,6 +70,34 @@ function State_Init(message)
 			[40] = {"ZAARIN_REMNANTS", "Zaarin Remnants"},
 			[41] = {"ZERO_COMMAND", "Zero Command"},
 			[42] = {"ZSINJ_REMNANTS", "Zsinj Remnants"},
+			-- Project Proteus Originals
+			[43] = {"ANAXES", "Azure Hammer Command"},
+			[44] = {"ALLIED_TION", "Allied Tion Sector"},
+			[45] = {"BALMORRA", "Independent Balmorra"},
+			[46] = {"BATCH", "Batch's Empire"},
+			[47] = {"BRANDEI", "Thrawn Remnants"},
+			[48] = {"BORMEA", "Bormea Sector Command"},
+			[49] = {"CARIDA", "Imperial Carida"},
+			[50] = {"CENTRALITY", "Imperial Centrality"},
+			[51] = {"COMPNOR", "COMPNOR"},
+			[52] = {"DROMMEL", "Oplovis Sector"},
+			[53] = {"EMPIRE_REBORN", "Empire Reborn"},
+			[54] = {"FEL", "Imperial Brentaal"},
+			[55] = {"GRUNGER", "Grunger's Empire"},
+			[56] = {"LANOX", "Imperial Loyalists"},
+			[57] = {"MINOS", "Minos Cluster"},
+			[58] = {"NIVERS", "Nivers' Empire"},
+			[59] = {"PRAJI", "Imperial Kaikielius"},
+			[60] = {"RENDILI", "Imperial Rendili"},
+			[61] = {"SCREED", "Screed's Empire"},
+			[62] = {"SECOND_IMPERIUM", "Second Imperium"},
+			[63] = {"STORM_COMMANDOS", "Storm Commandos"},
+			[64] = {"TATOOINE", "Imperial Tatooine"},
+			[65] = {"THORN", "Thorn's Empire"},
+			[66] = {"THARKUS", "Tharkus's Empire"},
+			[67] = {"TRAX", "Trax Sector"},
+			[68] = {"VEERS", "Blizzard Force"},
+			[69] = {"X1", "X1's Empire"},
 			}
 		
 			local index = GlobalValue.Get("CURRENT_PROTEUS_INDEX")

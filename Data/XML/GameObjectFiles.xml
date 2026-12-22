@@ -134,6 +134,7 @@
 	<File>Units\InfluenceRewards.xml</File>
 	<File>Units\InstantAction_Bases.xml</File>
 	<File>Units\InstantAction_Units.xml</File>
+	<File>Units\InstantAction_Land_Units.xml</File>
 	<File>Units\LandBombingRunUnits_TR.xml</File>
 
 	<File>Structures\Basic_Resource_Structures.xml</File>

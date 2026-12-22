@@ -12947,4 +12947,26 @@
 		<CategoryMask>Wall</CategoryMask>
 		<Lua_Script>Add_InstantActionUnit_Imperial_Proteus3</Lua_Script>
 	</UpgradeObject>
+
+<!-- IA Land Dummies -->
+	<UpgradeObject Name="IA_Landing_Animation">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+
+		<Encyclopedia_Text> TEXT_UPGRADE_IA_LANDING_ANIMATION_DESC</Encyclopedia_Text>
+		<Text_ID> TEXT_UPGRADE_IA_LANDING_ANIMATION </Text_ID>
+		<Icon_Name>I_BUTTON_LANDING_ANIMATION.TGA</Icon_Name> <!-- Needs Icon -->
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>InstantAction_Landing_Animation</Lua_Script>
+	</UpgradeObject>
 </UpgradeObjects>

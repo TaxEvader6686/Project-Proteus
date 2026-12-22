@@ -8088,7 +8088,7 @@
 
 	</GroundCompany>
 
-		<GroundVehicle Name="RX200_Falchion">
+	<GroundVehicle Name="RX200_Falchion">
 
 		<Text_ID>TEXT_UNIT_RX200</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_VEHICLE</Encyclopedia_Unit_Class>
@@ -8356,7 +8356,7 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 	</GroundCompany>
 
-		<GroundVehicle Name="HAML">
+	<GroundVehicle Name="HAML">
 
 		<Text_ID>TEXT_UNIT_HAML</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_MEDIUM_VEHICLE</Encyclopedia_Unit_Class>
@@ -9064,8 +9064,8 @@
 		<Death_Clone>Damage_Crush, Large_Explosion_Land</Death_Clone>
 	</GroundVehicle>
 
-	<GroundVehicle Name="AA12_Truck_Captured">
-		<Variant_Of_Existing_Type>AA5_Truck</Variant_Of_Existing_Type>
+	<GroundVehicle Name="AA12_IFV_Captured">
+		<Variant_Of_Existing_Type>AA12_IFV</Variant_Of_Existing_Type>
 		
 		<Affiliation>Independent_Forces</Affiliation> <!-- Stop AI enumerating -->
 
