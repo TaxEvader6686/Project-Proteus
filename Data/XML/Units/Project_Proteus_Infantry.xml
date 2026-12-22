@@ -4122,7 +4122,7 @@
 		<Land_Model_Name>Neimoidian_gunner.ALO</Land_Model_Name>
 		<Land_Model_Anim_Override_Name>TrainedInfantry.alo</Land_Model_Anim_Override_Name>
 		<AI_Combat_Power>121.35</AI_Combat_Power>
-		<Affiliation>Rebel, Trade_Federation</Affiliation>
+		<Affiliation>Imperial_Proteus</Affiliation>
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -9190,7 +9190,7 @@
 		<SFXEvent_Tactical_Build_Complete>RHD_Reinforcements_Available</SFXEvent_Tactical_Build_Complete>
 		<SFXEvent_Tactical_Build_Cancelled>RHD_Reinforcements_Cancelled</SFXEvent_Tactical_Build_Cancelled>
 
-		<SFXEvent_Select>Unit_Select_bx_commando</SFXEvent_Select>
+		<SFXEvent_Select>Unit_Select_bx_commando</SFXEvent_Select> <!-- NOTE FOR DESTRUCTION, port these -->
 		<SFXEvent_Move>Unit_Move_bx_commando</SFXEvent_Move>
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_bx_commando</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_bx_commando</SFXEvent_Attack>
@@ -9790,7 +9790,7 @@
 		</Unit_Abilities_Data>
 	</Container>
 
-	<!-- B1 Assault/MTT -->
+<!-- B1 Assault/MTT -->
 	<GroundInfantry Name="B1_Droid_MTT_Gunner">
 		<Variant_Of_Existing_Type>B1_Droid</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_BATTLEDROID_GUNNER_LIGHT</Text_ID>
@@ -9957,7 +9957,7 @@
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
 	</Container>
 
-		<GroundInfantry Name="Crab_Droid">
+	<GroundInfantry Name="Crab_Droid">
 		<Text_ID>TEXT_UNIT_CRAB_DROID</Text_ID>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_DROID </Encyclopedia_Unit_Class>
 		<Encyclopedia_Text> 
@@ -10041,7 +10041,7 @@
 		<SFXEvent_Tactical_Build_Complete>RHD_Reinforcements_Available</SFXEvent_Tactical_Build_Complete>
 		<SFXEvent_Tactical_Build_Cancelled>RHD_Reinforcements_Cancelled</SFXEvent_Tactical_Build_Cancelled>
 
-		<SFXEvent_Select>Unit_Select_crab_droid</SFXEvent_Select>
+		<SFXEvent_Select>Unit_Select_crab_droid</SFXEvent_Select> <!-- NOTE FOR DESTRUCTION, port these -->
 		<SFXEvent_Move>Unit_Move_crab_droid</SFXEvent_Move>
 		<SFXEvent_Fleet_Move>Unit_Move_crab_droid</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_crab_droid</SFXEvent_Attack>
@@ -10143,7 +10143,7 @@
 
 		<Icon_Name>i_button_crabdroid.tga</Icon_Name>
 		<AI_Combat_Power>129.98</AI_Combat_Power>
-		<Affiliation>Rebel, Banking_Clan, Trade_Federation, Commerce_Guild, Techno_Union, Independent_Forces, Hostile</Affiliation>
+		<Affiliation>Imperial_Proteus</Affiliation>
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -10200,11 +10200,11 @@
 
 		<Max_Squad_Size> 1 </Max_Squad_Size>
 		<Company_Units>Crab_Droid_Company_Dummy</Company_Units>
-		<Company_Transport_Unit>TF_Landing_Craft_Light_Vehicles</Company_Transport_Unit>
+		<Company_Transport_Unit>Imperial_Landing_Craft_Troops</Company_Transport_Unit>
 
 		<SFXEvent_Build_Started>RHD_Build_Troops</SFXEvent_Build_Started>
 		<SFXEvent_Build_Cancelled>RHD_Recruitment_Canceled</SFXEvent_Build_Cancelled>
-		<SFXEvent_Build_Complete>Unit_Complete_crab_droid</SFXEvent_Build_Complete>
+		<SFXEvent_Build_Complete>Unit_Complete_crab_droid</SFXEvent_Build_Complete> <!-- NOTE FOR DESTRUCTION, port these -->
 		<SFXEvent_Fleet_Move>Unit_Fleet_move_crab_droid</SFXEvent_Fleet_Move>
 
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
@@ -10220,7 +10220,7 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 	</GroundCompany>
 
-	<!-- ZQ Infantry Droid -->
+<!-- ZQ Infantry Droid -->
 	<GroundInfantry Name="ZQ_Infantry_Support_Droid">
 
 		<Text_ID>TEXT_UNIT_ZQ_DROID</Text_ID>
