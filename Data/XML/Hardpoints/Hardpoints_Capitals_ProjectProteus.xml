@@ -14459,7 +14459,7 @@
 
 <!-- Upgraded Doomgiver -->
 
-		<HardPoint Name="HP_Doomgiver_LDTurbo01E">
+	<HardPoint Name="HP_Doomgiver_LDTurbo01E">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -14619,7 +14619,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_Doomgiver_HOTurbo01">
+	<HardPoint Name="HP_Doomgiver_HOTurbo01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -27646,7 +27646,8 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 11.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- Invincible Tender -->
+<!-- Invincible Tender -->
+	
 	<HardPoint Name="HP_Invincible_Tender_Turbo_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -28517,8 +28518,8 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.5 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!-- Upgunned Invincible -->
-	<!-- Light Quad Turboasers -->
+<!-- Upgunned Invincible -->
+
 	<HardPoint Name="HP_Invincible_Upgunned_LQT_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -28675,7 +28676,6 @@
 
 	</HardPoint>
 	
-	<!-- Medium Quad Turboasers -->
 	<HardPoint Name="HP_Invincible_Upgunned_MQT_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -28832,7 +28832,6 @@
 
 	</HardPoint>
 	
-	<!-- UltraHeavy Turbolasers -->
 	<HardPoint Name="HP_Invincible_Upgunned_UHT_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -29312,8 +29311,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 1.1 </Fire_Inaccuracy_Distance>
 
 	</HardPoint>
-	
-	<!-- Quad Heavy Ions -->
+
 	<HardPoint Name="HP_Invincible_Upgunned_HQI_01">
 		<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -29394,7 +29392,7 @@
 		<Fire_Inaccuracy_Distance> SuperCapital, 5.5 </Fire_Inaccuracy_Distance>
 	</HardPoint>
 
-	<!--Imperial Leviathan-->
+<!--Imperial Leviathan-->
 
 	<HardPoint Name="HP_Imperial_Leviathan_Turbo_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -30566,14 +30564,14 @@
 
 	</HardPoint>
 
-	<!--Conqueror SD-->
+<!--Conqueror SD-->
 
 	<HardPoint Name="HP_Conqueror_Heavy_Quad_01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_QUAD</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30615,7 +30613,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_QUAD</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30657,7 +30655,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_QUAD</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30699,7 +30697,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY_QUAD</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30741,7 +30739,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30781,7 +30779,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30821,7 +30819,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30861,7 +30859,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_TURBOLASER_HEAVY</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -30901,7 +30899,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY_QUAD</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -30941,7 +30939,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY_QUAD</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -30981,7 +30979,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31022,7 +31020,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_IONCANNON_HEAVY</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31063,7 +31061,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31102,7 +31100,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31141,7 +31139,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
-		<Health>420.0</Health>
+		<Health>399.0</Health>
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31180,7 +31178,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_A_CONCUSSIONMISSILE</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31212,7 +31210,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_A_CONCUSSIONMISSILE</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31244,7 +31242,7 @@
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
 		<Tooltip_Text>TEXT_WEAPON_A_CONCUSSIONMISSILE</Tooltip_Text>
-		<Health>420.0</Health>  <!-- Was 250 -->
+		<Health>399.0</Health>  <!-- Was 250 -->
 
 		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -31271,7 +31269,38 @@
 
 	</HardPoint>
 
-	<!-- Valor -->
+	<HardPoint Name="HP_Conqueror_Hangar">
+		<Type> HARD_POINT_FIGHTER_BAY </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Health>399.0</Health>
+		<Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+
+		<Attachment_Bone>ROOT</Attachment_Bone>
+		<Collision_Mesh>ROOT</Collision_Mesh>
+		<Damage_Particles>ROOT</Damage_Particles>
+		
+		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+	</HardPoint>
+
+	<HardPoint Name="HP_Conqueror_Engines">
+		<Type> HARD_POINT_ENGINE </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+		<Health>399.0</Health>
+
+		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
+
+		<Attachment_Bone>ENGINES</Attachment_Bone>
+		<Collision_Mesh>ENGINES</Collision_Mesh>
+		<Damage_Particles>ENGINES</Damage_Particles>
+		<Engine_Particles>HP_E_MAINENGINES</Engine_Particles>
+	</HardPoint>
+
+<!-- Valor -->
 
 	<HardPoint Name="HP_Valor_Laser01">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
@@ -31351,7 +31380,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_Laser03">
+	<HardPoint Name="HP_Valor_Laser03">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -31390,7 +31419,7 @@
 
 	</HardPoint>
 	
-		<HardPoint Name="HP_Valor_Laser04">
+	<HardPoint Name="HP_Valor_Laser04">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -31468,7 +31497,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_Laser06">
+	<HardPoint Name="HP_Valor_Laser06">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -31507,7 +31536,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_Laser07">
+	<HardPoint Name="HP_Valor_Laser07">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -31667,7 +31696,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_Turbo03">
+	<HardPoint Name="HP_Valor_Turbo03">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -31995,7 +32024,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_Turbo11">
+	<HardPoint Name="HP_Valor_Turbo11">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -32160,7 +32189,7 @@
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_MD_02">
+	<HardPoint Name="HP_Valor_MD_02">
 		<Type> HARD_POINT_WEAPON_MASS_DRIVER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -32217,7 +32246,7 @@
 		<Damage_Particles>HP_SPAWN_01</Damage_Particles>
 	</HardPoint>
 
-		<HardPoint Name="HP_Valor_Hangar02">
+	<HardPoint Name="HP_Valor_Hangar02">
 		<Type> HARD_POINT_FIGHTER_BAY </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -32277,7 +32306,7 @@
 		<Collision_Mesh>PLANE02</Collision_Mesh>
 	</HardPoint>
 
-	<!-- Reliant/Corellian Destroyer -->
+<!-- Reliant/Corellian Destroyer -->
 
 	<HardPoint Name="HP_CD_Engine_01">
 		<Type> HARD_POINT_ENGINE </Type>
@@ -32294,7 +32323,7 @@
 		<Collision_Mesh>ENG_01</Collision_Mesh>
 	</HardPoint>
 
-		<HardPoint Name="HP_CD_Engine_02">
+	<HardPoint Name="HP_CD_Engine_02">
 		<Type> HARD_POINT_ENGINE </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -32339,7 +32368,7 @@
 		<Fire_Category_Restrictions> Fighter, Bomber, Transport </Fire_Category_Restrictions>
 	</HardPoint>
 
-		<HardPoint Name="HP_CD_Torpedo_02">
+	<HardPoint Name="HP_CD_Torpedo_02">
 		<Type> HARD_POINT_WEAPON_TORPEDO </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -32976,7 +33005,7 @@
 
 	</HardPoint>
 
-		<HardPoint Name="HP_CD_Laser02">
+	<HardPoint Name="HP_CD_Laser02">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -33015,7 +33044,7 @@
 
 	</HardPoint>
 
-	<HardPoint Name="HP_CD_MISSILE_01">
+	<HardPoint Name="HP_CD_Missile_01">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>
@@ -33047,7 +33076,7 @@
 		<Full_Salvo_Weapon_Delay_Multiplier>.25</Full_Salvo_Weapon_Delay_Multiplier>
     </HardPoint>
 
-	<HardPoint Name="HP_CD_MISSILE_02">
+	<HardPoint Name="HP_CD_Missile_02">
 		<Type> HARD_POINT_WEAPON_MISSILE </Type>
 		<Is_Targetable>Yes</Is_Targetable>
 		<Is_Destroyable>Yes</Is_Destroyable>

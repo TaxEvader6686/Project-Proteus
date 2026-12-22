@@ -64,9 +64,6 @@
 	<Debug_Dummy Name="HAG">											<!-- Referenced by multiple LandMode lua files -->
 	</Debug_Dummy>
 
-	<Debug_Dummy Name="Defoliator">											<!-- Referenced by multiple LandMode lua files -->
-	</Debug_Dummy>
-
 	<Debug_Dummy Name="CIS_Defoliator">											<!-- Referenced by multiple LandMode lua files -->
 	</Debug_Dummy>
 
@@ -88,9 +85,6 @@
 	</Debug_Dummy>
 
 	<Debug_Dummy Name="Civil_Gunship">									<!-- Referenced by EscortForce -->
-	</Debug_Dummy>
-
-	<Debug_Dummy Name="PAC">											<!-- Referenced by AI_Plan_Secure_Contestable_Transport -->
 	</Debug_Dummy>
 
 	<Debug_Dummy Name="MAF">											<!-- Referenced by AI_Plan_Secure_Contestable_Transport -->

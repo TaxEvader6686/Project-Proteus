@@ -2654,7 +2654,7 @@
 		<SpaceBehavior>TELEKINESIS_TARGET,ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
 
 		<HardPoints>
-			HP_Tector_Engines,
+			HP_Conqueror_Engines,
 			HP_Conqueror_Hangar,
 			HP_Conqueror_Heavy_Quad_01,
 			HP_Conqueror_Heavy_Quad_02,

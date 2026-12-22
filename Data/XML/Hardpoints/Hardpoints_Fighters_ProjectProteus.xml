@@ -2571,7 +2571,7 @@
 		<Fire_Pulse_Delay_Seconds>0.1</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>500.0</Fire_Range_Distance>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
-		<Fire_SFXEvent>Unit_Sith_Fighter_Fire</Fire_SFXEvent>
+		<Fire_SFXEvent>Unit_Sith_Fighter_Fire</Fire_SFXEvent> <!-- NOTE FOR DESTRUCTION, port this -->
 
 		<Fire_Inaccuracy_Distance> Fighter, 5.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Bomber, 5.0 </Fire_Inaccuracy_Distance>
@@ -2938,7 +2938,7 @@
 		<Fire_Min_Recharge_Seconds>2.0</Fire_Min_Recharge_Seconds>
 		<Fire_Max_Recharge_Seconds>2.0</Fire_Max_Recharge_Seconds>
 		<Fire_Range_Distance>500.0</Fire_Range_Distance>
-		<Fire_SFXEvent>Unit_ARC_Rear_Turret_Fire</Fire_SFXEvent>
+		<Fire_SFXEvent>Unit_Arc_170_Rear_Fire</Fire_SFXEvent>
 
 		<Fire_Inaccuracy_Distance> Fighter, 3.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Bomber, 3.0 </Fire_Inaccuracy_Distance>
@@ -2966,7 +2966,7 @@
 		<Fire_Pulse_Count>1</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.1</Fire_Pulse_Delay_Seconds>
 		<Fire_Range_Distance>900.0</Fire_Range_Distance>
-		<Fire_SFXEvent>Unit_Fighter_Missile_Fire</Fire_SFXEvent>
+		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
     </HardPoint>
 
 	<!-- TIE/Sa Fighterbomber-->

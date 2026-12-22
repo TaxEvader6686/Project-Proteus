@@ -1,10 +1,10 @@
 return {
 	Ship_Crew_Requirement = 39,
 	Fighters = {
-		["FIGHTER_HALF"] = {
+		["SITH_INTERCEPTOR_SQUADRON_HALF"] = {
 			DEFAULT = {Reserve = 2, Initial = 1},
 		},
-		["BOMBER_HALF"] = {
+		["SITH_BOMBER_SQUADRON_HALF"] = {
 			DEFAULT = {Reserve = 1, Initial = 1},
 		}
 	},
