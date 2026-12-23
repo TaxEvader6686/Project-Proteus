@@ -49,7 +49,7 @@ function State_Init(message)
 
 		}
 		
-		Random_Replacement(Object, RandomInfantry, false)
+		Random_Replacement(Object, RandomHeavyVehicle, false)
         ScriptExit()
     end
 end

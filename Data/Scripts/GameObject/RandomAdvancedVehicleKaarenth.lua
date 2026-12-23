@@ -36,7 +36,7 @@ function State_Init(message)
 			{"Heavy_Rakatan_Annihilator_Company"},
 		}
 		
-		Random_Replacement(Object, RandomInfantry, false)
+		Random_Replacement(Object, RandomAdvancedVehicle, false)
         ScriptExit()
     end
 end
