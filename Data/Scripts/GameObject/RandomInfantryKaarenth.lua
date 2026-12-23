@@ -62,6 +62,7 @@ function State_Init(message)
 			{"Destroyer_Droid_II_Hunter_Company"},
 			{"Rakatan_Guardian_Droid_Company"},
 			{"Dark_Trooper_Phase_II_Company"},
+			{"ZQ_Infantry_Support_Droid_Company"},
 
 		}
 		

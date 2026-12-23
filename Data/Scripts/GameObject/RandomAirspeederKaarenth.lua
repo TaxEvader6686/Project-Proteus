@@ -37,7 +37,7 @@ function State_Init(message)
 
 		}
 		
-		Random_Replacement(Object, RandomInfantry, false)
+		Random_Replacement(Object, RandomAirSpeeder, false)
         ScriptExit()
     end
 end
