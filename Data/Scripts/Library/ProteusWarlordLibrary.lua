@@ -1249,6 +1249,28 @@ return {
 			CustomRewardTable = true,
 			CustomFieldBasePad = "Field_Base_Pad_Batch",
 		},
+		--[[
+		["BLACK_FLEET"] = {
+			FriendlyName = "Black Sword Command",
+			Planets = {"Nzoth", "Doorink", "Zfell", "Jtptan", "Polneye", "Prildaz"},
+			LeaderTable = {""},
+			LeaderEndingNames = {"Supreme Moff "},
+			HeroList = {""},
+			UnlockList = {
+				Space 
+				
+				Ground
+				
+				Research
+				
+			},
+			FactionOverride = "Yevetha",
+			LastYear = 4,
+			IntroText = "TEXT_CONQUEST_PROTEUS_BLACK_FLEET",
+			IntroHolo = "_Loop",
+			CustomFieldBasePad = "Field_Base_Pad_Black_Fleet",
+		},
+		]]
 		["BRANDEI"] = {
 			FriendlyName = "Thrawn Remnants",
 			Planets = {"JARDEEN"},
@@ -1379,29 +1401,31 @@ return {
 			IntroHolo = "_Loop",
 			CustomFieldBasePad = "Field_Base_Pad_COMPNOR",
 		},
-        -- ["IMPERIAL_CORELLIA"] = {
-		--     FriendlyName = "Imperial Corellia",
-		-- 	Planets = {"CORELLIA"},
-		-- 	LeaderTable = {"PITTA_TORPEDO_SPHERE"},
-		-- 	LeaderEndingNames = {"Emperor Pitta"},
-		-- 	HeroList = {"Pitta_Torpedo_Sphere"},
-		-- 	UnlockList = {
-		-- 		-- Space 
+        --[[
+		["IMPERIAL_CORELLIA"] = {
+		    FriendlyName = "Imperial Corellia",
+		 	Planets = {"CORELLIA"},
+		 	LeaderTable = {"PITTA_TORPEDO_SPHERE"},
+		 	LeaderEndingNames = {"Emperor Pitta"},
+		 	HeroList = {"Pitta_Torpedo_Sphere"},
+		 	UnlockList = {
+		 		 Space 
 				
-		-- 		-- Ground
+		 		 Ground
 				
-		-- 		-- Research
+		 		 Research
 				
-		-- 	},
-		-- 	FactionOverride = "Corellia",
-		-- 	FactionOverride2 = "Empire",
-		-- 	StartYear = 4,
-		-- 	LastYear = 6,
-		-- 	IntroText = "TEXT_CONQUEST_PROTEUS_CORELLIA",
-		-- 	IntroHolo = "_Loop",
-		-- 	CustomFieldBasePad = "Field_Base_Pad_Corellia",--TODO
-		-- 	RandomRosterTable = true,
-		-- },
+		 	},
+		 	FactionOverride = "Corellia",
+		 	FactionOverride2 = "Empire",
+		 	StartYear = 4,
+		 	LastYear = 6,
+		 	IntroText = "TEXT_CONQUEST_PROTEUS_CORELLIA",
+		 	IntroHolo = "_Loop",
+		 	CustomFieldBasePad = "Field_Base_Pad_Corellia", TODO
+		 	RandomRosterTable = true,
+		},
+		]]
 		["DROMMEL"] = {
 			FriendlyName = "Oplovis Sector",
 			Planets = {"KETARIS", "OPLOVIS", "SOULLEX"},
@@ -1611,25 +1635,26 @@ return {
 			CustomRewardTable = true,
 			CustomFieldBasePad = "Field_Base_Pad_Praji",		
 		},
-	--	["RHAMALAI"] = {
-		--	FriendlyName = "Rhamalai Command",
-	--		Planets = {"SKYE"},
-		--	LeaderTable = {["YRROS_TEAM"] = {"YRROS_SA5"}},
-	--		LeaderEndingNames = {"Emperor Fel"},
-	--		HeroList = {"Yrros_Team", "Vedder_Team"},
-	--		UnlockList = {
-				-- Space 
+		--[[
+		["RHAMALAI"] = {
+			FriendlyName = "Rhamalai Command",
+			Planets = {"SKYE"},
+			LeaderTable = {["YRROS_TEAM"] = {"YRROS_SA5"}},
+			LeaderEndingNames = {"Emperor Fel"},
+			HeroList = {"Yrros_Team", "Vedder_Team"},
+			UnlockList = {
+				Space 
 
-				-- Ground
+				Ground
 
 
 
---			},
-	--		FactionOverride = "Rebel",
-	--		IntroText = "TEXT_CONQUEST_PROTEUS_RHAMALAI",
---			IntroHolo = "Imperial_Army_Officer_Loop",
---		},
-	
+			},
+			FactionOverride = "Rebel",
+			IntroText = "TEXT_CONQUEST_PROTEUS_RHAMALAI",
+			IntroHolo = "Imperial_Army_Officer_Loop",
+		},
+		]]
 		["RENDILI"] = {
 			FriendlyName = "Imperial Rendili",
 			Planets = {"RENDILI"},
@@ -1896,19 +1921,20 @@ return {
 		},
 	
 		-- Secret Dev Faction
-		--[[["SECRET"] = {
+		--[[
+		["SECRET"] = {
 			FriendlyName = "The Coruscant Proteus you were asking for",
 			Planets = {"CORUSCANT"},
 		 	LeaderTable = {"TAXEVADER_SYNTAX_ERROR"},
 		 	LeaderEndingNames = {"The Ever Brilliant TaxEvader"},
 		 	HeroList = {"TaxEvader_SynTax_Error", "Destruction1214","Rook_Frostfire", "Supernova_Vibes", "Eleian_BlackHoleSun", "Michael_Team", "coyotetgt_Team"},
 		 	UnlockList = {
-		 		 Space
+		 		Space
 				"Customs_Corvette", "Consular_Refit", "Carrack_Cruiser_Zeta", "Class_C_Frigate", "Corona_Tender", "Quasar", "Strike_Cruiser",
 				"DHC_Interdictor", "Modernized_DHC", "Acclamator_I_Support", "Hornet_Assault_Carrier", "Victory_I_Star_Destroyer_Patrol", "Vector_Star_Destroyer", "Venator_8X",
 				"Triumph_Star_Destroyer", "Shadow_Imperial_I_Star_Destroyer_Carrier", "Nebula_Star_Destroyer", "Vontor_Destroyer",
 				"Modernized_Procurator", "Mediator", "Sovereign_Star_Dreadnought",
-		 		 Ground
+		 		Ground
 				"Security_Trooper_Company", "Clonetrooper_Phase_Two_Company", "Nova_Stormtrooper_Company", "Reborn_Dark_Jedi_Company",
 				"PX7_Company", "AT_KT_Company", "Chariot_LAV_Company","INT4_Company",
 				"Imperial_TNT_Company", "MAL_Rocket_Vehicle_Company", "Swift_Assault_5_Company", "AT_AA_Missile_Walker_Company", "Shadow_Imperial_TX130T_Company", "Nemesis_Gunship_Company",
@@ -1919,5 +1945,6 @@ return {
 		 	IntroText = "",
 		 	IntroHolo = "",
 			CustomFieldBasePad = "Field_Base_Pad_Secret", 
-		},]]
+		},
+		]]
 }
