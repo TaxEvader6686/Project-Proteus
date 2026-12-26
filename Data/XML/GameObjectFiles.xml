@@ -74,6 +74,7 @@
 	<File>Projectiles\ICW_Ground_Lasers.xml</File>
 	<File>Projectiles\ICW_Lasers.xml</File>
 	<File>Projectiles\Projectiles_Infantry_Heroes.xml</File>
+	<File>Projectiles\Projectiles_Project_Proteus.xml</File> <!-- Project Proteus -->
 	<File>Particles\Particles_Galactic.xml</File>
 	<File>Particles\Particles_Land.xml</File>
 	<File>Particles\Particles_Space.xml</File>
@@ -94,7 +95,7 @@
 	<File>NR_Government.xml</File>
 	<File>Government_EotH.xml</File>
 	<File>Options_TR.xml</File>
-	<File>Project_Proteus_Research_Dummies.xml</File>
+	<File>Project_Proteus_Research_Dummies.xml</File> <!-- Project Proteus -->
 
 	<File>Units\Probe_Droids.xml</File>
 	<File>Units\Units_Fighters.xml</File>
@@ -127,10 +128,12 @@
 	<File>Units\Militia_Vehicles.xml</File>
 	<File>Units\Militia_Companies.xml</File>
 	<File>Units\Yevetha_Ground.xml</File>
+	<!-- Project Proteus -->
 	<File>Units\Project_Proteus_Space.xml</File>
 	<File>Units\Project_Proteus_Fighters.xml</File>
 	<File>Units\Project_Proteus_Vehicles.xml</File>
 	<File>Units\Project_Proteus_Infantry.xml</File>
+	<!--  -->
 	<File>Units\InfluenceRewards.xml</File>
 	<File>Units\InstantAction_Bases.xml</File>
 	<File>Units\InstantAction_Units.xml</File>
@@ -142,7 +145,7 @@
 	<File>Structures\Capturable_Barracks.xml</File>
 	<File>Structures\Capturable_Factories.xml</File>
 	<File>Structures\Conquest_Bases.xml</File>
-	<File>Structures\Conquest_Bases_Project_Proteus.xml</File>
+	<File>Structures\Conquest_Bases_Project_Proteus.xml</File> <!-- Project Proteus -->
 	<File>Structures\GroundBases.xml</File>
 	<File>Structures\GalacticCorporations.xml</File>
 	<File>Structures\MainStarbases.xml</File>
@@ -173,7 +176,7 @@
 	<File>Heroes\Pentastar_Heroes.xml</File>
 	<File>Heroes\Greater_Maldrood_Heroes.xml</File>
 	<File>Heroes\Zsinj_Heroes.xml</File>
-	<File>Heroes\Project_Proteus_Heroes.xml</File>
+	<File>Heroes\Project_Proteus_Heroes.xml</File> <!-- Project Proteus -->
 
 	<File>Heroes\Legitimacy_Group_Heroes.xml</File>
 	<File>Heroes\Legitimacy_Regime_Heroes.xml</File>
