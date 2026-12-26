@@ -5884,237 +5884,6 @@
 		<Presence_Range>200.0</Presence_Range>
 	</Death_Clone>
 
-	<GroundVehicle Name="AT_ACT_Walker">
-		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_WALKER</Encyclopedia_Unit_Class>
-		<Encyclopedia_Text>
-		TEXT_TOOLTIP_ATACT
-		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_TOOLTIP_ATAT_HEALTH
-		TEXT_TOOLTIP_ATAT_MOVE
-		TEXT_TOOLTIP_ATACT_WEAP1
-		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-		TEXT_TOOLTIP_ATACT_REPAIR
-		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
-		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
-		</Encyclopedia_Text>
-		<Icon_Name>i_button_at_act.tga</Icon_Name>
-
-		<Land_Model_Name>ev_imperial_construction_atat_walker.ALO</Land_Model_Name>
-		<No_Colorization_Color/>
-		<Scale_Factor>2.24</Scale_Factor>
-		<Select_Box_Scale>75</Select_Box_Scale>
-		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
-		<GUI_Bracket_Size>2</GUI_Bracket_Size>
-		<Size_Value>150</Size_Value>
-
-		<Mass>1.0</Mass>
-		<Max_Speed>0.75 </Max_Speed>
-		<Max_Thrust>1.0</Max_Thrust>
-		<OverrideAcceleration>0.5</OverrideAcceleration>
-		<OverrideDeceleration>0.5</OverrideDeceleration>
-		<Max_Rate_Of_Turn>2.5</Max_Rate_Of_Turn>
-
-		<Armor_Type> ArmourG_HeavyVehicle </Armor_Type>
-		<Tactical_Health>800</Tactical_Health>
-
-		<Energy_Capacity>999</Energy_Capacity>
-		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
-		<Damage>100</Damage>
-		<AI_Combat_Power>252</AI_Combat_Power>
-
-		<Affiliation>Imperial_Proteus</Affiliation>
-		<Political_Control>0</Political_Control>
-
-		<Type>Walk</Type>
-		<CategoryMask> Vehicle | AntiVehicle | AntiStructure </CategoryMask>
-		<Ranking_In_Category/>
-		<Property_Flags>GoodInfantryCrusher | IsSupercrusher</Property_Flags>
-		<Weather_Category>LargeWalker</Weather_Category>
-		<Visible_To_Enemies_When_Empty>true</Visible_To_Enemies_When_Empty>
-		<Victory_Relevant>yes</Victory_Relevant>
-
-		<Influences_Capture_Point> False </Influences_Capture_Point>
-
-		<Tactical_Bribe_Cost>1000</Tactical_Bribe_Cost>
-		<Score_Cost_Credits>1000</Score_Cost_Credits>
-
-		<LandBehavior>ABILITY_COUNTDOWN, DEPLOY_TROOPERS, SELECTABLE, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, STUNNABLE, DAMAGE_TRACKING, SQUASH, AFFECTED_BY_SHIELD</LandBehavior>
-
-		<HardPoints>
-			HP_ATACT_One,
-			HP_ATACT_Two
-		</HardPoints>
-		
-		<Garrison_Category/>
-		<Num_Garrison_Slots>0</Num_Garrison_Slots>
-		<Garrison_Bone_Names/>
-		<Garrison_Exit_Dist>20</Garrison_Exit_Dist>
-		<Garrison_Enter_Dist>0</Garrison_Enter_Dist>
-		<Garrison_Radius>50</Garrison_Radius>
-		<Num_Garrison_Guns>0</Num_Garrison_Guns>
-
-		<Target_Bones> MISSILE_TARGET00, MISSILE_TARGET01, MISSILE_TARGET02 </Target_Bones>
-		<Ranged_Target_Z_Adjust>80.0</Ranged_Target_Z_Adjust>
-		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Collidable_By_Projectile_Dead>Yes</Collidable_By_Projectile_Dead>
-		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
-		<Is_Affected_By_Gravity_Control_Field>No</Is_Affected_By_Gravity_Control_Field>
-		<Death_Explosions>Huge_Explosion_Land</Death_Explosions>
-		<Remove_Upon_Death>true</Remove_Upon_Death>
-
-		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
-		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
-		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
-
-		<SFXEvent_Tactical_Build_Started> EHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>
-		<SFXEvent_Tactical_Build_Complete> EHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>
-		<SFXEvent_Tactical_Build_Cancelled> EHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
-		<SFXEvent_Unit_Lost> EHD_ATAT_Destroyed </SFXEvent_Unit_Lost>
-
-		<SFXEvent_Select>Unit_Select_AT_AT</SFXEvent_Select>
-		<SFXEvent_Move>Unit_Move_AT_AT</SFXEvent_Move>
-		<SFXEvent_Fleet_Move>Unit_Fleet_Move_AT_AT</SFXEvent_Fleet_Move>
-		<SFXEvent_Attack>Unit_Attack_AT_AT</SFXEvent_Attack>
-		<SFXEvent_Guard>Unit_Guard_AT_AT</SFXEvent_Guard>
-		<SFXEvent_Assist_Move> Unit_Assist_Move_AT_AT </SFXEvent_Assist_Move>
-		<SFXEvent_Assist_Attack> Unit_Assist_Attack_AT_AT </SFXEvent_Assist_Attack>
-
-		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
-		
-		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor_Turbo</SFXEvent_Turret_Rotating_Loop>
-		<Death_SFXEvent_Start_Die>Unit_AT_AT_Death_SFX</Death_SFXEvent_Start_Die>
-
-		<MovementClass>LargeWalker</MovementClass>
-		<Space_Layer> Land </Space_Layer>
-		<UnitCollisionClass> Giant Vehicle </UnitCollisionClass>
-		<OccupationStyle>1x1</OccupationStyle>
-		<Custom_Hard_XExtent> 28.0 </Custom_Hard_XExtent>
-		<Custom_Hard_YExtent> 10.0 </Custom_Hard_YExtent>
-		<FormationSpacing>1</FormationSpacing>
-		<FormationOrder>1</FormationOrder>
-		<FormationGrouping> Solo </FormationGrouping>
-		<FormationRaggedness>0.75</FormationRaggedness>
-		<MaxJiggleDistance>3.5</MaxJiggleDistance>
-		<MinimumPushReturnDistance> 100 </MinimumPushReturnDistance>
-		<UseSecondaryFacing>false</UseSecondaryFacing>
-		<SecondaryTurnInPlaceROTCoefficient>0.5</SecondaryTurnInPlaceROTCoefficient>
-		<SecondaryTurnAngle>90</SecondaryTurnAngle>
-		<MinSecondaryTurnROTCoefficient>0.01</MinSecondaryTurnROTCoefficient>
-		<MaxSecondaryTurnROTCoefficient>0.7</MaxSecondaryTurnROTCoefficient>
-		<SecondaryTurnLookaheadDistance>500</SecondaryTurnLookaheadDistance>
-
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-
-		<Land_FOW_Reveal_Range>600.0</Land_FOW_Reveal_Range>
-
-		<Targeting_Max_Attack_Distance>600.0</Targeting_Max_Attack_Distance>
-		<Targeting_Min_Attack_Distance>90.0</Targeting_Min_Attack_Distance>
-		<Idle_Chase_Range>0.0</Idle_Chase_Range>
-		<Guard_Chase_Range>600.0</Guard_Chase_Range>
-		<Attack_Move_Response_Range>600.0</Attack_Move_Response_Range>
-		<Autonomous_Move_Extension_Vs_Attacker>0.0</Autonomous_Move_Extension_Vs_Attacker>
-
-		<Targeting_Priority_Set>AntiVehicle</Targeting_Priority_Set>
-		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
-
-		<Overall_Length>60.0</Overall_Length>
-		<Overall_Width>0.0</Overall_Width>
-		<Has_Land_Evaluator>Yes</Has_Land_Evaluator>
-
-		<SurfaceFX_Name/>
-		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>75.0, 50.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
-		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
-		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
-		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
-		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
-
-		<Wind_Disturbance_Radius>0</Wind_Disturbance_Radius>
-		<Wind_Disturbance_Strength>0</Wind_Disturbance_Strength>
-		<Wind_Disturbance_Sphere_Alpha>0.0</Wind_Disturbance_Sphere_Alpha>
-
-		<LOD_Bias>0.5</LOD_Bias>
-		<Cache_Crusher_Boxes>No</Cache_Crusher_Boxes>
-		<Is_Supercrusher>Yes</Is_Supercrusher>
-		<Locomotor_Has_Animation_Priority>yes</Locomotor_Has_Animation_Priority>
-		<Attack_Animation_Is_Overlay>yes</Attack_Animation_Is_Overlay>
-		<Projectile_Appearance_Delay_Frames>2,1</Projectile_Appearance_Delay_Frames>
-		<Movement_Animation_Speed> 0.1366 </Movement_Animation_Speed>
-		<Rotation_Animation_Speed> 0.5 </Rotation_Animation_Speed>
-		<Stopped_Rate_Of_Turn>1</Stopped_Rate_Of_Turn>
-		<Walk_Transition>Yes</Walk_Transition>
-		<Has_Pre_Turn_Anim> yes </Has_Pre_Turn_Anim>
-		<Min_Speed_Fraction_For_Turn> .1 </Min_Speed_Fraction_For_Turn>
-		<MovementPredictionInterval> 5.0 </MovementPredictionInterval>
-		<MovementBoxExpansionFactor> 8.0 </MovementBoxExpansionFactor>
-		<Deploys>Yes</Deploys>
-		<Auto_Deploys>No</Auto_Deploys>
-		<Turret_Targets_Ground_Vehicles> 1 </Turret_Targets_Ground_Vehicles>
-		<Turret_Targets_Ground_Infantry> 4 </Turret_Targets_Ground_Infantry>
-		<Turret_Targets_Air_Vehicles> 2 </Turret_Targets_Air_Vehicles>
-		<Turret_Targets_Anything_Else> 3 </Turret_Targets_Anything_Else>
-		<Turret_Rotate_Extent_Degrees>55</Turret_Rotate_Extent_Degrees>
-		<Turret_Elevate_Extent_Degrees>60</Turret_Elevate_Extent_Degrees>
-		<Turret_Bone_Name>B_Turret</Turret_Bone_Name>
-		<Turret_Rotate_Speed>3.0</Turret_Rotate_Speed>
-		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
-		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
-		<Air_Vehicle_Turret_Target> No </Air_Vehicle_Turret_Target>
-
-		<Close_Enough_Angle_For_Move_Start> 30 </Close_Enough_Angle_For_Move_Start>
-
-        <Abilities SubObjectList="Yes">
-			<Force_Healing_Ability Name="Repair_Facility_Healing">
-				<Activation_Style>Ground_Automatic</Activation_Style>
-				<Heal_Range>150.0</Heal_Range>
-				<Heal_Amount>5.0</Heal_Amount>
-				<Heal_Interval_In_Secs>1.0</Heal_Interval_In_Secs>
-				<Single_Target_Heal>Yes</Single_Target_Heal>
-				<Heal_Range_Blob_Material>Heal_Support_Radius_Overlay</Heal_Range_Blob_Material>
-				<!-- We can heal the following unit types: -->
-				<Applicable_Unit_Categories>Infantry, InfantryHero, Vehicle, VehicleHero, AirGunship, AirSpeeder</Applicable_Unit_Categories>
-				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
-				<Target_Particle_Effect>Shield_Sparks_Medium</Target_Particle_Effect>
-				<Target_Particle_Bone_Name>B_TURRET, TURRET_00, B_TURRET_BASE</Target_Particle_Bone_Name>
-				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
-				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
-				<Target_Light_Effect_Color2/>
-				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
-				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
-				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
-				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
-				<Owner_Light_Effect_Color>1.2, 1.2, 2.0</Owner_Light_Effect_Color>
-				<Owner_Light_Effect_Color2/>
-				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
-				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
-				<!--<Lightning_Effect_Name>Repair_Facility_Effect</Lightning_Effect_Name>-->
-			</Force_Healing_Ability>
-		</Abilities>
-	</GroundVehicle>
-	<GroundCompany Name="Imperial_AT_ACT_Walker_Company">
-		<Variant_Of_Existing_Type>Imperial_AT_AT_Walker_Company</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
-		<Encyclopedia_Text>
-		TEXT_TOOLTIP_ATACT
-		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-		TEXT_TOOLTIP_ATACT_Company
-		TEXT_TOOLTIP_ATAT_HEALTH
-		TEXT_TOOLTIP_ATAT_MOVE
-		TEXT_TOOLTIP_ATACT_WEAP1
-		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-		TEXT_TOOLTIP_ATACT_REPAIR
-		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
-		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
-		</Encyclopedia_Text>
-		<Icon_Name>i_button_at_act.tga</Icon_Name>
-
-		<Affiliation>Imperial_Proteus</Affiliation>
-
-		<Company_Units>AT_ACT_Walker</Company_Units>
-	</GroundCompany>
-
     <GroundVehicle Name="Camo_AT_TE_Walker">
 		<Variant_Of_Existing_Unit>AT_TE_Walker</Variant_Of_Existing_Unit>
 		<Text_ID>TEXT_UNIT_AT_TE_WALKER</Text_ID>
@@ -6208,29 +5977,29 @@
 		<Maintenance_Cost>0.0</Maintenance_Cost>
 	</GroundCompany>
 
-    <GroundVehicle Name="AT_TE_Walker_Canonneer"> <!-- Artillery mode needs testing! -->
+    <GroundVehicle Name="AT_TE_Walker_Cannoneer"> <!-- Artillery mode needs testing! -->
         <Variant_Of_Existing_Type>AT_TE_Walker</Variant_Of_Existing_Type>
-        <Text_ID>TEXT_UNIT_AT_TE_WALKER_CANONNEER</Text_ID>
+        <Text_ID>TEXT_UNIT_AT_TE_WALKER_CANNONEER</Text_ID>
         <Encyclopedia_Text>
-            TEXT_TOOLTIP_ATTE_CANONNEER
+            TEXT_TOOLTIP_ATTE_CANNONEER
     		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
     		TEXT_TOOLTIP_ATTE_HEALTH
     		TEXT_TOOLTIP_ATTE_MOVE
-    		TEXT_TOOLTIP_ATTE_CANONNEER_WEAP1
+    		TEXT_TOOLTIP_ATTE_CANNONEER_WEAP1
     		TEXT_TOOLTIP_ATTE_WEAP2
             TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-            TEXT_TOOLTIP_ATTE_CANONNEER_WEAP2
+            TEXT_TOOLTIP_ATTE_CANNONEER_WEAP2
     		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
     		TEXT_TOOLTIP_BONUS_AA_ACCURACY
     		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
     		TEXT_TOOLTIP_CAPABILITY_CRUSH
         </Encyclopedia_Text>
-        <Icon_Name>I_BUTTON_ATTE_CANONNEER.TGA</Icon_Name>
+        <Icon_Name>I_BUTTON_ATTE_CANNONEER.TGA</Icon_Name>
 
         <No_Colorization_Color>128, 164, 196, 255</No_Colorization_Color>
         <HardPoints>
-            HP_ATTE_Main_Canonneer,
-            HP_ATTE_Main_Canonneer_Alt,
+            HP_ATTE_Main_Cannoneer,
+            HP_ATTE_Main_Cannoneer_Alt,
 			HP_ATTE_TurretFrontLeft,
 			HP_ATTE_TurretFrontRight,
 			HP_ATTE_TurretFrontBottomLeft,
@@ -6256,73 +6025,92 @@
     </GroundVehicle> 
     <GroundCompany Name="Imperial_AT_TE_Walker_Cannoneer_Company">
         <Variant_Of_Existing_Type>Imperial_AT_TE_Walker_Company</Variant_Of_Existing_Type>
-		<Text_ID>TEXT_UNIT_AT_TE_WALKER_CANONNEER</Text_ID>
+		<Text_ID>TEXT_UNIT_AT_TE_WALKER_CANNONEER</Text_ID>
 		<Encyclopedia_Text>
-            TEXT_TOOLTIP_ATTE_CANONNEER
+            TEXT_TOOLTIP_ATTE_CANNONEER
     		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
-            TEXT_TOOLTIP_ATTE_CANONNEER_COMPANY
+            TEXT_TOOLTIP_ATTE_CANNONEER_COMPANY
     		TEXT_TOOLTIP_ATTE_HEALTH
     		TEXT_TOOLTIP_ATTE_MOVE
-    		TEXT_TOOLTIP_ATTE_CANONNEER_WEAP1
+    		TEXT_TOOLTIP_ATTE_CANNONEER_WEAP1
     		TEXT_TOOLTIP_ATTE_WEAP2
             TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
-            TEXT_TOOLTIP_ATTE_CANONNEER_WEAP2
+            TEXT_TOOLTIP_ATTE_CANNONEER_WEAP2
     		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
     		TEXT_TOOLTIP_BONUS_AA_ACCURACY
     		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
     		TEXT_TOOLTIP_CAPABILITY_CRUSH
 		</Encyclopedia_Text>
-		<Icon_Name>I_BUTTON_ATTE_CANONNEER.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_ATTE_CANNONEER.tga</Icon_Name>
 
-		<Damage>100</Damage>
-
-		<Ship_Class>walker</Ship_Class>
-		<Formation_Priority>4</Formation_Priority>
-		<Is_Dummy>Yes</Is_Dummy>
-		<Is_Escort>no</Is_Escort>
-
-		<GUI_Row> 1 </GUI_Row>
 		<Build_Cost_Credits>750</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
-		<Slice_Cost_Credits/>
 		<Required_Special_Structures>I_Ground_Advanced_Vehicle_Factory</Required_Special_Structures>
-		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
-		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
 		<Build_Initially_Locked>Yes</Build_Initially_Locked>
-
-		<Piracy_Value_Credits>50</Piracy_Value_Credits>
-		<Score_Cost_Credits>1000</Score_Cost_Credits>
-		<Population_Value>1</Population_Value>
-
-		<Tech_Level>0</Tech_Level>
-		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 
 		<Affiliation>Imperial_Proteus</Affiliation>
 
-		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
-
 		<Create_Team_Type/>
-		<Max_Squad_Size>1</Max_Squad_Size>
-		<Company_Transport_Unit>Imperial_ATAT_Barge_Heavy</Company_Transport_Unit>
+		
+		<Company_Units>AT_TE_Walker_Cannoneer</Company_Units>
+	</GroundCompany>
 
-		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
-		<SFXEvent_Build_Cancelled>EHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
-		<SFXEvent_Build_Complete>Unit_Complete_AT_AT</SFXEvent_Build_Complete>
-		<SFXEvent_Fleet_Move>Unit_Fleet_Move_AT_AT</SFXEvent_Fleet_Move>
+	<GroundVehicle Name="AT_TE_Walker_Repeater"> <!-- Artillery mode needs testing! -->
+        <Variant_Of_Existing_Type>AT_TE_Walker</Variant_Of_Existing_Type>
+        <Text_ID>TEXT_UNIT_AT_TE_WALKER_CANONNEER</Text_ID>
+        <Encyclopedia_Text>
+            TEXT_TOOLTIP_ATTE_REPEATER
+    		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+    		TEXT_TOOLTIP_ATTE_HEALTH
+    		TEXT_TOOLTIP_ATTE_MOVE
+    		TEXT_TOOLTIP_ATTE_REPEATER_WEAP1
+    		TEXT_TOOLTIP_ATTE_REPEATER_WEAP2
+    		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+    		TEXT_TOOLTIP_BONUS_AA_ACCURACY
+    		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+    		TEXT_TOOLTIP_CAPABILITY_CRUSH
+        </Encyclopedia_Text>
+        <Icon_Name>I_BUTTON_ATTE_REPEATER.TGA</Icon_Name>
 
-		<LOD_Bias>0.5</LOD_Bias>
-		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Company_Units>AT_TE_Walker_Canonneer</Company_Units>
-		<Maintenance_Cost>0.0</Maintenance_Cost>
+        <No_Colorization_Color>128, 164, 196, 255</No_Colorization_Color>
+        <HardPoints>
+            HP_ATTE_Main_Repeater,
+			HP_ATTE_TurretFrontLeft_Repeater,
+			HP_ATTE_TurretFrontRight_Repeater,
+			HP_ATTE_TurretFrontBottomLeft_Repeater,
+			HP_ATTE_TurretFrontBottomRight_Repeater,
+			HP_ATTE_TurretBackLeft_Repeater,
+			HP_ATTE_TurretBackRight_Repeater,
+        </HardPoints>
+        
+        <Num_Garrison_Slots>0</Num_Garrison_Slots>
+    </GroundVehicle> 
+    <GroundCompany Name="Imperial_AT_TE_Walker_Repeater_Company">
+        <Variant_Of_Existing_Type>Imperial_AT_TE_Walker_Company</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_AT_TE_WALKER_REPEATER</Text_ID>
+		<Encyclopedia_Text>
+            TEXT_TOOLTIP_ATTE_REPEATER
+    		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+            TEXT_TOOLTIP_ATTE_REPEATER_COMPANY
+    		TEXT_TOOLTIP_ATTE_HEALTH
+    		TEXT_TOOLTIP_ATTE_MOVE
+    		TEXT_TOOLTIP_ATTE_REPEATER_WEAP1
+    		TEXT_TOOLTIP_ATTE_REPEATER_WEAP2
+    		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+    		TEXT_TOOLTIP_BONUS_AA_ACCURACY
+    		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+    		TEXT_TOOLTIP_CAPABILITY_CRUSH
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_ATTE_REPEATER.tga</Icon_Name>
 
-		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>51180</Tactical_Build_Cost_Multiplayer>
-		<Tactical_Build_Time_Seconds>45</Tactical_Build_Time_Seconds>
-		<Tactical_Build_Prerequisites>Ground_Level_Two_Tech_Upgrade</Tactical_Build_Prerequisites>
-		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
-		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
-		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->
+		<Build_Cost_Credits>750</Build_Cost_Credits>
+		<Build_Time_Seconds>60</Build_Time_Seconds>
+		<Required_Special_Structures>I_Ground_Advanced_Vehicle_Factory</Required_Special_Structures>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Company_Units>AT_TE_Walker_Repeater</Company_Units>
 	</GroundCompany>
 
     <GroundVehicle Name="AT_TE_Walker_Support">
@@ -8815,7 +8603,7 @@
 		<Company_Units>AAT_PDF, AAT_PDF, AAT_PDF</Company_Units>
 	</GroundCompany>
 
-		<!-- Riot Hailfire Company -->
+	<!-- Riot Hailfire Company -->
 	<GroundCompany Name="Riot_Hailfire_Company">
 		<Variant_Of_Existing_Type>Hailfire_Company</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_HAILFIRE_RIOT_CONTROL_COMPANY</Text_ID>
@@ -9096,5 +8884,236 @@
 			</Unit_Ability>
 		</Unit_Abilities_Data>
 	</GroundVehicle>
+	
+	<!-- AT-ACT Addon -->
+	<GroundVehicle Name="AT_ACT_Walker">
+		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HEAVY_WALKER</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ATACT
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_ATAT_HEALTH
+		TEXT_TOOLTIP_ATAT_MOVE
+		TEXT_TOOLTIP_ATACT_WEAP1
+		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
+		TEXT_TOOLTIP_ATACT_REPAIR
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_at_act.tga</Icon_Name>
 
+		<Land_Model_Name>ev_imperial_construction_atat_walker.ALO</Land_Model_Name>
+		<No_Colorization_Color/>
+		<Scale_Factor>2.24</Scale_Factor>
+		<Select_Box_Scale>75</Select_Box_Scale>
+		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
+		<GUI_Bracket_Size>2</GUI_Bracket_Size>
+		<Size_Value>150</Size_Value>
+
+		<Mass>1.0</Mass>
+		<Max_Speed>0.75 </Max_Speed>
+		<Max_Thrust>1.0</Max_Thrust>
+		<OverrideAcceleration>0.5</OverrideAcceleration>
+		<OverrideDeceleration>0.5</OverrideDeceleration>
+		<Max_Rate_Of_Turn>2.5</Max_Rate_Of_Turn>
+
+		<Armor_Type> ArmourG_HeavyVehicle </Armor_Type>
+		<Tactical_Health>800</Tactical_Health>
+
+		<Energy_Capacity>999</Energy_Capacity>
+		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
+		<Damage>100</Damage>
+		<AI_Combat_Power>252</AI_Combat_Power>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+		<Political_Control>0</Political_Control>
+
+		<Type>Walk</Type>
+		<CategoryMask> Vehicle | AntiVehicle | AntiStructure </CategoryMask>
+		<Ranking_In_Category/>
+		<Property_Flags>GoodInfantryCrusher | IsSupercrusher</Property_Flags>
+		<Weather_Category>LargeWalker</Weather_Category>
+		<Visible_To_Enemies_When_Empty>true</Visible_To_Enemies_When_Empty>
+		<Victory_Relevant>yes</Victory_Relevant>
+
+		<Influences_Capture_Point> False </Influences_Capture_Point>
+
+		<Tactical_Bribe_Cost>1000</Tactical_Bribe_Cost>
+		<Score_Cost_Credits>1000</Score_Cost_Credits>
+
+		<LandBehavior>ABILITY_COUNTDOWN, DEPLOY_TROOPERS, SELECTABLE, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, STUNNABLE, DAMAGE_TRACKING, SQUASH, AFFECTED_BY_SHIELD</LandBehavior>
+
+		<HardPoints>
+			HP_ATACT_One,
+			HP_ATACT_Two
+		</HardPoints>
+		
+		<Garrison_Category/>
+		<Num_Garrison_Slots>0</Num_Garrison_Slots>
+		<Garrison_Bone_Names/>
+		<Garrison_Exit_Dist>20</Garrison_Exit_Dist>
+		<Garrison_Enter_Dist>0</Garrison_Enter_Dist>
+		<Garrison_Radius>50</Garrison_Radius>
+		<Num_Garrison_Guns>0</Num_Garrison_Guns>
+
+		<Target_Bones> MISSILE_TARGET00, MISSILE_TARGET01, MISSILE_TARGET02 </Target_Bones>
+		<Ranged_Target_Z_Adjust>80.0</Ranged_Target_Z_Adjust>
+		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
+		<Collidable_By_Projectile_Dead>Yes</Collidable_By_Projectile_Dead>
+		<Ground_Vehicle_Turret_Target> Yes </Ground_Vehicle_Turret_Target>
+		<Is_Affected_By_Gravity_Control_Field>No</Is_Affected_By_Gravity_Control_Field>
+		<Death_Explosions>Huge_Explosion_Land</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
+
+		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
+		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
+		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation</Land_Damage_SFX>
+
+		<SFXEvent_Tactical_Build_Started> EHD_Reinforcements_En_Route </SFXEvent_Tactical_Build_Started>
+		<SFXEvent_Tactical_Build_Complete> EHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>
+		<SFXEvent_Tactical_Build_Cancelled> EHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
+		<SFXEvent_Unit_Lost> EHD_ATAT_Destroyed </SFXEvent_Unit_Lost>
+
+		<SFXEvent_Select>Unit_Select_AT_AT</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_AT_AT</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_AT_AT</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_AT_AT</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_AT_AT</SFXEvent_Guard>
+		<SFXEvent_Assist_Move> Unit_Assist_Move_AT_AT </SFXEvent_Assist_Move>
+		<SFXEvent_Assist_Attack> Unit_Assist_Attack_AT_AT </SFXEvent_Assist_Attack>
+
+		<SFXEvent_Hardpoint_Destroyed> HARD_POINT_WEAPON_LASER, null </SFXEvent_Hardpoint_Destroyed>
+		
+		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor_Turbo</SFXEvent_Turret_Rotating_Loop>
+		<Death_SFXEvent_Start_Die>Unit_AT_AT_Death_SFX</Death_SFXEvent_Start_Die>
+
+		<MovementClass>LargeWalker</MovementClass>
+		<Space_Layer> Land </Space_Layer>
+		<UnitCollisionClass> Giant Vehicle </UnitCollisionClass>
+		<OccupationStyle>1x1</OccupationStyle>
+		<Custom_Hard_XExtent> 28.0 </Custom_Hard_XExtent>
+		<Custom_Hard_YExtent> 10.0 </Custom_Hard_YExtent>
+		<FormationSpacing>1</FormationSpacing>
+		<FormationOrder>1</FormationOrder>
+		<FormationGrouping> Solo </FormationGrouping>
+		<FormationRaggedness>0.75</FormationRaggedness>
+		<MaxJiggleDistance>3.5</MaxJiggleDistance>
+		<MinimumPushReturnDistance> 100 </MinimumPushReturnDistance>
+		<UseSecondaryFacing>false</UseSecondaryFacing>
+		<SecondaryTurnInPlaceROTCoefficient>0.5</SecondaryTurnInPlaceROTCoefficient>
+		<SecondaryTurnAngle>90</SecondaryTurnAngle>
+		<MinSecondaryTurnROTCoefficient>0.01</MinSecondaryTurnROTCoefficient>
+		<MaxSecondaryTurnROTCoefficient>0.7</MaxSecondaryTurnROTCoefficient>
+		<SecondaryTurnLookaheadDistance>500</SecondaryTurnLookaheadDistance>
+
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
+
+		<Land_FOW_Reveal_Range>600.0</Land_FOW_Reveal_Range>
+
+		<Targeting_Max_Attack_Distance>600.0</Targeting_Max_Attack_Distance>
+		<Targeting_Min_Attack_Distance>90.0</Targeting_Min_Attack_Distance>
+		<Idle_Chase_Range>0.0</Idle_Chase_Range>
+		<Guard_Chase_Range>600.0</Guard_Chase_Range>
+		<Attack_Move_Response_Range>600.0</Attack_Move_Response_Range>
+		<Autonomous_Move_Extension_Vs_Attacker>0.0</Autonomous_Move_Extension_Vs_Attacker>
+
+		<Targeting_Priority_Set>AntiVehicle</Targeting_Priority_Set>
+		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
+
+		<Overall_Length>60.0</Overall_Length>
+		<Overall_Width>0.0</Overall_Width>
+		<Has_Land_Evaluator>Yes</Has_Land_Evaluator>
+
+		<SurfaceFX_Name/>
+		<Blob_Shadow_Below_Detail_Level>2</Blob_Shadow_Below_Detail_Level>
+		<Blob_Shadow_Scale>75.0, 50.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
+		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
+		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
+		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
+		<Base_Shield_Penetration_Particle>Shield_Penetration_Effect_Particle</Base_Shield_Penetration_Particle>
+
+		<Wind_Disturbance_Radius>0</Wind_Disturbance_Radius>
+		<Wind_Disturbance_Strength>0</Wind_Disturbance_Strength>
+		<Wind_Disturbance_Sphere_Alpha>0.0</Wind_Disturbance_Sphere_Alpha>
+
+		<LOD_Bias>0.5</LOD_Bias>
+		<Cache_Crusher_Boxes>No</Cache_Crusher_Boxes>
+		<Is_Supercrusher>Yes</Is_Supercrusher>
+		<Locomotor_Has_Animation_Priority>yes</Locomotor_Has_Animation_Priority>
+		<Attack_Animation_Is_Overlay>yes</Attack_Animation_Is_Overlay>
+		<Projectile_Appearance_Delay_Frames>2,1</Projectile_Appearance_Delay_Frames>
+		<Movement_Animation_Speed> 0.1366 </Movement_Animation_Speed>
+		<Rotation_Animation_Speed> 0.5 </Rotation_Animation_Speed>
+		<Stopped_Rate_Of_Turn>1</Stopped_Rate_Of_Turn>
+		<Walk_Transition>Yes</Walk_Transition>
+		<Has_Pre_Turn_Anim> yes </Has_Pre_Turn_Anim>
+		<Min_Speed_Fraction_For_Turn> .1 </Min_Speed_Fraction_For_Turn>
+		<MovementPredictionInterval> 5.0 </MovementPredictionInterval>
+		<MovementBoxExpansionFactor> 8.0 </MovementBoxExpansionFactor>
+		<Deploys>Yes</Deploys>
+		<Auto_Deploys>No</Auto_Deploys>
+		<Turret_Targets_Ground_Vehicles> 1 </Turret_Targets_Ground_Vehicles>
+		<Turret_Targets_Ground_Infantry> 4 </Turret_Targets_Ground_Infantry>
+		<Turret_Targets_Air_Vehicles> 2 </Turret_Targets_Air_Vehicles>
+		<Turret_Targets_Anything_Else> 3 </Turret_Targets_Anything_Else>
+		<Turret_Rotate_Extent_Degrees>55</Turret_Rotate_Extent_Degrees>
+		<Turret_Elevate_Extent_Degrees>60</Turret_Elevate_Extent_Degrees>
+		<Turret_Bone_Name>B_Turret</Turret_Bone_Name>
+		<Turret_Rotate_Speed>3.0</Turret_Rotate_Speed>
+		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
+		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
+		<Air_Vehicle_Turret_Target> No </Air_Vehicle_Turret_Target>
+
+		<Close_Enough_Angle_For_Move_Start> 30 </Close_Enough_Angle_For_Move_Start>
+
+        <Abilities SubObjectList="Yes">
+			<Force_Healing_Ability Name="Repair_Facility_Healing">
+				<Activation_Style>Ground_Automatic</Activation_Style>
+				<Heal_Range>150.0</Heal_Range>
+				<Heal_Amount>5.0</Heal_Amount>
+				<Heal_Interval_In_Secs>1.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>Yes</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Heal_Support_Radius_Overlay</Heal_Range_Blob_Material>
+				<!-- We can heal the following unit types: -->
+				<Applicable_Unit_Categories>Infantry, InfantryHero, Vehicle, VehicleHero, AirGunship, AirSpeeder</Applicable_Unit_Categories>
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Shield_Sparks_Medium</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_TURRET, TURRET_00, B_TURRET_BASE</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2/>
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.2, 1.2, 2.0</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2/>
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+				<!--<Lightning_Effect_Name>Repair_Facility_Effect</Lightning_Effect_Name>-->
+			</Force_Healing_Ability>
+		</Abilities>
+	</GroundVehicle>
+	<GroundCompany Name="Imperial_AT_ACT_Walker_Company">
+		<Variant_Of_Existing_Type>Imperial_AT_AT_Walker_Company</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ATACT
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_ATACT_Company
+		TEXT_TOOLTIP_ATAT_HEALTH
+		TEXT_TOOLTIP_ATAT_MOVE
+		TEXT_TOOLTIP_ATACT_WEAP1
+		TEXT_TOOLTIP_SEPARATOR_ABILITY_BLOCK
+		TEXT_TOOLTIP_ATACT_REPAIR
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_SUPER_CRUSH
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_at_act.tga</Icon_Name>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Company_Units>AT_ACT_Walker</Company_Units>
+	</GroundCompany>
 </Project_Proteus_Vehicles>

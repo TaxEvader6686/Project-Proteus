@@ -867,9 +867,9 @@ TEXT_TOOLTIP_ATOT_WEAP2,2x Light AI Blaster Cannons: 5 / 2.5s / 320m
 TEXT_TOOLTIP_ATPT_SNIPER,Also known as the AT-PT Sniper, the AT-PT/A is an obscure assault modification of the common AT-PT Walker dating back to the Clone Wars. It features a more powerful main blaster intended to better defeat entrenched and armored soldiers and droids, but which also proved surprisingly effective against light vehicles. While mostly unneeded for garrison duties, the "Sniper" saw increased use after the Battle of Endor in Warlord and Pirate arsenals.
 TEXT_TOOLTIP_ATPT_SNIPER_COMPANY,Company: 6x AT-PT/A Walker
 TEXT_TOOLTIP_ATPT_SNIPER_WEAP1,1x Very Light AV Blaster Cannon: 4 / 1.0s / 320m
-TEXT_TOOLTIP_ATTE_CANONNEER,--TODO--
-TEXT_TOOLTIP_ATTE_CANONNEER_WEAP1,--TODO--
-TEXT_TOOLTIP_ATTE_CANONNEER_WEAP2,--TODO--
+TEXT_TOOLTIP_ATTE_CANNONEER,--TODO--
+TEXT_TOOLTIP_ATTE_CANNONEER_WEAP1,--TODO--
+TEXT_TOOLTIP_ATTE_CANNONEER_WEAP2,--TODO--
 TEXT_TOOLTIP_ATTE_SUPPORT,
 TEXT_TOOLTIP_ATTE_SUPPORT_COMPANY,
 TEXT_TOOLTIP_ATTE_SUPPORT_HEAL_REPAIR,
@@ -2281,7 +2281,7 @@ TEXT_UNIT_AT_KT_WALKER_COMPANY,AT-KT Walker Company
 TEXT_UNIT_AT_OT_WALKER,AT-OT Walker
 TEXT_UNIT_AT_OT_WALKER_COMPANY,AT-OT Walker Company
 TEXT_UNIT_AT_PT_SNIPER,AT-PT/A Walker
-TEXT_UNIT_AT_TE_WALKER_CANONNEER,Cannoneer AT-TE Walker
+TEXT_UNIT_AT_TE_WALKER_CANNONEER,Cannoneer AT-TE Walker
 TEXT_UNIT_AT_TE_WALKER_SUPPORT,Support AT-TE Walker
 TEXT_UNIT_AT_XT_WALKER,AT-XT Walker
 TEXT_UNIT_AUREK_STARFIGHTER,Modernized Aurek Strikefighter
@@ -2670,3 +2670,5 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
+
+TEXT_TOOLTIP_ATTE_CANNONEER_COMPANY,Company: 1x Cannoneer AT-TE Walker
